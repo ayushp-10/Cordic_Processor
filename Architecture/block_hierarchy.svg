@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="330" viewBox="0 0 980 330">
+<defs></defs>
+<rect width="980" height="330" fill="#000"/>
+<text x="490.0" y="32" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">The six Level 2 blocks inside CORDIC_TOP</text>
+<rect x="30" y="80" width="140" height="150" rx="6" fill="#14171c" stroke="#ffd54f" stroke-width="2"/>
+<text x="100" y="130" fill="#ffd54f" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">MUX2_4</text>
+<text x="100" y="168" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">start or loop?</text>
+<text x="100" y="206" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">×3 in top</text>
+<rect x="187" y="80" width="140" height="150" rx="6" fill="#14171c" stroke="#4fc3f7" stroke-width="2"/>
+<text x="257" y="130" fill="#4fc3f7" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">REG4</text>
+<text x="257" y="168" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">remember</text>
+<text x="257" y="206" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">×3 in top</text>
+<rect x="344" y="80" width="140" height="150" rx="6" fill="#14171c" stroke="#ff8a65" stroke-width="2"/>
+<text x="414" y="130" fill="#ff8a65" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">SHIFT4</text>
+<text x="414" y="168" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">≫ i</text>
+<text x="414" y="206" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">×2 in top</text>
+<rect x="501" y="80" width="140" height="150" rx="6" fill="#14171c" stroke="#81c784" stroke-width="2"/>
+<text x="571" y="130" fill="#81c784" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">ADDSUB4</text>
+<text x="571" y="168" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">A ± B</text>
+<text x="571" y="206" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">×3 in top</text>
+<rect x="658" y="80" width="140" height="150" rx="6" fill="#14171c" stroke="#b39ddb" stroke-width="2"/>
+<text x="728" y="130" fill="#b39ddb" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">ATAN_ROM</text>
+<text x="728" y="168" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">angle table</text>
+<text x="728" y="206" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">×1 in top</text>
+<rect x="815" y="80" width="140" height="150" rx="6" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="885" y="130" fill="#f48fb1" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">COUNTER2</text>
+<text x="885" y="168" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">i = 0…3</text>
+<text x="885" y="206" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">×1 in top</text>
+<text x="490" y="270" fill="#9aa0a6" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">data path: MUX2_4 → REG4 → SHIFT4 → ADDSUB4 → back to MUX2_4</text>
+<text x="490" y="298" fill="#9aa0a6" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">control:   COUNTER2 → (shift amount, ATAN_ROM)</text>
+</svg>

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="720" viewBox="0 0 1500 720">
+<rect width="1500" height="720" fill="#000"/>
+<text x="750" y="26" fill="#fff" font-size="19" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">TB_CORDIC — expected waveforms (θ = 0100, Tclk = 10 ns)</text>
+<text x="156" y="80" fill="#e6e6e6" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="end" font-weight="normal" dominant-baseline="middle" xml:space="preserve">CLK</text>
+<text x="156" y="140" fill="#e6e6e6" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="end" font-weight="normal" dominant-baseline="middle" xml:space="preserve">RST_N</text>
+<text x="156" y="200" fill="#e6e6e6" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="end" font-weight="normal" dominant-baseline="middle" xml:space="preserve">LOAD</text>
+<text x="156" y="270" fill="#e6e6e6" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="end" font-weight="normal" dominant-baseline="middle" xml:space="preserve">TH&lt;3:0&gt; (input)</text>
+<text x="156" y="340" fill="#e6e6e6" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="end" font-weight="normal" dominant-baseline="middle" xml:space="preserve">i&lt;1:0&gt;</text>
+<text x="156" y="410" fill="#e6e6e6" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="end" font-weight="normal" dominant-baseline="middle" xml:space="preserve">x&lt;3:0&gt;  (cos)</text>
+<text x="156" y="480" fill="#e6e6e6" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="end" font-weight="normal" dominant-baseline="middle" xml:space="preserve">y&lt;3:0&gt;  (sin)</text>
+<text x="156" y="550" fill="#e6e6e6" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="end" font-weight="normal" dominant-baseline="middle" xml:space="preserve">z&lt;3:0&gt; (internal)</text>
+<line x1="277.5" y1="55" x2="277.5" y2="590" stroke="#444" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="492.5" y1="55" x2="492.5" y2="590" stroke="#444" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="707.5" y1="55" x2="707.5" y2="590" stroke="#444" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="922.5" y1="55" x2="922.5" y2="590" stroke="#444" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="1137.5" y1="55" x2="1137.5" y2="590" stroke="#444" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="1352.5" y1="55" x2="1352.5" y2="590" stroke="#444" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="170.0,96 277.5,96 277.5,64 385.0,64 385.0,96 492.5,96 492.5,64 600.0,64 600.0,96 707.5,96 707.5,64 815.0,64 815.0,96 922.5,96 922.5,64 1030.0,64 1030.0,96 1137.5,96 1137.5,64 1245.0,64 1245.0,96 1352.5,96 1352.5,64 1460.0,64 1460.0,96 1460.0,96" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="277.5" y="108" fill="#ffd54f" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">#1</text>
+<text x="492.5" y="108" fill="#ffd54f" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">#2</text>
+<text x="707.5" y="108" fill="#ffd54f" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">#3</text>
+<text x="922.5" y="108" fill="#ffd54f" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">#4</text>
+<text x="1137.5" y="108" fill="#ffd54f" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">#5</text>
+<text x="1352.5" y="108" fill="#ffd54f" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">#6</text>
+<polyline points="170.0,156 213.0,156 213.0,124 1460.0,124" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="219.0" y="166" fill="#b0bec5" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">release at 2n (CLK low)</text>
+<polyline points="170.0,184 385.0,184 385.0,216 1460.0,216" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="391.0" y="226" fill="#b0bec5" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">drop at 10n (between edges #1 and #2)</text>
+<polygon points="170.0,270 175.0,255 1455.0,255 1460.0,270 1455.0,285 175.0,285" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="815.0" y="270" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0100   constant DC: TH&lt;3&gt;=0  TH&lt;2&gt;=VDD  TH&lt;1&gt;=0  TH&lt;0&gt;=0</text>
+<rect x="170.0" y="325" width="107.5" height="30" fill="#3a1f1f" stroke="#a55" stroke-width="1"/>
+<text x="223.75" y="340" fill="#e57373" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">X</text>
+<polygon points="277.5,340 282.5,325 487.5,325 492.5,340 487.5,355 282.5,355" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="385.0" y="340" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0</text>
+<polygon points="492.5,340 497.5,325 702.5,325 707.5,340 702.5,355 497.5,355" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="600.0" y="340" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1</text>
+<polygon points="707.5,340 712.5,325 917.5,325 922.5,340 917.5,355 712.5,355" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="815.0" y="340" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">2</text>
+<polygon points="922.5,340 927.5,325 1132.5,325 1137.5,340 1132.5,355 927.5,355" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="1030.0" y="340" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">3</text>
+<polygon points="1137.5,340 1142.5,325 1347.5,325 1352.5,340 1347.5,355 1142.5,355" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="1245.0" y="340" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0</text>
+<rect x="1352.5" y="325" width="107.5" height="30" fill="#3a1f1f" stroke="#a55" stroke-width="1"/>
+<text x="1406.25" y="340" fill="#e57373" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">X</text>
+<polygon points="170.0,410 175.0,395 272.5,395 277.5,410 272.5,425 175.0,425" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="223.75" y="410" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0000</text>
+<polygon points="277.5,410 282.5,395 487.5,395 492.5,410 487.5,425 282.5,425" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="385.0" y="410" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0101</text>
+<polygon points="492.5,410 497.5,395 702.5,395 707.5,410 702.5,425 497.5,425" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="600.0" y="410" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0101</text>
+<polygon points="707.5,410 712.5,395 917.5,395 922.5,410 917.5,425 712.5,425" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="815.0" y="410" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0111</text>
+<polygon points="922.5,410 927.5,395 1132.5,395 1137.5,410 1132.5,425 927.5,425" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="1030.0" y="410" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0111</text>
+<polygon points="1137.5,410 1142.5,395 1347.5,395 1352.5,410 1347.5,425 1142.5,425" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="1245.0" y="410" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0111</text>
+<rect x="1352.5" y="395" width="107.5" height="30" fill="#3a1f1f" stroke="#a55" stroke-width="1"/>
+<text x="1406.25" y="410" fill="#e57373" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">X</text>
+<polygon points="170.0,480 175.0,465 272.5,465 277.5,480 272.5,495 175.0,495" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="223.75" y="480" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0000</text>
+<polygon points="277.5,480 282.5,465 487.5,465 492.5,480 487.5,495 282.5,495" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="385.0" y="480" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0000</text>
+<polygon points="492.5,480 497.5,465 702.5,465 707.5,480 702.5,495 497.5,495" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="600.0" y="480" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0101</text>
+<polygon points="707.5,480 712.5,465 917.5,465 922.5,480 917.5,495 712.5,495" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="815.0" y="480" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0011</text>
+<polygon points="922.5,480 927.5,465 1132.5,465 1137.5,480 1132.5,495 927.5,495" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="1030.0" y="480" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0100</text>
+<polygon points="1137.5,480 1142.5,465 1347.5,465 1352.5,480 1347.5,495 1142.5,495" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="1245.0" y="480" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0100</text>
+<rect x="1352.5" y="465" width="107.5" height="30" fill="#3a1f1f" stroke="#a55" stroke-width="1"/>
+<text x="1406.25" y="480" fill="#e57373" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">X</text>
+<polygon points="170.0,550 175.0,535 272.5,535 277.5,550 272.5,565 175.0,565" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="223.75" y="550" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0000</text>
+<polygon points="277.5,550 282.5,535 487.5,535 492.5,550 487.5,565 282.5,565" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="385.0" y="550" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0100</text>
+<polygon points="492.5,550 497.5,535 702.5,535 707.5,550 702.5,565 497.5,565" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="600.0" y="550" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1110</text>
+<polygon points="707.5,550 712.5,535 917.5,535 922.5,550 917.5,565 712.5,565" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="815.0" y="550" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0010</text>
+<polygon points="922.5,550 927.5,535 1132.5,535 1137.5,550 1132.5,565 927.5,565" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="1030.0" y="550" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0000</text>
+<polygon points="1137.5,550 1142.5,535 1347.5,535 1352.5,550 1347.5,565 1142.5,565" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="1245.0" y="550" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1111</text>
+<rect x="1352.5" y="535" width="107.5" height="30" fill="#3a1f1f" stroke="#a55" stroke-width="1"/>
+<text x="1406.25" y="550" fill="#e57373" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">X</text>
+<rect x="1137.5" y="370" width="215.0" height="140" fill="#3ddc84" fill-opacity="0.12" stroke="#3ddc84" stroke-dasharray="5 4"/>
+<text x="1245.0" y="602" fill="#3ddc84" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">READ HERE: cos = 0111 (0.875), sin = 0100 (0.5)</text>
+<line x1="170.0" y1="618" x2="170.0" y2="624" stroke="#888" stroke-width="1"/>
+<text x="170.0" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0n</text>
+<line x1="277.5" y1="618" x2="277.5" y2="624" stroke="#888" stroke-width="1"/>
+<text x="277.5" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">5n</text>
+<line x1="385.0" y1="618" x2="385.0" y2="624" stroke="#888" stroke-width="1"/>
+<text x="385.0" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">10n</text>
+<line x1="492.5" y1="618" x2="492.5" y2="624" stroke="#888" stroke-width="1"/>
+<text x="492.5" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">15n</text>
+<line x1="600.0" y1="618" x2="600.0" y2="624" stroke="#888" stroke-width="1"/>
+<text x="600.0" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">20n</text>
+<line x1="707.5" y1="618" x2="707.5" y2="624" stroke="#888" stroke-width="1"/>
+<text x="707.5" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">25n</text>
+<line x1="815.0" y1="618" x2="815.0" y2="624" stroke="#888" stroke-width="1"/>
+<text x="815.0" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">30n</text>
+<line x1="922.5" y1="618" x2="922.5" y2="624" stroke="#888" stroke-width="1"/>
+<text x="922.5" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">35n</text>
+<line x1="1030.0" y1="618" x2="1030.0" y2="624" stroke="#888" stroke-width="1"/>
+<text x="1030.0" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">40n</text>
+<line x1="1137.5" y1="618" x2="1137.5" y2="624" stroke="#888" stroke-width="1"/>
+<text x="1137.5" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">45n</text>
+<line x1="1245.0" y1="618" x2="1245.0" y2="624" stroke="#888" stroke-width="1"/>
+<text x="1245.0" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">50n</text>
+<line x1="1352.5" y1="618" x2="1352.5" y2="624" stroke="#888" stroke-width="1"/>
+<text x="1352.5" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">55n</text>
+<line x1="1460.0" y1="618" x2="1460.0" y2="624" stroke="#888" stroke-width="1"/>
+<text x="1460.0" y="638" fill="#888" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">60n</text>
+<line x1="170.0" y1="618" x2="1460.0" y2="618" stroke="#888" stroke-width="1"/>
+<text x="70" y="670" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">#1 (5n): LOAD=1 → registers load x0=K, y0=0, z0=TH (THETA itself never changes; z is the internal copy that iterates)</text>
+<text x="70" y="690" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">#2–#5: iterations i = 0,1,2,3   (after #5 the circuit keeps iterating, so outputs after 55n are don&#x27;t-care)</text>
+</svg>

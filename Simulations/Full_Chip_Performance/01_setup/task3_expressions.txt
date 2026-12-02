@@ -1,0 +1,100 @@
+TASK 3 - ADE OUTPUT EXPRESSIONS (TB: CORDIC_TOP_test_loaded, DUT instance = I0, VDD source = V1)
+Copy the line under each Name into the Expression field. Each expression is ONE line.
+
+======================================================================
+SECTION 1 - CRITICAL PATH  (run at Tclk = 10n, theta = 0100)
+======================================================================
+
+VERSION 2: every crossing is searched only inside the cycle that starts at
+clock edge #2 (window 1.5*Tclk to 2.5*Tclk), so start-up glitches near t = 0
+can no longer be picked up. These replace the delay() versions.
+
+NOTE: y<3:0> and x<3:0> inside I0 are the same wires as the top-level
+outputs sin<3:0> and cos<3:0>, so Spectre saves them ONLY as /sin<n> and
+/cos<n>. /I0/y<2> does not exist in the results; use /sin<2>.
+
+Name: tcq_y
+cross(clip(VT("/sin<2>") 1.5*VAR("Tclk") 2.5*VAR("Tclk")) VAR("VDD")/2 1 "rising") - cross(VT("/CLK") VAR("VDD")/2 2 "rising")
+
+Name: t_sh
+cross(clip(VT("/I0/ys<1>") 1.5*VAR("Tclk") 2.5*VAR("Tclk")) VAR("VDD")/2 1 "rising") - cross(clip(VT("/sin<2>") 1.5*VAR("Tclk") 2.5*VAR("Tclk")) VAR("VDD")/2 1 "rising")
+
+Name: t_as
+cross(clip(VT("/I0/xn<1>") 1.5*VAR("Tclk") 2.5*VAR("Tclk")) VAR("VDD")/2 1 "rising") - cross(clip(VT("/I0/ys<1>") 1.5*VAR("Tclk") 2.5*VAR("Tclk")) VAR("VDD")/2 1 "rising")
+
+Name: t_mux
+cross(clip(VT("/I0/xm<1>") 1.5*VAR("Tclk") 2.5*VAR("Tclk")) VAR("VDD")/2 1 "rising") - cross(clip(VT("/I0/xn<1>") 1.5*VAR("Tclk") 2.5*VAR("Tclk")) VAR("VDD")/2 1 "rising")
+
+Name: arr_x
+cross(clip(VT("/I0/xm<1>") 1.5*VAR("Tclk") 2.5*VAR("Tclk")) VAR("VDD")/2 1 "rising") - cross(VT("/CLK") VAR("VDD")/2 2 "rising")
+
+Name: arr_y
+cross(clip(VT("/I0/ym<1>") 1.5*VAR("Tclk") 2.5*VAR("Tclk")) VAR("VDD")/2 1 "rising") - cross(VT("/CLK") VAR("VDD")/2 2 "rising")
+
+Name: arr_z
+cross(clip(VT("/I0/zm<3>") 1.5*VAR("Tclk") 2.5*VAR("Tclk")) VAR("VDD")/2 1 "falling") - cross(VT("/CLK") VAR("VDD")/2 2 "rising")
+
+Check: arr_x should be close to tcq_y + t_sh + t_as + t_mux.
+These use the FIRST crossing in the window. If a net glitches (rises, falls,
+rises again), confirm the final transition with a/b markers on the waveform.
+
+
+======================================================================
+SECTION 2 - OUTPUT VALUES x1..x5, y1..y5  (needed for f_max and f_min sweeps)
+Each gives the 4-bit register value as an integer 0..15, sampled at k*Tclk.
+Expected for theta = 0100:  x3=7 y3=3   x4=7 y4=4   x5=7 y5=4
+Expected for theta = 1100:  x5=8 y5=15
+======================================================================
+
+Name: x1
+8*round(value(VT("/cos<3>") 1*VAR("Tclk"))/VAR("VDD")) + 4*round(value(VT("/cos<2>") 1*VAR("Tclk"))/VAR("VDD")) + 2*round(value(VT("/cos<1>") 1*VAR("Tclk"))/VAR("VDD")) + round(value(VT("/cos<0>") 1*VAR("Tclk"))/VAR("VDD"))
+
+Name: x2
+8*round(value(VT("/cos<3>") 2*VAR("Tclk"))/VAR("VDD")) + 4*round(value(VT("/cos<2>") 2*VAR("Tclk"))/VAR("VDD")) + 2*round(value(VT("/cos<1>") 2*VAR("Tclk"))/VAR("VDD")) + round(value(VT("/cos<0>") 2*VAR("Tclk"))/VAR("VDD"))
+
+Name: x3
+8*round(value(VT("/cos<3>") 3*VAR("Tclk"))/VAR("VDD")) + 4*round(value(VT("/cos<2>") 3*VAR("Tclk"))/VAR("VDD")) + 2*round(value(VT("/cos<1>") 3*VAR("Tclk"))/VAR("VDD")) + round(value(VT("/cos<0>") 3*VAR("Tclk"))/VAR("VDD"))
+
+Name: x4
+8*round(value(VT("/cos<3>") 4*VAR("Tclk"))/VAR("VDD")) + 4*round(value(VT("/cos<2>") 4*VAR("Tclk"))/VAR("VDD")) + 2*round(value(VT("/cos<1>") 4*VAR("Tclk"))/VAR("VDD")) + round(value(VT("/cos<0>") 4*VAR("Tclk"))/VAR("VDD"))
+
+Name: x5
+8*round(value(VT("/cos<3>") 5*VAR("Tclk"))/VAR("VDD")) + 4*round(value(VT("/cos<2>") 5*VAR("Tclk"))/VAR("VDD")) + 2*round(value(VT("/cos<1>") 5*VAR("Tclk"))/VAR("VDD")) + round(value(VT("/cos<0>") 5*VAR("Tclk"))/VAR("VDD"))
+
+Name: y1
+8*round(value(VT("/sin<3>") 1*VAR("Tclk"))/VAR("VDD")) + 4*round(value(VT("/sin<2>") 1*VAR("Tclk"))/VAR("VDD")) + 2*round(value(VT("/sin<1>") 1*VAR("Tclk"))/VAR("VDD")) + round(value(VT("/sin<0>") 1*VAR("Tclk"))/VAR("VDD"))
+
+Name: y2
+8*round(value(VT("/sin<3>") 2*VAR("Tclk"))/VAR("VDD")) + 4*round(value(VT("/sin<2>") 2*VAR("Tclk"))/VAR("VDD")) + 2*round(value(VT("/sin<1>") 2*VAR("Tclk"))/VAR("VDD")) + round(value(VT("/sin<0>") 2*VAR("Tclk"))/VAR("VDD"))
+
+Name: y3
+8*round(value(VT("/sin<3>") 3*VAR("Tclk"))/VAR("VDD")) + 4*round(value(VT("/sin<2>") 3*VAR("Tclk"))/VAR("VDD")) + 2*round(value(VT("/sin<1>") 3*VAR("Tclk"))/VAR("VDD")) + round(value(VT("/sin<0>") 3*VAR("Tclk"))/VAR("VDD"))
+
+Name: y4
+8*round(value(VT("/sin<3>") 4*VAR("Tclk"))/VAR("VDD")) + 4*round(value(VT("/sin<2>") 4*VAR("Tclk"))/VAR("VDD")) + 2*round(value(VT("/sin<1>") 4*VAR("Tclk"))/VAR("VDD")) + round(value(VT("/sin<0>") 4*VAR("Tclk"))/VAR("VDD"))
+
+Name: y5
+8*round(value(VT("/sin<3>") 5*VAR("Tclk"))/VAR("VDD")) + 4*round(value(VT("/sin<2>") 5*VAR("Tclk"))/VAR("VDD")) + 2*round(value(VT("/sin<1>") 5*VAR("Tclk"))/VAR("VDD")) + round(value(VT("/sin<0>") 5*VAR("Tclk"))/VAR("VDD"))
+
+
+======================================================================
+SECTION 4 - POWER AND ENERGY  (tran; window = edge #1 to edge #6)
+Requires V1's PLUS terminal current to be saved (Outputs > To Be Saved).
+======================================================================
+
+Name: Pavg
+-VAR("VDD")*average(clip(IT("/V1/PLUS") 0.5*VAR("Tclk") 5.5*VAR("Tclk")))
+
+Name: E_comp
+-VAR("VDD")*integ(clip(IT("/V1/PLUS") 0.5*VAR("Tclk") 5.5*VAR("Tclk")))
+
+Name: Latency
+5*VAR("Tclk")
+
+Name: EDP
+-VAR("VDD")*integ(clip(IT("/V1/PLUS") 0.5*VAR("Tclk") 5.5*VAR("Tclk")))*5*VAR("Tclk")
+
+Self-check: E_comp should be about Pavg * 5 * Tclk.
+
+Name: Pleak   (add a DC analysis for this one; inputs held constant)
+-VAR("VDD")*IDC("/V1/PLUS")

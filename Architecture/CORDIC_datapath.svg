@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="700" viewBox="0 0 1180 700">
+<defs><marker id="ar_4fc3f7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4fc3f7"/></marker><marker id="ar_81c784" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#81c784"/></marker><marker id="ar_b39ddb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b39ddb"/></marker><marker id="ar_f48fb1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f48fb1"/></marker><marker id="ar_ff8a65" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff8a65"/></marker><marker id="ar_ffd54f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd54f"/></marker></defs>
+<rect width="1180" height="700" fill="#000"/>
+<text x="590.0" y="32" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">CORDIC_TOP: three loops that run together</text>
+<polygon points="150,90 215,110 215,170 150,190" fill="#14171c" stroke="#ffd54f" stroke-width="2"/>
+<text x="182" y="140" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">MUX</text>
+<polyline points="30,165 150,165" fill="none" stroke="#4fc3f7" stroke-width="2" marker-end="url(#ar_4fc3f7)"/>
+<text x="34" y="150" fill="#4fc3f7" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">0101 (K)</text>
+<polyline points="182,215 182,182" fill="none" stroke="#ffd54f" stroke-width="1.5" marker-end="url(#ar_ffd54f)"/>
+<text x="182" y="228" fill="#ffd54f" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">LOAD</text>
+<polyline points="215,140 268,140" fill="none" stroke="#4fc3f7" stroke-width="2" marker-end="url(#ar_4fc3f7)"/>
+<rect x="270" y="102" width="120" height="76" rx="6" fill="#14171c" stroke="#4fc3f7" stroke-width="2"/>
+<text x="330" y="130" fill="#4fc3f7" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">REG4</text>
+<text x="330" y="154" fill="#fff" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">x = cos θ</text>
+<text x="330" y="192" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">clk, rst_n</text>
+<polyline points="390,140 420,140 420,115 748,115" fill="none" stroke="#4fc3f7" stroke-width="2" marker-end="url(#ar_4fc3f7)"/>
+<circle cx="420" cy="140" r="4" fill="#4fc3f7"/>
+<rect x="750" y="95" width="140" height="90" rx="6" fill="#14171c" stroke="#81c784" stroke-width="2"/>
+<text x="820" y="140" fill="#81c784" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">ADDSUB4</text>
+<text x="762" y="115" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">A</text>
+<text x="762" y="165" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">B</text>
+<polyline points="890,140 930,140 930,72 115,72 115,115 148,115" fill="none" stroke="#4fc3f7" stroke-width="2" marker-end="url(#ar_4fc3f7)"/>
+<text x="940" y="140" fill="#4fc3f7" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">xn</text>
+<polyline points="820,218 820,187" fill="none" stroke="#f48fb1" stroke-width="1.5" marker-end="url(#ar_f48fb1)"/>
+<text x="820" y="230" fill="#f48fb1" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">SUB = NOT z&lt;3&gt;</text>
+<polygon points="150,260 215,280 215,340 150,360" fill="#14171c" stroke="#ffd54f" stroke-width="2"/>
+<text x="182" y="310" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">MUX</text>
+<polyline points="30,335 150,335" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<text x="34" y="320" fill="#ff8a65" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">0000</text>
+<polyline points="182,385 182,352" fill="none" stroke="#ffd54f" stroke-width="1.5" marker-end="url(#ar_ffd54f)"/>
+<text x="182" y="398" fill="#ffd54f" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">LOAD</text>
+<polyline points="215,310 268,310" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<rect x="270" y="272" width="120" height="76" rx="6" fill="#14171c" stroke="#ff8a65" stroke-width="2"/>
+<text x="330" y="300" fill="#ff8a65" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">REG4</text>
+<text x="330" y="324" fill="#fff" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">y = sin θ</text>
+<text x="330" y="362" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">clk, rst_n</text>
+<polyline points="390,310 420,310 420,285 748,285" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<circle cx="420" cy="310" r="4" fill="#ff8a65"/>
+<rect x="750" y="265" width="140" height="90" rx="6" fill="#14171c" stroke="#81c784" stroke-width="2"/>
+<text x="820" y="310" fill="#81c784" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">ADDSUB4</text>
+<text x="762" y="285" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">A</text>
+<text x="762" y="335" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">B</text>
+<polyline points="890,310 930,310 930,242 115,242 115,285 148,285" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<text x="940" y="310" fill="#ff8a65" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">yn</text>
+<polyline points="820,388 820,357" fill="none" stroke="#f48fb1" stroke-width="1.5" marker-end="url(#ar_f48fb1)"/>
+<text x="820" y="400" fill="#f48fb1" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">SUB = z&lt;3&gt;</text>
+<polygon points="150,430 215,450 215,510 150,530" fill="#14171c" stroke="#ffd54f" stroke-width="2"/>
+<text x="182" y="480" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">MUX</text>
+<polyline points="30,505 150,505" fill="none" stroke="#81c784" stroke-width="2" marker-end="url(#ar_81c784)"/>
+<text x="34" y="490" fill="#81c784" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">θ</text>
+<polyline points="182,555 182,522" fill="none" stroke="#ffd54f" stroke-width="1.5" marker-end="url(#ar_ffd54f)"/>
+<text x="182" y="568" fill="#ffd54f" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">LOAD</text>
+<polyline points="215,480 268,480" fill="none" stroke="#81c784" stroke-width="2" marker-end="url(#ar_81c784)"/>
+<rect x="270" y="442" width="120" height="76" rx="6" fill="#14171c" stroke="#81c784" stroke-width="2"/>
+<text x="330" y="470" fill="#81c784" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">REG4</text>
+<text x="330" y="494" fill="#fff" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">z = angle left</text>
+<text x="330" y="532" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">clk, rst_n</text>
+<polyline points="390,480 420,480 420,455 748,455" fill="none" stroke="#81c784" stroke-width="2" marker-end="url(#ar_81c784)"/>
+<circle cx="420" cy="480" r="4" fill="#81c784"/>
+<rect x="750" y="435" width="140" height="90" rx="6" fill="#14171c" stroke="#81c784" stroke-width="2"/>
+<text x="820" y="480" fill="#81c784" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">ADDSUB4</text>
+<text x="762" y="455" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">A</text>
+<text x="762" y="505" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">B</text>
+<polyline points="890,480 930,480 930,412 115,412 115,455 148,455" fill="none" stroke="#81c784" stroke-width="2" marker-end="url(#ar_81c784)"/>
+<text x="940" y="480" fill="#81c784" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">zn</text>
+<polyline points="820,558 820,527" fill="none" stroke="#f48fb1" stroke-width="1.5" marker-end="url(#ar_f48fb1)"/>
+<text x="820" y="570" fill="#f48fb1" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">SUB = NOT z&lt;3&gt;</text>
+<polyline points="420,140 420,162 478,162" fill="none" stroke="#4fc3f7" stroke-width="2" marker-end="url(#ar_4fc3f7)"/>
+<rect x="480" y="138" width="110" height="48" rx="6" fill="#14171c" stroke="#ff8a65" stroke-width="2"/>
+<text x="535" y="162" fill="#ff8a65" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">SHIFT4 ≫i</text>
+<polyline points="420,310 420,332 478,332" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<rect x="480" y="308" width="110" height="48" rx="6" fill="#14171c" stroke="#ff8a65" stroke-width="2"/>
+<text x="535" y="332" fill="#ff8a65" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">SHIFT4 ≫i</text>
+<polyline points="590,162 680,162 680,335 748,335" fill="none" stroke="#4fc3f7" stroke-width="2" marker-end="url(#ar_4fc3f7)"/>
+<text x="625" y="152" fill="#4fc3f7" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">xs</text>
+<polyline points="590,332 650,332 650,165 748,165" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<text x="615" y="322" fill="#ff8a65" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">ys</text>
+<rect x="270" y="600" width="130" height="60" rx="6" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="335" y="630" fill="#f48fb1" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">COUNTER2</text>
+<rect x="500" y="600" width="130" height="60" rx="6" fill="#14171c" stroke="#b39ddb" stroke-width="2"/>
+<text x="565" y="630" fill="#b39ddb" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">ATAN_ROM</text>
+<polyline points="400,630 498,630" fill="none" stroke="#f48fb1" stroke-width="2" marker-end="url(#ar_f48fb1)"/>
+<text x="474" y="618" fill="#f48fb1" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">i</text>
+<polyline points="630,630 710,630 710,505 748,505" fill="none" stroke="#b39ddb" stroke-width="2" marker-end="url(#ar_b39ddb)"/>
+<text x="722" y="590" fill="#b39ddb" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">atan</text>
+<circle cx="450" cy="630" r="4" fill="#f48fb1"/>
+<polyline points="450,630 450,380 535,380 535,358" fill="none" stroke="#f48fb1" stroke-width="1.5" marker-end="url(#ar_f48fb1)"/>
+<circle cx="450" cy="380" r="4" fill="#f48fb1"/>
+<polyline points="450,380 450,210 535,210 535,188" fill="none" stroke="#f48fb1" stroke-width="1.5" marker-end="url(#ar_f48fb1)"/>
+<text x="456" y="224" fill="#f48fb1" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">shift amount i</text>
+<text x="990" y="110" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" font-weight="bold" xml:space="preserve">inputs</text>
+<text x="990" y="138" fill="#81c784" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">THETA&lt;3:0&gt;</text>
+<text x="990" y="162" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">LOAD</text>
+<text x="990" y="186" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">CLK</text>
+<text x="990" y="210" fill="#f48fb1" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">RST_N</text>
+<text x="990" y="250" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" font-weight="bold" xml:space="preserve">outputs</text>
+<text x="990" y="278" fill="#4fc3f7" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">cos = x&lt;3:0&gt;</text>
+<text x="990" y="302" fill="#ff8a65" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">sin = y&lt;3:0&gt;</text>
+<text x="990" y="350" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" font-weight="bold" xml:space="preserve">direction</text>
+<text x="990" y="378" fill="#f48fb1" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">z&lt;3&gt; = sign of z</text>
+<text x="990" y="400" fill="#fff" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">0 → turn forward</text>
+<text x="990" y="420" fill="#fff" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">1 → turn back</text>
+<text x="990" y="450" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">(1 INV makes</text>
+<text x="990" y="468" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve"> NOT z&lt;3&gt;)</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<defs><marker id="ar_fff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff"/></marker><marker id="ar_888" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#888"/></marker><marker id="ar_9aa0a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa0a6"/></marker><marker id="ar_ffd54f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd54f"/></marker><marker id="ar_4fc3f7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4fc3f7"/></marker><marker id="ar_ff8a65" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff8a65"/></marker><marker id="ar_81c784" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#81c784"/></marker><marker id="ar_f48fb1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f48fb1"/></marker><marker id="ar_b39ddb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b39ddb"/></marker></defs>
+<rect width="1000" height="520" fill="#000"/>
+<text x="500.0" y="32.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">Fix: pre-scale the start vector, so the growth lands it on the unit circle</text>
+<line x1="70.0" y1="460.0" x2="70.0" y2="196.0" stroke="#2a2f36" stroke-width="1" opacity="1"/>
+<line x1="190.0" y1="460.0" x2="190.0" y2="196.0" stroke="#2a2f36" stroke-width="1" opacity="1"/>
+<text x="190.0" y="476.0" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0.5</text>
+<line x1="310.0" y1="460.0" x2="310.0" y2="196.0" stroke="#2a2f36" stroke-width="1" opacity="1"/>
+<text x="310.0" y="476.0" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1</text>
+<line x1="430.0" y1="460.0" x2="430.0" y2="196.0" stroke="#2a2f36" stroke-width="1" opacity="1"/>
+<text x="430.0" y="476.0" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1.5</text>
+<line x1="70.0" y1="460.0" x2="454.0" y2="460.0" stroke="#2a2f36" stroke-width="1" opacity="1"/>
+<line x1="70.0" y1="340.0" x2="454.0" y2="340.0" stroke="#2a2f36" stroke-width="1" opacity="1"/>
+<text x="62.0" y="340.0" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="end" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0.5</text>
+<line x1="70.0" y1="220.0" x2="454.0" y2="220.0" stroke="#2a2f36" stroke-width="1" opacity="1"/>
+<text x="62.0" y="220.0" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="end" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1</text>
+<line x1="70.0" y1="460.0" x2="473.2" y2="460.0" stroke="#888" stroke-width="1.5" opacity="1" marker-end="url(#ar_888)"/>
+<line x1="70.0" y1="460.0" x2="70.0" y2="176.8" stroke="#888" stroke-width="1.5" opacity="1" marker-end="url(#ar_888)"/>
+<text x="486.0" y="460.0" fill="#888" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">x</text>
+<text x="70.0" y="162.0" fill="#888" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">y</text>
+<text x="62.0" y="474.0" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="end" font-weight="normal" dominant-baseline="middle" xml:space="preserve">0</text>
+<polyline points="310.0,460.0 309.9,453.7 309.7,447.4 309.3,441.2 308.7,434.9 307.9,428.7 307.0,422.5 306.0,416.3 304.8,410.1 303.4,404.0 301.8,397.9 300.1,391.8 298.3,385.8 296.2,379.9 294.1,374.0 291.7,368.2 289.3,362.4 286.6,356.7 283.8,351.0 280.9,345.5 277.8,340.0 274.6,334.6 271.3,329.3 267.8,324.1 264.2,318.9 260.4,313.9 256.5,309.0 252.5,304.1 248.4,299.4 244.1,294.8 239.7,290.3 235.2,285.9 230.6,281.6 225.9,277.5 221.0,273.5 216.1,269.6 211.1,265.8 205.9,262.2 200.7,258.7 195.4,255.4 190.0,252.2 184.5,249.1 179.0,246.2 173.3,243.4 167.6,240.7 161.8,238.3 156.0,235.9 150.1,233.8 144.2,231.7 138.2,229.9 132.1,228.2 126.0,226.6 119.9,225.2 113.7,224.0 107.5,223.0 101.3,222.1 95.1,221.3 88.8,220.7 82.6,220.3 76.3,220.1 70.0,220.0" fill="none" stroke="#666" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="152.2" y="231.7" fill="#888" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">unit circle</text>
+<line x1="70.0" y1="460.0" x2="433.7" y2="250.0" stroke="#ffd54f" stroke-width="1.5" opacity="1" stroke-dasharray="8 5"/>
+<line x1="80.0" y1="72.0" x2="120.0" y2="72.0" stroke="#ffd54f" stroke-width="2" opacity="1" stroke-dasharray="8 5"/>
+<text x="130.0" y="72.0" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">target θ = 30°</text>
+<polyline points="310.0,460.0 310.0,220.0 430.0,340.0 400.0,250.0 426.2,291.2" fill="none" stroke="#ff8a65" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<polyline points="216.1,460.0 216.1,313.9 289.2,386.9 270.9,332.1 286.9,357.3" fill="none" stroke="#4fc3f7" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<line x1="70.0" y1="460.0" x2="426.2" y2="291.2" stroke="#ff8a65" stroke-width="3" opacity="1" marker-end="url(#ar_ff8a65)"/>
+<line x1="70.0" y1="460.0" x2="286.9" y2="357.3" stroke="#4fc3f7" stroke-width="3" opacity="1" marker-end="url(#ar_4fc3f7)"/>
+<circle cx="310.0" cy="460.0" r="3.5" fill="#ff8a65" stroke="none"/>
+<circle cx="216.1" cy="460.0" r="3.5" fill="#4fc3f7" stroke="none"/>
+<circle cx="310.0" cy="220.0" r="3.5" fill="#ff8a65" stroke="none"/>
+<circle cx="216.1" cy="313.9" r="3.5" fill="#4fc3f7" stroke="none"/>
+<circle cx="430.0" cy="340.0" r="3.5" fill="#ff8a65" stroke="none"/>
+<circle cx="289.2" cy="386.9" r="3.5" fill="#4fc3f7" stroke="none"/>
+<circle cx="400.0" cy="250.0" r="3.5" fill="#ff8a65" stroke="none"/>
+<circle cx="270.9" cy="332.1" r="3.5" fill="#4fc3f7" stroke="none"/>
+<circle cx="426.2" cy="291.2" r="3.5" fill="#ff8a65" stroke="none"/>
+<circle cx="286.9" cy="357.3" r="3.5" fill="#4fc3f7" stroke="none"/>
+<text x="438.2" y="269.2" fill="#ff8a65" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">start (1, 0)</text>
+<text x="438.2" y="287.2" fill="#ff8a65" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">ends (1.484, 0.703)</text>
+<text x="438.2" y="305.2" fill="#ff8a65" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">length 1.642</text>
+<text x="298.9" y="383.3" fill="#4fc3f7" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">start (K, 0)</text>
+<text x="298.9" y="401.3" fill="#4fc3f7" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">ends (0.9037, 0.4281)</text>
+<text x="298.9" y="419.3" fill="#4fc3f7" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">length 1.000</text>
+<rect x="640.0" y="70.0" width="345.0" height="300.0" fill="#2d333b" stroke="#555" stroke-width="1.5" rx="6"/>
+<text x="656.0" y="98.0" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">Same d sequence (+ − + −),</text>
+<text x="656.0" y="122.0" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">same final angle 25.35°.</text>
+<text x="656.0" y="146.0" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">Only the start length differs.</text>
+<text x="656.0" y="180.0" fill="#4fc3f7" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">x₄ = 0.9037 = cos 25.35°</text>
+<text x="656.0" y="204.0" fill="#4fc3f7" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">y₄ = 0.4281 = sin 25.35°</text>
+<text x="656.0" y="238.0" fill="#ffd54f" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">Cost of the fix in hardware:</text>
+<text x="656.0" y="262.0" fill="#ffd54f" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">load the constant K into the</text>
+<text x="656.0" y="286.0" fill="#ffd54f" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">x register instead of 1.</text>
+<text x="656.0" y="310.0" fill="#81c784" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">No multiplier, no extra cycle.</text>
+</svg>

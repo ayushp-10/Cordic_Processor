@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470">
+<defs><marker id="ar_4fc3f7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4fc3f7"/></marker><marker id="ar_81c784" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#81c784"/></marker><marker id="ar_9aa0a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa0a6"/></marker><marker id="ar_f48fb1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f48fb1"/></marker><marker id="ar_ff8a65" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff8a65"/></marker><marker id="ar_fff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff"/></marker></defs>
+<rect width="980" height="470" fill="#000"/>
+<text x="490.0" y="32" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">ADDSUB4: one 4-bit adder that can also subtract</text>
+<polyline points="900,130 110,130" fill="none" stroke="#f48fb1" stroke-width="2"/>
+<text x="910" y="130" fill="#f48fb1" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" font-weight="bold" xml:space="preserve">SUB</text>
+<text x="160" y="60" fill="#4fc3f7" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">A3</text>
+<text x="240" y="60" fill="#ff8a65" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">B3</text>
+<polyline points="240,72 240,148" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<circle cx="240" cy="165" r="16" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="240" y="166" fill="#f48fb1" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">⊕</text>
+<circle cx="240" cy="130" r="4" fill="#f48fb1"/>
+<polyline points="240,130 240,147" fill="none" stroke="#f48fb1" stroke-width="2"/>
+<polyline points="240,181 240,228" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<polyline points="160,72 160,228" fill="none" stroke="#4fc3f7" stroke-width="2" marker-end="url(#ar_4fc3f7)"/>
+<rect x="130" y="230" width="140" height="70" rx="6" fill="#14171c" stroke="#81c784" stroke-width="2"/>
+<text x="200" y="265" fill="#81c784" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">FA</text>
+<polyline points="200,300 200,345" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="200" y="362" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">R3</text>
+<text x="340" y="60" fill="#4fc3f7" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">A2</text>
+<text x="420" y="60" fill="#ff8a65" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">B2</text>
+<polyline points="420,72 420,148" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<circle cx="420" cy="165" r="16" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="420" y="166" fill="#f48fb1" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">⊕</text>
+<circle cx="420" cy="130" r="4" fill="#f48fb1"/>
+<polyline points="420,130 420,147" fill="none" stroke="#f48fb1" stroke-width="2"/>
+<polyline points="420,181 420,228" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<polyline points="340,72 340,228" fill="none" stroke="#4fc3f7" stroke-width="2" marker-end="url(#ar_4fc3f7)"/>
+<rect x="310" y="230" width="140" height="70" rx="6" fill="#14171c" stroke="#81c784" stroke-width="2"/>
+<text x="380" y="265" fill="#81c784" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">FA</text>
+<polyline points="380,300 380,345" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="380" y="362" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">R2</text>
+<text x="520" y="60" fill="#4fc3f7" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">A1</text>
+<text x="600" y="60" fill="#ff8a65" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">B1</text>
+<polyline points="600,72 600,148" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<circle cx="600" cy="165" r="16" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="600" y="166" fill="#f48fb1" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">⊕</text>
+<circle cx="600" cy="130" r="4" fill="#f48fb1"/>
+<polyline points="600,130 600,147" fill="none" stroke="#f48fb1" stroke-width="2"/>
+<polyline points="600,181 600,228" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<polyline points="520,72 520,228" fill="none" stroke="#4fc3f7" stroke-width="2" marker-end="url(#ar_4fc3f7)"/>
+<rect x="490" y="230" width="140" height="70" rx="6" fill="#14171c" stroke="#81c784" stroke-width="2"/>
+<text x="560" y="265" fill="#81c784" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">FA</text>
+<polyline points="560,300 560,345" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="560" y="362" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">R1</text>
+<text x="700" y="60" fill="#4fc3f7" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">A0</text>
+<text x="780" y="60" fill="#ff8a65" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">B0</text>
+<polyline points="780,72 780,148" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<circle cx="780" cy="165" r="16" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="780" y="166" fill="#f48fb1" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">⊕</text>
+<circle cx="780" cy="130" r="4" fill="#f48fb1"/>
+<polyline points="780,130 780,147" fill="none" stroke="#f48fb1" stroke-width="2"/>
+<polyline points="780,181 780,228" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<polyline points="700,72 700,228" fill="none" stroke="#4fc3f7" stroke-width="2" marker-end="url(#ar_4fc3f7)"/>
+<rect x="670" y="230" width="140" height="70" rx="6" fill="#14171c" stroke="#81c784" stroke-width="2"/>
+<text x="740" y="265" fill="#81c784" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">FA</text>
+<polyline points="740,300 740,345" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="740" y="362" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">R0</text>
+<polyline points="310,285 272,285" fill="none" stroke="#81c784" stroke-width="2" marker-end="url(#ar_81c784)"/>
+<text x="290.0" y="275" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">carry</text>
+<polyline points="490,285 452,285" fill="none" stroke="#81c784" stroke-width="2" marker-end="url(#ar_81c784)"/>
+<text x="470.0" y="275" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">carry</text>
+<polyline points="670,285 632,285" fill="none" stroke="#81c784" stroke-width="2" marker-end="url(#ar_81c784)"/>
+<text x="650.0" y="275" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">carry</text>
+<polyline points="900,130 900,285 812,285" fill="none" stroke="#f48fb1" stroke-width="2" marker-end="url(#ar_f48fb1)"/>
+<text x="870" y="305" fill="#f48fb1" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">carry-in</text>
+<polyline points="130,285 60,285" fill="none" stroke="#9aa0a6" stroke-width="2" marker-end="url(#ar_9aa0a6)"/>
+<text x="60" y="305" fill="#9aa0a6" font-size="11" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Cout (unused)</text>
+<rect x="150" y="390" width="300" height="60" rx="6" fill="#14171c" stroke="#81c784" stroke-width="2"/>
+<text x="300" y="410" fill="#81c784" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">SUB = 0 → R = A + B</text>
+<text x="300" y="433" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">B passes through</text>
+<rect x="530" y="390" width="300" height="60" rx="6" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="680" y="410" fill="#f48fb1" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">SUB = 1 → R = A − B</text>
+<text x="680" y="433" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">B flipped, +1 carry-in</text>
+</svg>

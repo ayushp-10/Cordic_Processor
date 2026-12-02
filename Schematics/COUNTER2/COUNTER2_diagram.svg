@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360">
+<defs><marker id="ar_ffd54f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd54f"/></marker><marker id="ar_fff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff"/></marker></defs>
+<rect width="980" height="360" fill="#000"/>
+<text x="490.0" y="32" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">COUNTER2: which step are we on?</text>
+<circle cx="150" cy="160" r="52" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="150" y="148" fill="#fff" font-size="22" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">00</text>
+<text x="150" y="180" fill="#f48fb1" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">i = 0</text>
+<polyline points="204,160 284,160" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<circle cx="340" cy="160" r="52" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="340" y="148" fill="#fff" font-size="22" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">01</text>
+<text x="340" y="180" fill="#f48fb1" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">i = 1</text>
+<polyline points="394,160 474,160" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<circle cx="530" cy="160" r="52" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="530" y="148" fill="#fff" font-size="22" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">10</text>
+<text x="530" y="180" fill="#f48fb1" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">i = 2</text>
+<polyline points="584,160 664,160" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<circle cx="720" cy="160" r="52" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="720" y="148" fill="#fff" font-size="22" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">11</text>
+<text x="720" y="180" fill="#f48fb1" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">i = 3</text>
+<text x="245" y="140" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">clk</text>
+<text x="435" y="140" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">clk</text>
+<text x="625" y="140" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">clk</text>
+<path d="M720 212 C 700 290, 170 290, 150 214" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="435" y="294" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">clk: wraps back to 00</text>
+<polyline points="150,62 150,104" fill="none" stroke="#ffd54f" stroke-width="2" marker-end="url(#ar_ffd54f)"/>
+<text x="150" y="50" fill="#ffd54f" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" font-weight="bold" xml:space="preserve">LOAD = 1 → 00 on the next edge</text>
+<text x="490" y="320" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">2 DFFs: c0 flips every clock, c1 flips when c0 = 1</text>
+</svg>

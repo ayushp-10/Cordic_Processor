@@ -1,0 +1,26 @@
+cmos_inverter                                 T=    2 (N=1,P=1)  sumWL=   0.540 um2
+nand_gate                                     T=    4 (N=2,P=2)  sumWL=   1.080 um2
+MUX                                           T=   14 (N=7,P=7)  sumWL=   3.780 um2
+VLSI_Project_4bit_MUXbus_schematic            T=   56 (N=28,P=28)  sumWL=  15.120 um2
+positve_edge_triggered_DFF                    T=   15 (N=8,P=7)  sumWL=   3.960 um2
+REG4                                          T=   60 (N=32,P=28)  sumWL=  15.840 um2
+shifter                                       T=   88 (N=44,P=44)  sumWL=  23.760 um2
+xor_updated                                   T=   16 (N=8,P=8)  sumWL=   4.320 um2
+and_gate                                      T=    6 (N=3,P=3)  sumWL=   1.620 um2
+nor_gate                                      T=    4 (N=2,P=2)  sumWL=   1.440 um2
+or_gate                                       T=    6 (N=3,P=3)  sumWL=   1.980 um2
+VLSI_Project_1B_FU_schematic                  T=   50 (N=25,P=25)  sumWL=  13.860 um2
+VLSI_Project_4B_FULL_ADDER_schematic          T=  200 (N=100,P=100)  sumWL=  55.440 um2
+VLSI_Project_4bit_sub_add_schematic           T=  264 (N=132,P=132)  sumWL=  72.720 um2
+Counters                                      T=   56 (N=29,P=27)  sumWL=  15.660 um2
+ATAN_ROM                                      T=   12 (N=6,P=6)  sumWL=   3.240 um2
+CORDIC_TOP                                    T= 1386 (N=700,P=686)  sumWL= 378.000 um2
+--- CORDIC_TOP children
+VLSI_Project_4bit_MUXbus_schematic            x3  T=  168 ( 12.1%)  WL=  45.360 um2 ( 12.0%)
+REG4                                          x3  T=  180 ( 13.0%)  WL=  47.520 um2 ( 12.6%)
+shifter                                       x2  T=  176 ( 12.7%)  WL=  47.520 um2 ( 12.6%)
+VLSI_Project_4bit_sub_add_schematic           x3  T=  792 ( 57.1%)  WL= 218.160 um2 ( 57.7%)
+Counters                                      x1  T=   56 (  4.0%)  WL=  15.660 um2 (  4.1%)
+ATAN_ROM                                      x1  T=   12 (  0.9%)  WL=   3.240 um2 (  0.9%)
+cmos_inverter                                 x1  T=    2 (  0.1%)  WL=   0.540 um2 (  0.1%)
+TOTAL 1386 377.99999999999994

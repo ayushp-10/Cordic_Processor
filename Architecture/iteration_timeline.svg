@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470">
+<defs></defs>
+<rect width="1100" height="470" fill="#000"/>
+<text x="550.0" y="32" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">One calculation, clock edge by clock edge (θ = 0100 = 0.5 rad)</text>
+<polyline points="100,100 190,100 190,70 280,70 280,100 370,100 370,70 460,70 460,100 550,100 550,70 640,70 640,100 730,100 730,70 820,70 820,100 910,100 910,70 1000,70 1000,100 1090,100" fill="none" stroke="#ffd54f" stroke-width="2"/>
+<text x="80" y="85" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" xml:space="preserve">clk</text>
+<polyline points="190,60 190,420" fill="none" stroke="#2a2f36" stroke-width="1"/>
+<text x="190" y="125" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">edge #1 LOAD</text>
+<polyline points="370,60 370,420" fill="none" stroke="#2a2f36" stroke-width="1"/>
+<text x="370" y="125" fill="#b39ddb" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">edge #2  i=0</text>
+<polyline points="550,60 550,420" fill="none" stroke="#2a2f36" stroke-width="1"/>
+<text x="550" y="125" fill="#b39ddb" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">edge #3  i=1</text>
+<polyline points="730,60 730,420" fill="none" stroke="#2a2f36" stroke-width="1"/>
+<text x="730" y="125" fill="#b39ddb" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">edge #4  i=2</text>
+<polyline points="910,60 910,420" fill="none" stroke="#2a2f36" stroke-width="1"/>
+<text x="910" y="125" fill="#b39ddb" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">edge #5  i=3</text>
+<text x="80" y="183" fill="#4fc3f7" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" font-weight="bold" xml:space="preserve">x</text>
+<text x="190" y="175" fill="#4fc3f7" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0101</text>
+<text x="190" y="199" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.625</text>
+<text x="370" y="175" fill="#4fc3f7" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0101</text>
+<text x="370" y="199" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.625</text>
+<text x="550" y="175" fill="#4fc3f7" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0111</text>
+<text x="550" y="199" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.875</text>
+<text x="730" y="175" fill="#4fc3f7" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0111</text>
+<text x="730" y="199" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.875</text>
+<text x="910" y="175" fill="#4fc3f7" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0111</text>
+<text x="910" y="199" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.875</text>
+<text x="80" y="263" fill="#ff8a65" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" font-weight="bold" xml:space="preserve">y</text>
+<text x="190" y="255" fill="#ff8a65" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0000</text>
+<text x="190" y="279" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.000</text>
+<text x="370" y="255" fill="#ff8a65" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0101</text>
+<text x="370" y="279" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.625</text>
+<text x="550" y="255" fill="#ff8a65" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0011</text>
+<text x="550" y="279" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.375</text>
+<text x="730" y="255" fill="#ff8a65" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0100</text>
+<text x="730" y="279" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.500</text>
+<text x="910" y="255" fill="#ff8a65" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0100</text>
+<text x="910" y="279" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.500</text>
+<text x="80" y="343" fill="#81c784" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" font-weight="bold" xml:space="preserve">z</text>
+<text x="190" y="335" fill="#81c784" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0100</text>
+<text x="190" y="359" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.500</text>
+<text x="370" y="335" fill="#81c784" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1110</text>
+<text x="370" y="359" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">-0.250</text>
+<text x="550" y="335" fill="#81c784" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0010</text>
+<text x="550" y="359" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.250</text>
+<text x="730" y="335" fill="#81c784" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0000</text>
+<text x="730" y="359" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+0.000</text>
+<text x="910" y="335" fill="#81c784" font-size="17" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1111</text>
+<text x="910" y="359" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">-0.125</text>
+<text x="80" y="418" fill="#f48fb1" font-size="16" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" font-weight="bold" xml:space="preserve">d</text>
+<text x="190" y="418" fill="#f48fb1" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">–</text>
+<text x="370" y="418" fill="#f48fb1" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+1</text>
+<text x="550" y="418" fill="#f48fb1" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">−1</text>
+<text x="730" y="418" fill="#f48fb1" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+1</text>
+<text x="910" y="418" fill="#f48fb1" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">+1</text>
+<text x="550" y="452" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">result: cos = 0.875 (true 0.878)   sin = 0.5 (true 0.479)</text>
+</svg>

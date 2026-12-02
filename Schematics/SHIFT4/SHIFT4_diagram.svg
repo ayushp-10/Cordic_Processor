@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470">
+<defs><marker id="ar_b39ddb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b39ddb"/></marker><marker id="ar_fff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff"/></marker></defs>
+<rect width="980" height="470" fill="#000"/>
+<text x="490.0" y="32" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">SHIFT4: slide right by i, copying the sign bit</text>
+<rect x="60" y="80" width="150" height="60" rx="6" fill="#14171c" stroke="#ff8a65" stroke-width="2"/>
+<text x="135" y="110" fill="#ff8a65" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">stage 1</text>
+<rect x="290" y="80" width="150" height="60" rx="6" fill="#14171c" stroke="#ff8a65" stroke-width="2"/>
+<text x="365" y="110" fill="#ff8a65" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">stage 2</text>
+<polyline points="20,110 58,110" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<polyline points="210,110 288,110" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<polyline points="440,110 490,110" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="30" y="92" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">A</text>
+<text x="470" y="92" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Y</text>
+<polyline points="135,175 135,142" fill="none" stroke="#b39ddb" stroke-width="2" marker-end="url(#ar_b39ddb)"/>
+<text x="135" y="190" fill="#b39ddb" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">s0: ≫1 or not</text>
+<polyline points="365,175 365,142" fill="none" stroke="#b39ddb" stroke-width="2" marker-end="url(#ar_b39ddb)"/>
+<text x="365" y="190" fill="#b39ddb" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">s1: ≫2 or not</text>
+<text x="255" y="225" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">6 MUX2 (the sign bit b3 needs no mux)</text>
+<text x="640" y="75" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">example: A = 1100 (−0.5)</text>
+<text x="560" y="120" fill="#b39ddb" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">i = 0</text>
+<rect x="610" y="100" width="36" height="40" rx="4" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="628.0" y="121.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="650" y="100" width="36" height="40" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="668.0" y="121.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="690" y="100" width="36" height="40" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="708.0" y="121.0" fill="#9aa0a6" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<rect x="730" y="100" width="36" height="40" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="748.0" y="121.0" fill="#9aa0a6" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<text x="800" y="120" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">−0.500</text>
+<text x="560" y="178" fill="#b39ddb" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">i = 1</text>
+<rect x="610" y="158" width="36" height="40" rx="4" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="628.0" y="179.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="650" y="158" width="36" height="40" rx="4" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="668.0" y="179.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="690" y="158" width="36" height="40" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="708.0" y="179.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="730" y="158" width="36" height="40" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="748.0" y="179.0" fill="#9aa0a6" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<text x="800" y="178" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">−0.250</text>
+<text x="560" y="236" fill="#b39ddb" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">i = 2</text>
+<rect x="610" y="216" width="36" height="40" rx="4" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="628.0" y="237.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="650" y="216" width="36" height="40" rx="4" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="668.0" y="237.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="690" y="216" width="36" height="40" rx="4" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="708.0" y="237.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="730" y="216" width="36" height="40" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="748.0" y="237.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<text x="800" y="236" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">−0.125</text>
+<text x="560" y="294" fill="#b39ddb" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">i = 3</text>
+<rect x="610" y="274" width="36" height="40" rx="4" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="628.0" y="295.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="650" y="274" width="36" height="40" rx="4" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="668.0" y="295.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="690" y="274" width="36" height="40" rx="4" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="708.0" y="295.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="730" y="274" width="36" height="40" rx="4" fill="#14171c" stroke="#f48fb1" stroke-width="2"/>
+<text x="748.0" y="295.0" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<text x="800" y="294" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">−0.125</text>
+<text x="720" y="350" fill="#f48fb1" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">pink = copies of the sign bit</text>
+<text x="490" y="395" fill="#fff" font-size="16" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">x ≫ i  is the same as  x × 2⁻ⁱ   (½, ¼, ⅛)</text>
+<text x="490" y="430" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">copying the sign keeps negative numbers negative</text>
+</svg>

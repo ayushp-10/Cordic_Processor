@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420">
+<defs><marker id="ar_fff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff"/></marker></defs>
+<rect width="980" height="420" fill="#000"/>
+<text x="490.0" y="32" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">REG4: hold a 4-bit value until the next clock edge</text>
+<rect x="60" y="110" width="90" height="110" rx="6" fill="#14171c" stroke="#4fc3f7" stroke-width="2"/>
+<text x="105" y="150" fill="#4fc3f7" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">DFF</text>
+<text x="105" y="185" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">bit 3</text>
+<polyline points="105,70 105,108" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="105" y="60" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">D&lt;3&gt;</text>
+<polyline points="105,220 105,268" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="105" y="282" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Q&lt;3&gt;</text>
+<polygon points="60,200 72,207 60,214" fill="#14171c" stroke="#fff" stroke-width="1.5"/>
+<rect x="180" y="110" width="90" height="110" rx="6" fill="#14171c" stroke="#4fc3f7" stroke-width="2"/>
+<text x="225" y="150" fill="#4fc3f7" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">DFF</text>
+<text x="225" y="185" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">bit 2</text>
+<polyline points="225,70 225,108" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="225" y="60" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">D&lt;2&gt;</text>
+<polyline points="225,220 225,268" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="225" y="282" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Q&lt;2&gt;</text>
+<polygon points="180,200 192,207 180,214" fill="#14171c" stroke="#fff" stroke-width="1.5"/>
+<rect x="300" y="110" width="90" height="110" rx="6" fill="#14171c" stroke="#4fc3f7" stroke-width="2"/>
+<text x="345" y="150" fill="#4fc3f7" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">DFF</text>
+<text x="345" y="185" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">bit 1</text>
+<polyline points="345,70 345,108" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="345" y="60" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">D&lt;1&gt;</text>
+<polyline points="345,220 345,268" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="345" y="282" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Q&lt;1&gt;</text>
+<polygon points="300,200 312,207 300,214" fill="#14171c" stroke="#fff" stroke-width="1.5"/>
+<rect x="420" y="110" width="90" height="110" rx="6" fill="#14171c" stroke="#4fc3f7" stroke-width="2"/>
+<text x="465" y="150" fill="#4fc3f7" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">DFF</text>
+<text x="465" y="185" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">bit 0</text>
+<polyline points="465,70 465,108" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="465" y="60" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">D&lt;0&gt;</text>
+<polyline points="465,220 465,268" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="465" y="282" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Q&lt;0&gt;</text>
+<polygon points="420,200 432,207 420,214" fill="#14171c" stroke="#fff" stroke-width="1.5"/>
+<polyline points="30,330 510,330" fill="none" stroke="#ffd54f" stroke-width="2"/>
+<text x="30" y="350" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">clk (shared)</text>
+<polyline points="30,375 510,375" fill="none" stroke="#f48fb1" stroke-width="2"/>
+<text x="30" y="395" fill="#f48fb1" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">rst_n (active-low, shared)</text>
+<polyline points="52,330 52,207 60,207" fill="none" stroke="#ffd54f" stroke-width="1.5"/>
+<polyline points="140,375 140,222" fill="none" stroke="#f48fb1" stroke-width="1.5"/>
+<polyline points="172,330 172,207 180,207" fill="none" stroke="#ffd54f" stroke-width="1.5"/>
+<polyline points="260,375 260,222" fill="none" stroke="#f48fb1" stroke-width="1.5"/>
+<polyline points="292,330 292,207 300,207" fill="none" stroke="#ffd54f" stroke-width="1.5"/>
+<polyline points="380,375 380,222" fill="none" stroke="#f48fb1" stroke-width="1.5"/>
+<polyline points="412,330 412,207 420,207" fill="none" stroke="#ffd54f" stroke-width="1.5"/>
+<polyline points="500,375 500,222" fill="none" stroke="#f48fb1" stroke-width="1.5"/>
+<text x="770" y="80" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Q only changes on a rising clock edge</text>
+<text x="580" y="135" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" xml:space="preserve">clk</text>
+<polyline points="590,150 635,150 635,120 680,120 680,150 725,150 725,120 770,120 770,150 815,150 815,120 860,120 860,150 905,150 905,120 950,120" fill="none" stroke="#ffd54f" stroke-width="2"/>
+<polyline points="590,190 660,190" fill="none" stroke="#9aa0a6" stroke-width="2"/>
+<text x="625" y="180" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0101</text>
+<polyline points="660,190 950,190" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="790" y="180" fill="#fff" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0111</text>
+<text x="580" y="190" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" xml:space="preserve">D</text>
+<polyline points="590,260 725,260" fill="none" stroke="#9aa0a6" stroke-width="2"/>
+<text x="655" y="250" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0101</text>
+<polyline points="725,260 950,260" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+<text x="830" y="250" fill="#4fc3f7" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0111</text>
+<text x="580" y="260" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" xml:space="preserve">Q</text>
+<polyline points="725,120 725,270" fill="none" stroke="#ffd54f" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="725" y="300" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">edge: Q ← D</text>
+</svg>

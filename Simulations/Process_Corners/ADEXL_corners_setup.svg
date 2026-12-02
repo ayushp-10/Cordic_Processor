@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600">
+<rect width="1400" height="600" fill="#000"/>
+<text x="700.0" y="30" fill="#fff" font-size="22" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">ADE XL → Corners Setup (Task 4: five process corners)</text>
+<rect x="40" y="70" width="1320" height="380" fill="#1b1f24" stroke="#888" stroke-width="1.5" rx="4"/>
+<rect x="40" y="70" width="1320" height="30" fill="#2d333b" stroke="#888" stroke-width="1.5" rx="4"/>
+<text x="52" y="85" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">Corners Setup — VLSI_Project TB_CORDIC adexl</text>
+<rect x="60" y="120" width="300" height="34" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="68" y="137.0" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">Parameter</text>
+<rect x="360" y="120" width="190" height="34" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="368" y="137.0" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">Nominal</text>
+<rect x="550" y="120" width="190" height="34" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="558" y="137.0" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">C_FF</text>
+<rect x="740" y="120" width="190" height="34" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="748" y="137.0" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">C_SS</text>
+<rect x="930" y="120" width="190" height="34" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="938" y="137.0" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">C_FS</text>
+<rect x="1120" y="120" width="190" height="34" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1128" y="137.0" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">C_SF</text>
+<rect x="60" y="154" width="300" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="68" y="171.0" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Enable</text>
+<rect x="360" y="154" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="368" y="171.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">☑</text>
+<rect x="550" y="154" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="558" y="171.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">☑</text>
+<rect x="740" y="154" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="748" y="171.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">☑</text>
+<rect x="930" y="154" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="938" y="171.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">☑</text>
+<rect x="1120" y="154" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1128" y="171.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">☑</text>
+<rect x="60" y="188" width="300" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="68" y="205.0" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Temperature</text>
+<rect x="360" y="188" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="368" y="205.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">27</text>
+<rect x="550" y="188" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="558" y="205.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">27</text>
+<rect x="740" y="188" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="748" y="205.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">27</text>
+<rect x="930" y="188" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="938" y="205.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">27</text>
+<rect x="1120" y="188" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1128" y="205.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">27</text>
+<rect x="60" y="222" width="300" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="68" y="239.0" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Model: gpdk.scs  section</text>
+<rect x="360" y="222" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="368" y="239.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">NN</text>
+<rect x="550" y="222" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="558" y="239.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">FF</text>
+<rect x="740" y="222" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="748" y="239.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">SS</text>
+<rect x="930" y="222" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="938" y="239.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">FS</text>
+<rect x="1120" y="222" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1128" y="239.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">SF</text>
+<rect x="60" y="256" width="300" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="68" y="273.0" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">VDD</text>
+<rect x="360" y="256" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="368" y="273.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1.8</text>
+<rect x="550" y="256" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="558" y="273.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1.8</text>
+<rect x="740" y="256" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="748" y="273.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1.8</text>
+<rect x="930" y="256" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="938" y="273.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1.8</text>
+<rect x="1120" y="256" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1128" y="273.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1.8</text>
+<rect x="60" y="290" width="300" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="68" y="307.0" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Tests</text>
+<rect x="360" y="290" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="368" y="307.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">TB_CORDIC</text>
+<rect x="550" y="290" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="558" y="307.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">TB_CORDIC</text>
+<rect x="740" y="290" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="748" y="307.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">TB_CORDIC</text>
+<rect x="930" y="290" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="938" y="307.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">TB_CORDIC</text>
+<rect x="1120" y="290" width="190" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1128" y="307.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">TB_CORDIC</text>
+<text x="60" y="350" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Buttons in this form:  [+ Add corner]   [Copy corner]   [Model Files…]   [Add Variable]   [OK]</text>
+<text x="60" y="380" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Nominal = whatever is in Setup → Model Libraries of the ADE L state (the TT/NN run).</text>
+<rect x="40" y="470" width="1320" height="72" fill="#0d1117" stroke="#555" stroke-width="1.5" rx="6"/>
+<text x="54" y="492" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Model row: click 'Model Files…' → Add the gpdk model file → set its Section per corner.</text>
+<text x="54" y="516" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Each column is one simulation. Run with Run mode = 'Single Run, Sweeps and Corners' (green ▶).</text>
+</svg>

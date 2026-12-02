@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="400" viewBox="0 0 980 400">
+<defs><marker id="ar_4fc3f7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4fc3f7"/></marker><marker id="ar_ff8a65" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff8a65"/></marker><marker id="ar_ffd54f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd54f"/></marker><marker id="ar_fff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff"/></marker></defs>
+<rect width="980" height="400" fill="#000"/>
+<text x="490.0" y="32" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">MUX2_4: pick the start value or the loop value</text>
+<polygon points="310,90 430,130 430,270 310,310" fill="#14171c" stroke="#ffd54f" stroke-width="2"/>
+<text x="370" y="200" fill="#ffd54f" font-size="16" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">MUX2_4</text>
+<text x="325" y="150" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">A</text>
+<text x="325" y="250" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">B</text>
+<polyline points="200,150 310,150" fill="none" stroke="#ff8a65" stroke-width="2" marker-end="url(#ar_ff8a65)"/>
+<text x="190" y="140" fill="#ff8a65" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" xml:space="preserve">A: loop value</text>
+<text x="190" y="162" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" xml:space="preserve">(from ADDSUB4)</text>
+<polyline points="200,250 310,250" fill="none" stroke="#4fc3f7" stroke-width="2" marker-end="url(#ar_4fc3f7)"/>
+<text x="190" y="240" fill="#4fc3f7" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" xml:space="preserve">B: start value</text>
+<text x="190" y="262" fill="#9aa0a6" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="end" dominant-baseline="middle" xml:space="preserve">(K, 0 or θ)</text>
+<polyline points="370,360 370,292" fill="none" stroke="#ffd54f" stroke-width="2" marker-end="url(#ar_ffd54f)"/>
+<text x="370" y="375" fill="#ffd54f" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">S = LOAD</text>
+<polyline points="430,200 540,200" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="485" y="182" fill="#fff" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Y → REG4</text>
+<rect x="620" y="90" width="330" height="90" rx="6" fill="#14171c" stroke="#4fc3f7" stroke-width="2"/>
+<text x="785" y="118" fill="#4fc3f7" font-size="16" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">LOAD = 1   →   Y = B</text>
+<text x="785" y="152" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">load the start values</text>
+<rect x="620" y="220" width="330" height="90" rx="6" fill="#14171c" stroke="#ff8a65" stroke-width="2"/>
+<text x="785" y="248" fill="#ff8a65" font-size="16" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">LOAD = 0   →   Y = A</text>
+<text x="785" y="282" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">keep looping</text>
+<text x="785" y="345" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">x: B = 0101 (K)   y: B = 0000   z: B = θ</text>
+</svg>

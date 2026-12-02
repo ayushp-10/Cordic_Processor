@@ -1,0 +1,5402 @@
+Point,Test,Output,Nominal,Spec,Weight,Pass/Fail
+Parameters: mc_iteration=1,,,,,,
+1,TRAN,/V1/MINUS,,,,
+1,TRAN,/V1/PLUS,,,,
+1,TRAN,x1,5,range 4.5 5.5,,pass
+1,TRAN,x2,5,range 4.5 5.5,,pass
+1,TRAN,x3,7,range 6.5 7.5,,pass
+1,TRAN,x4,7,range 6.5 7.5,,pass
+1,TRAN,x5,7,range 6.5 7.5,,pass
+1,TRAN,y1,21.01e-6,range -0.5 0.5,,pass
+1,TRAN,y2,5,range 4.5 5.5,,pass
+1,TRAN,y3,3,range 2.5 3.5,,pass
+1,TRAN,y4,4,range 3.5 4.5,,pass
+1,TRAN,y5,4,range 3.5 4.5,,pass
+1,TRAN,Pavg,2.795e-3,,,
+1,TRAN,E_comp,48.91e-12,,,
+1,TRAN,arr_x,1.078e-9,,,
+1,TRAN,arr_y,502.9e-12,,,
+1,TRAN,arr_z,674.1e-12,,,
+Parameters: mc_iteration=2,,,,,,
+2,TRAN,/V1/MINUS,,,,
+2,TRAN,/V1/PLUS,,,,
+2,TRAN,x1,5,range 4.5 5.5,,pass
+2,TRAN,x2,5,range 4.5 5.5,,pass
+2,TRAN,x3,7,range 6.5 7.5,,pass
+2,TRAN,x4,7,range 6.5 7.5,,pass
+2,TRAN,x5,7,range 6.5 7.5,,pass
+2,TRAN,y1,21.32e-6,range -0.5 0.5,,pass
+2,TRAN,y2,5,range 4.5 5.5,,pass
+2,TRAN,y3,3,range 2.5 3.5,,pass
+2,TRAN,y4,4,range 3.5 4.5,,pass
+2,TRAN,y5,4,range 3.5 4.5,,pass
+2,TRAN,Pavg,2.999e-3,,,
+2,TRAN,E_comp,52.49e-12,,,
+2,TRAN,arr_x,1.051e-9,,,
+2,TRAN,arr_y,503.3e-12,,,
+2,TRAN,arr_z,675.1e-12,,,
+Parameters: mc_iteration=3,,,,,,
+3,TRAN,/V1/MINUS,,,,
+3,TRAN,/V1/PLUS,,,,
+3,TRAN,x1,5,range 4.5 5.5,,pass
+3,TRAN,x2,5,range 4.5 5.5,,pass
+3,TRAN,x3,7,range 6.5 7.5,,pass
+3,TRAN,x4,7,range 6.5 7.5,,pass
+3,TRAN,x5,7,range 6.5 7.5,,pass
+3,TRAN,y1,26.03e-6,range -0.5 0.5,,pass
+3,TRAN,y2,5,range 4.5 5.5,,pass
+3,TRAN,y3,3,range 2.5 3.5,,pass
+3,TRAN,y4,4,range 3.5 4.5,,pass
+3,TRAN,y5,4,range 3.5 4.5,,pass
+3,TRAN,Pavg,2.917e-3,,,
+3,TRAN,E_comp,51.05e-12,,,
+3,TRAN,arr_x,1.065e-9,,,
+3,TRAN,arr_y,508.9e-12,,,
+3,TRAN,arr_z,691.7e-12,,,
+Parameters: mc_iteration=4,,,,,,
+4,TRAN,/V1/MINUS,,,,
+4,TRAN,/V1/PLUS,,,,
+4,TRAN,x1,5,range 4.5 5.5,,pass
+4,TRAN,x2,5,range 4.5 5.5,,pass
+4,TRAN,x3,7,range 6.5 7.5,,pass
+4,TRAN,x4,7,range 6.5 7.5,,pass
+4,TRAN,x5,7,range 6.5 7.5,,pass
+4,TRAN,y1,13.75e-6,range -0.5 0.5,,pass
+4,TRAN,y2,5,range 4.5 5.5,,pass
+4,TRAN,y3,3,range 2.5 3.5,,pass
+4,TRAN,y4,4,range 3.5 4.5,,pass
+4,TRAN,y5,4,range 3.5 4.5,,pass
+4,TRAN,Pavg,3.077e-3,,,
+4,TRAN,E_comp,53.85e-12,,,
+4,TRAN,arr_x,1.108e-9,,,
+4,TRAN,arr_y,533.8e-12,,,
+4,TRAN,arr_z,716.4e-12,,,
+Parameters: mc_iteration=5,,,,,,
+5,TRAN,/V1/MINUS,,,,
+5,TRAN,/V1/PLUS,,,,
+5,TRAN,x1,5,range 4.5 5.5,,pass
+5,TRAN,x2,5,range 4.5 5.5,,pass
+5,TRAN,x3,7,range 6.5 7.5,,pass
+5,TRAN,x4,7,range 6.5 7.5,,pass
+5,TRAN,x5,7,range 6.5 7.5,,pass
+5,TRAN,y1,28.63e-6,range -0.5 0.5,,pass
+5,TRAN,y2,5,range 4.5 5.5,,pass
+5,TRAN,y3,3,range 2.5 3.5,,pass
+5,TRAN,y4,4,range 3.5 4.5,,pass
+5,TRAN,y5,4,range 3.5 4.5,,pass
+5,TRAN,Pavg,3.185e-3,,,
+5,TRAN,E_comp,55.73e-12,,,
+5,TRAN,arr_x,1.123e-9,,,
+5,TRAN,arr_y,544.5e-12,,,
+5,TRAN,arr_z,731e-12,,,
+Parameters: mc_iteration=6,,,,,,
+6,TRAN,/V1/MINUS,,,,
+6,TRAN,/V1/PLUS,,,,
+6,TRAN,x1,5,range 4.5 5.5,,pass
+6,TRAN,x2,5,range 4.5 5.5,,pass
+6,TRAN,x3,7,range 6.5 7.5,,pass
+6,TRAN,x4,7,range 6.5 7.5,,pass
+6,TRAN,x5,7,range 6.5 7.5,,pass
+6,TRAN,y1,19.16e-6,range -0.5 0.5,,pass
+6,TRAN,y2,5,range 4.5 5.5,,pass
+6,TRAN,y3,3,range 2.5 3.5,,pass
+6,TRAN,y4,4,range 3.5 4.5,,pass
+6,TRAN,y5,4,range 3.5 4.5,,pass
+6,TRAN,Pavg,2.931e-3,,,
+6,TRAN,E_comp,51.29e-12,,,
+6,TRAN,arr_x,1.059e-9,,,
+6,TRAN,arr_y,504.2e-12,,,
+6,TRAN,arr_z,679.5e-12,,,
+Parameters: mc_iteration=7,,,,,,
+7,TRAN,/V1/MINUS,,,,
+7,TRAN,/V1/PLUS,,,,
+7,TRAN,x1,5,range 4.5 5.5,,pass
+7,TRAN,x2,5,range 4.5 5.5,,pass
+7,TRAN,x3,7,range 6.5 7.5,,pass
+7,TRAN,x4,7,range 6.5 7.5,,pass
+7,TRAN,x5,7,range 6.5 7.5,,pass
+7,TRAN,y1,20.01e-6,range -0.5 0.5,,pass
+7,TRAN,y2,5,range 4.5 5.5,,pass
+7,TRAN,y3,3,range 2.5 3.5,,pass
+7,TRAN,y4,4,range 3.5 4.5,,pass
+7,TRAN,y5,4,range 3.5 4.5,,pass
+7,TRAN,Pavg,3.21e-3,,,
+7,TRAN,E_comp,56.18e-12,,,
+7,TRAN,arr_x,1.052e-9,,,
+7,TRAN,arr_y,503.3e-12,,,
+7,TRAN,arr_z,685.5e-12,,,
+Parameters: mc_iteration=8,,,,,,
+8,TRAN,/V1/MINUS,,,,
+8,TRAN,/V1/PLUS,,,,
+8,TRAN,x1,5,range 4.5 5.5,,pass
+8,TRAN,x2,5,range 4.5 5.5,,pass
+8,TRAN,x3,7,range 6.5 7.5,,pass
+8,TRAN,x4,7,range 6.5 7.5,,pass
+8,TRAN,x5,7,range 6.5 7.5,,pass
+8,TRAN,y1,24.4e-6,range -0.5 0.5,,pass
+8,TRAN,y2,5,range 4.5 5.5,,pass
+8,TRAN,y3,3,range 2.5 3.5,,pass
+8,TRAN,y4,4,range 3.5 4.5,,pass
+8,TRAN,y5,4,range 3.5 4.5,,pass
+8,TRAN,Pavg,3.245e-3,,,
+8,TRAN,E_comp,56.79e-12,,,
+8,TRAN,arr_x,1.323e-9,,,
+8,TRAN,arr_y,624.1e-12,,,
+8,TRAN,arr_z,845.1e-12,,,
+Parameters: mc_iteration=9,,,,,,
+9,TRAN,/V1/MINUS,,,,
+9,TRAN,/V1/PLUS,,,,
+9,TRAN,x1,5,range 4.5 5.5,,pass
+9,TRAN,x2,5,range 4.5 5.5,,pass
+9,TRAN,x3,7,range 6.5 7.5,,pass
+9,TRAN,x4,7,range 6.5 7.5,,pass
+9,TRAN,x5,7,range 6.5 7.5,,pass
+9,TRAN,y1,20.96e-6,range -0.5 0.5,,pass
+9,TRAN,y2,5,range 4.5 5.5,,pass
+9,TRAN,y3,3,range 2.5 3.5,,pass
+9,TRAN,y4,4,range 3.5 4.5,,pass
+9,TRAN,y5,4,range 3.5 4.5,,pass
+9,TRAN,Pavg,3.085e-3,,,
+9,TRAN,E_comp,53.98e-12,,,
+9,TRAN,arr_x,1.129e-9,,,
+9,TRAN,arr_y,533.4e-12,,,
+9,TRAN,arr_z,710.8e-12,,,
+Parameters: mc_iteration=10,,,,,,
+10,TRAN,/V1/MINUS,,,,
+10,TRAN,/V1/PLUS,,,,
+10,TRAN,x1,5,range 4.5 5.5,,pass
+10,TRAN,x2,5,range 4.5 5.5,,pass
+10,TRAN,x3,7,range 6.5 7.5,,pass
+10,TRAN,x4,7,range 6.5 7.5,,pass
+10,TRAN,x5,7,range 6.5 7.5,,pass
+10,TRAN,y1,24.52e-6,range -0.5 0.5,,pass
+10,TRAN,y2,5,range 4.5 5.5,,pass
+10,TRAN,y3,3,range 2.5 3.5,,pass
+10,TRAN,y4,4,range 3.5 4.5,,pass
+10,TRAN,y5,4,range 3.5 4.5,,pass
+10,TRAN,Pavg,3.057e-3,,,
+10,TRAN,E_comp,53.5e-12,,,
+10,TRAN,arr_x,1.245e-9,,,
+10,TRAN,arr_y,584.8e-12,,,
+10,TRAN,arr_z,785.3e-12,,,
+Parameters: mc_iteration=11,,,,,,
+11,TRAN,/V1/MINUS,,,,
+11,TRAN,/V1/PLUS,,,,
+11,TRAN,x1,5,range 4.5 5.5,,pass
+11,TRAN,x2,5,range 4.5 5.5,,pass
+11,TRAN,x3,7,range 6.5 7.5,,pass
+11,TRAN,x4,7,range 6.5 7.5,,pass
+11,TRAN,x5,7,range 6.5 7.5,,pass
+11,TRAN,y1,18.61e-6,range -0.5 0.5,,pass
+11,TRAN,y2,5,range 4.5 5.5,,pass
+11,TRAN,y3,3,range 2.5 3.5,,pass
+11,TRAN,y4,4,range 3.5 4.5,,pass
+11,TRAN,y5,4,range 3.5 4.5,,pass
+11,TRAN,Pavg,2.953e-3,,,
+11,TRAN,E_comp,51.67e-12,,,
+11,TRAN,arr_x,1.245e-9,,,
+11,TRAN,arr_y,560.8e-12,,,
+11,TRAN,arr_z,749.6e-12,,,
+Parameters: mc_iteration=12,,,,,,
+12,TRAN,/V1/MINUS,,,,
+12,TRAN,/V1/PLUS,,,,
+12,TRAN,x1,5,range 4.5 5.5,,pass
+12,TRAN,x2,5,range 4.5 5.5,,pass
+12,TRAN,x3,7,range 6.5 7.5,,pass
+12,TRAN,x4,7,range 6.5 7.5,,pass
+12,TRAN,x5,7,range 6.5 7.5,,pass
+12,TRAN,y1,32.36e-6,range -0.5 0.5,,pass
+12,TRAN,y2,5,range 4.5 5.5,,pass
+12,TRAN,y3,3,range 2.5 3.5,,pass
+12,TRAN,y4,4,range 3.5 4.5,,pass
+12,TRAN,y5,4,range 3.5 4.5,,pass
+12,TRAN,Pavg,3.173e-3,,,
+12,TRAN,E_comp,55.52e-12,,,
+12,TRAN,arr_x,1.287e-9,,,
+12,TRAN,arr_y,593.9e-12,,,
+12,TRAN,arr_z,797.5e-12,,,
+Parameters: mc_iteration=13,,,,,,
+13,TRAN,/V1/MINUS,,,,
+13,TRAN,/V1/PLUS,,,,
+13,TRAN,x1,5,range 4.5 5.5,,pass
+13,TRAN,x2,5,range 4.5 5.5,,pass
+13,TRAN,x3,7,range 6.5 7.5,,pass
+13,TRAN,x4,7,range 6.5 7.5,,pass
+13,TRAN,x5,7,range 6.5 7.5,,pass
+13,TRAN,y1,23.25e-6,range -0.5 0.5,,pass
+13,TRAN,y2,5,range 4.5 5.5,,pass
+13,TRAN,y3,3,range 2.5 3.5,,pass
+13,TRAN,y4,4,range 3.5 4.5,,pass
+13,TRAN,y5,4,range 3.5 4.5,,pass
+13,TRAN,Pavg,3.126e-3,,,
+13,TRAN,E_comp,54.7e-12,,,
+13,TRAN,arr_x,1.106e-9,,,
+13,TRAN,arr_y,526.4e-12,,,
+13,TRAN,arr_z,707.9e-12,,,
+Parameters: mc_iteration=14,,,,,,
+14,TRAN,/V1/MINUS,,,,
+14,TRAN,/V1/PLUS,,,,
+14,TRAN,x1,5,range 4.5 5.5,,pass
+14,TRAN,x2,5,range 4.5 5.5,,pass
+14,TRAN,x3,7,range 6.5 7.5,,pass
+14,TRAN,x4,7,range 6.5 7.5,,pass
+14,TRAN,x5,7,range 6.5 7.5,,pass
+14,TRAN,y1,17.33e-6,range -0.5 0.5,,pass
+14,TRAN,y2,5,range 4.5 5.5,,pass
+14,TRAN,y3,3,range 2.5 3.5,,pass
+14,TRAN,y4,4,range 3.5 4.5,,pass
+14,TRAN,y5,4,range 3.5 4.5,,pass
+14,TRAN,Pavg,3.219e-3,,,
+14,TRAN,E_comp,56.33e-12,,,
+14,TRAN,arr_x,914e-12,,,
+14,TRAN,arr_y,441.9e-12,,,
+14,TRAN,arr_z,599.2e-12,,,
+Parameters: mc_iteration=15,,,,,,
+15,TRAN,/V1/MINUS,,,,
+15,TRAN,/V1/PLUS,,,,
+15,TRAN,x1,5,range 4.5 5.5,,pass
+15,TRAN,x2,5,range 4.5 5.5,,pass
+15,TRAN,x3,7,range 6.5 7.5,,pass
+15,TRAN,x4,7,range 6.5 7.5,,pass
+15,TRAN,x5,7,range 6.5 7.5,,pass
+15,TRAN,y1,21.76e-6,range -0.5 0.5,,pass
+15,TRAN,y2,5,range 4.5 5.5,,pass
+15,TRAN,y3,3,range 2.5 3.5,,pass
+15,TRAN,y4,4,range 3.5 4.5,,pass
+15,TRAN,y5,4,range 3.5 4.5,,pass
+15,TRAN,Pavg,3.007e-3,,,
+15,TRAN,E_comp,52.62e-12,,,
+15,TRAN,arr_x,1.076e-9,,,
+15,TRAN,arr_y,514e-12,,,
+15,TRAN,arr_z,693e-12,,,
+Parameters: mc_iteration=16,,,,,,
+16,TRAN,/V1/MINUS,,,,
+16,TRAN,/V1/PLUS,,,,
+16,TRAN,x1,5,range 4.5 5.5,,pass
+16,TRAN,x2,5,range 4.5 5.5,,pass
+16,TRAN,x3,7,range 6.5 7.5,,pass
+16,TRAN,x4,7,range 6.5 7.5,,pass
+16,TRAN,x5,7,range 6.5 7.5,,pass
+16,TRAN,y1,29.25e-6,range -0.5 0.5,,pass
+16,TRAN,y2,5,range 4.5 5.5,,pass
+16,TRAN,y3,3,range 2.5 3.5,,pass
+16,TRAN,y4,4,range 3.5 4.5,,pass
+16,TRAN,y5,4,range 3.5 4.5,,pass
+16,TRAN,Pavg,3.257e-3,,,
+16,TRAN,E_comp,57.01e-12,,,
+16,TRAN,arr_x,1.082e-9,,,
+16,TRAN,arr_y,515.3e-12,,,
+16,TRAN,arr_z,696.1e-12,,,
+Parameters: mc_iteration=17,,,,,,
+17,TRAN,/V1/MINUS,,,,
+17,TRAN,/V1/PLUS,,,,
+17,TRAN,x1,5,range 4.5 5.5,,pass
+17,TRAN,x2,5,range 4.5 5.5,,pass
+17,TRAN,x3,7,range 6.5 7.5,,pass
+17,TRAN,x4,7,range 6.5 7.5,,pass
+17,TRAN,x5,7,range 6.5 7.5,,pass
+17,TRAN,y1,23.68e-6,range -0.5 0.5,,pass
+17,TRAN,y2,5,range 4.5 5.5,,pass
+17,TRAN,y3,3,range 2.5 3.5,,pass
+17,TRAN,y4,4,range 3.5 4.5,,pass
+17,TRAN,y5,4,range 3.5 4.5,,pass
+17,TRAN,Pavg,2.988e-3,,,
+17,TRAN,E_comp,52.29e-12,,,
+17,TRAN,arr_x,1.226e-9,,,
+17,TRAN,arr_y,562.3e-12,,,
+17,TRAN,arr_z,753.8e-12,,,
+Parameters: mc_iteration=18,,,,,,
+18,TRAN,/V1/MINUS,,,,
+18,TRAN,/V1/PLUS,,,,
+18,TRAN,x1,5,range 4.5 5.5,,pass
+18,TRAN,x2,5,range 4.5 5.5,,pass
+18,TRAN,x3,7,range 6.5 7.5,,pass
+18,TRAN,x4,7,range 6.5 7.5,,pass
+18,TRAN,x5,7,range 6.5 7.5,,pass
+18,TRAN,y1,14.58e-6,range -0.5 0.5,,pass
+18,TRAN,y2,5,range 4.5 5.5,,pass
+18,TRAN,y3,3,range 2.5 3.5,,pass
+18,TRAN,y4,4,range 3.5 4.5,,pass
+18,TRAN,y5,4,range 3.5 4.5,,pass
+18,TRAN,Pavg,2.954e-3,,,
+18,TRAN,E_comp,51.69e-12,,,
+18,TRAN,arr_x,1.077e-9,,,
+18,TRAN,arr_y,501.6e-12,,,
+18,TRAN,arr_z,674.1e-12,,,
+Parameters: mc_iteration=19,,,,,,
+19,TRAN,/V1/MINUS,,,,
+19,TRAN,/V1/PLUS,,,,
+19,TRAN,x1,5,range 4.5 5.5,,pass
+19,TRAN,x2,5,range 4.5 5.5,,pass
+19,TRAN,x3,7,range 6.5 7.5,,pass
+19,TRAN,x4,7,range 6.5 7.5,,pass
+19,TRAN,x5,7,range 6.5 7.5,,pass
+19,TRAN,y1,21.75e-6,range -0.5 0.5,,pass
+19,TRAN,y2,5,range 4.5 5.5,,pass
+19,TRAN,y3,3,range 2.5 3.5,,pass
+19,TRAN,y4,4,range 3.5 4.5,,pass
+19,TRAN,y5,4,range 3.5 4.5,,pass
+19,TRAN,Pavg,3.173e-3,,,
+19,TRAN,E_comp,55.52e-12,,,
+19,TRAN,arr_x,1.147e-9,,,
+19,TRAN,arr_y,544.1e-12,,,
+19,TRAN,arr_z,729e-12,,,
+Parameters: mc_iteration=20,,,,,,
+20,TRAN,/V1/MINUS,,,,
+20,TRAN,/V1/PLUS,,,,
+20,TRAN,x1,5,range 4.5 5.5,,pass
+20,TRAN,x2,5,range 4.5 5.5,,pass
+20,TRAN,x3,7,range 6.5 7.5,,pass
+20,TRAN,x4,7,range 6.5 7.5,,pass
+20,TRAN,x5,7,range 6.5 7.5,,pass
+20,TRAN,y1,16.28e-6,range -0.5 0.5,,pass
+20,TRAN,y2,5,range 4.5 5.5,,pass
+20,TRAN,y3,3,range 2.5 3.5,,pass
+20,TRAN,y4,4,range 3.5 4.5,,pass
+20,TRAN,y5,4,range 3.5 4.5,,pass
+20,TRAN,Pavg,3.116e-3,,,
+20,TRAN,E_comp,54.54e-12,,,
+20,TRAN,arr_x,1.111e-9,,,
+20,TRAN,arr_y,515e-12,,,
+20,TRAN,arr_z,681.4e-12,,,
+Parameters: mc_iteration=21,,,,,,
+21,TRAN,/V1/MINUS,,,,
+21,TRAN,/V1/PLUS,,,,
+21,TRAN,x1,5,range 4.5 5.5,,pass
+21,TRAN,x2,5,range 4.5 5.5,,pass
+21,TRAN,x3,7,range 6.5 7.5,,pass
+21,TRAN,x4,7,range 6.5 7.5,,pass
+21,TRAN,x5,7,range 6.5 7.5,,pass
+21,TRAN,y1,20.21e-6,range -0.5 0.5,,pass
+21,TRAN,y2,5,range 4.5 5.5,,pass
+21,TRAN,y3,3,range 2.5 3.5,,pass
+21,TRAN,y4,4,range 3.5 4.5,,pass
+21,TRAN,y5,4,range 3.5 4.5,,pass
+21,TRAN,Pavg,3.089e-3,,,
+21,TRAN,E_comp,54.05e-12,,,
+21,TRAN,arr_x,1.084e-9,,,
+21,TRAN,arr_y,519.7e-12,,,
+21,TRAN,arr_z,705.5e-12,,,
+Parameters: mc_iteration=22,,,,,,
+22,TRAN,/V1/MINUS,,,,
+22,TRAN,/V1/PLUS,,,,
+22,TRAN,x1,5,range 4.5 5.5,,pass
+22,TRAN,x2,5,range 4.5 5.5,,pass
+22,TRAN,x3,7,range 6.5 7.5,,pass
+22,TRAN,x4,7,range 6.5 7.5,,pass
+22,TRAN,x5,7,range 6.5 7.5,,pass
+22,TRAN,y1,22.89e-6,range -0.5 0.5,,pass
+22,TRAN,y2,5,range 4.5 5.5,,pass
+22,TRAN,y3,3,range 2.5 3.5,,pass
+22,TRAN,y4,4,range 3.5 4.5,,pass
+22,TRAN,y5,4,range 3.5 4.5,,pass
+22,TRAN,Pavg,3.045e-3,,,
+22,TRAN,E_comp,53.29e-12,,,
+22,TRAN,arr_x,1.199e-9,,,
+22,TRAN,arr_y,560.4e-12,,,
+22,TRAN,arr_z,746.6e-12,,,
+Parameters: mc_iteration=23,,,,,,
+23,TRAN,/V1/MINUS,,,,
+23,TRAN,/V1/PLUS,,,,
+23,TRAN,x1,5,range 4.5 5.5,,pass
+23,TRAN,x2,5,range 4.5 5.5,,pass
+23,TRAN,x3,7,range 6.5 7.5,,pass
+23,TRAN,x4,7,range 6.5 7.5,,pass
+23,TRAN,x5,7,range 6.5 7.5,,pass
+23,TRAN,y1,19.31e-6,range -0.5 0.5,,pass
+23,TRAN,y2,5,range 4.5 5.5,,pass
+23,TRAN,y3,3,range 2.5 3.5,,pass
+23,TRAN,y4,4,range 3.5 4.5,,pass
+23,TRAN,y5,4,range 3.5 4.5,,pass
+23,TRAN,Pavg,3.189e-3,,,
+23,TRAN,E_comp,55.81e-12,,,
+23,TRAN,arr_x,1.167e-9,,,
+23,TRAN,arr_y,556.8e-12,,,
+23,TRAN,arr_z,755.4e-12,,,
+Parameters: mc_iteration=24,,,,,,
+24,TRAN,/V1/MINUS,,,,
+24,TRAN,/V1/PLUS,,,,
+24,TRAN,x1,5,range 4.5 5.5,,pass
+24,TRAN,x2,5,range 4.5 5.5,,pass
+24,TRAN,x3,7,range 6.5 7.5,,pass
+24,TRAN,x4,7,range 6.5 7.5,,pass
+24,TRAN,x5,7,range 6.5 7.5,,pass
+24,TRAN,y1,27.32e-6,range -0.5 0.5,,pass
+24,TRAN,y2,5,range 4.5 5.5,,pass
+24,TRAN,y3,3,range 2.5 3.5,,pass
+24,TRAN,y4,4,range 3.5 4.5,,pass
+24,TRAN,y5,4,range 3.5 4.5,,pass
+24,TRAN,Pavg,2.97e-3,,,
+24,TRAN,E_comp,51.98e-12,,,
+24,TRAN,arr_x,1.183e-9,,,
+24,TRAN,arr_y,557.7e-12,,,
+24,TRAN,arr_z,750.9e-12,,,
+Parameters: mc_iteration=25,,,,,,
+25,TRAN,/V1/MINUS,,,,
+25,TRAN,/V1/PLUS,,,,
+25,TRAN,x1,5,range 4.5 5.5,,pass
+25,TRAN,x2,5,range 4.5 5.5,,pass
+25,TRAN,x3,7,range 6.5 7.5,,pass
+25,TRAN,x4,7,range 6.5 7.5,,pass
+25,TRAN,x5,7,range 6.5 7.5,,pass
+25,TRAN,y1,22.85e-6,range -0.5 0.5,,pass
+25,TRAN,y2,5,range 4.5 5.5,,pass
+25,TRAN,y3,3,range 2.5 3.5,,pass
+25,TRAN,y4,4,range 3.5 4.5,,pass
+25,TRAN,y5,4,range 3.5 4.5,,pass
+25,TRAN,Pavg,3.086e-3,,,
+25,TRAN,E_comp,54.01e-12,,,
+25,TRAN,arr_x,1.114e-9,,,
+25,TRAN,arr_y,535.5e-12,,,
+25,TRAN,arr_z,729.5e-12,,,
+Parameters: mc_iteration=26,,,,,,
+26,TRAN,/V1/MINUS,,,,
+26,TRAN,/V1/PLUS,,,,
+26,TRAN,x1,5,range 4.5 5.5,,pass
+26,TRAN,x2,5,range 4.5 5.5,,pass
+26,TRAN,x3,7,range 6.5 7.5,,pass
+26,TRAN,x4,7,range 6.5 7.5,,pass
+26,TRAN,x5,7,range 6.5 7.5,,pass
+26,TRAN,y1,20.7e-6,range -0.5 0.5,,pass
+26,TRAN,y2,5,range 4.5 5.5,,pass
+26,TRAN,y3,3,range 2.5 3.5,,pass
+26,TRAN,y4,4,range 3.5 4.5,,pass
+26,TRAN,y5,4,range 3.5 4.5,,pass
+26,TRAN,Pavg,3.041e-3,,,
+26,TRAN,E_comp,53.22e-12,,,
+26,TRAN,arr_x,1.112e-9,,,
+26,TRAN,arr_y,520.3e-12,,,
+26,TRAN,arr_z,696.1e-12,,,
+Parameters: mc_iteration=27,,,,,,
+27,TRAN,/V1/MINUS,,,,
+27,TRAN,/V1/PLUS,,,,
+27,TRAN,x1,5,range 4.5 5.5,,pass
+27,TRAN,x2,5,range 4.5 5.5,,pass
+27,TRAN,x3,7,range 6.5 7.5,,pass
+27,TRAN,x4,7,range 6.5 7.5,,pass
+27,TRAN,x5,7,range 6.5 7.5,,pass
+27,TRAN,y1,21.78e-6,range -0.5 0.5,,pass
+27,TRAN,y2,5,range 4.5 5.5,,pass
+27,TRAN,y3,3,range 2.5 3.5,,pass
+27,TRAN,y4,4,range 3.5 4.5,,pass
+27,TRAN,y5,4,range 3.5 4.5,,pass
+27,TRAN,Pavg,2.973e-3,,,
+27,TRAN,E_comp,52.02e-12,,,
+27,TRAN,arr_x,1.19e-9,,,
+27,TRAN,arr_y,558.7e-12,,,
+27,TRAN,arr_z,752.2e-12,,,
+Parameters: mc_iteration=28,,,,,,
+28,TRAN,/V1/MINUS,,,,
+28,TRAN,/V1/PLUS,,,,
+28,TRAN,x1,5,range 4.5 5.5,,pass
+28,TRAN,x2,5,range 4.5 5.5,,pass
+28,TRAN,x3,7,range 6.5 7.5,,pass
+28,TRAN,x4,7,range 6.5 7.5,,pass
+28,TRAN,x5,7,range 6.5 7.5,,pass
+28,TRAN,y1,25.94e-6,range -0.5 0.5,,pass
+28,TRAN,y2,5,range 4.5 5.5,,pass
+28,TRAN,y3,3,range 2.5 3.5,,pass
+28,TRAN,y4,4,range 3.5 4.5,,pass
+28,TRAN,y5,4,range 3.5 4.5,,pass
+28,TRAN,Pavg,3.354e-3,,,
+28,TRAN,E_comp,58.7e-12,,,
+28,TRAN,arr_x,1.264e-9,,,
+28,TRAN,arr_y,579.5e-12,,,
+28,TRAN,arr_z,771e-12,,,
+Parameters: mc_iteration=29,,,,,,
+29,TRAN,/V1/MINUS,,,,
+29,TRAN,/V1/PLUS,,,,
+29,TRAN,x1,5,range 4.5 5.5,,pass
+29,TRAN,x2,5,range 4.5 5.5,,pass
+29,TRAN,x3,7,range 6.5 7.5,,pass
+29,TRAN,x4,7,range 6.5 7.5,,pass
+29,TRAN,x5,7,range 6.5 7.5,,pass
+29,TRAN,y1,18.65e-6,range -0.5 0.5,,pass
+29,TRAN,y2,5,range 4.5 5.5,,pass
+29,TRAN,y3,3,range 2.5 3.5,,pass
+29,TRAN,y4,4,range 3.5 4.5,,pass
+29,TRAN,y5,4,range 3.5 4.5,,pass
+29,TRAN,Pavg,3.207e-3,,,
+29,TRAN,E_comp,56.12e-12,,,
+29,TRAN,arr_x,1.185e-9,,,
+29,TRAN,arr_y,566.8e-12,,,
+29,TRAN,arr_z,759.5e-12,,,
+Parameters: mc_iteration=30,,,,,,
+30,TRAN,/V1/MINUS,,,,
+30,TRAN,/V1/PLUS,,,,
+30,TRAN,x1,5,range 4.5 5.5,,pass
+30,TRAN,x2,5,range 4.5 5.5,,pass
+30,TRAN,x3,7,range 6.5 7.5,,pass
+30,TRAN,x4,7,range 6.5 7.5,,pass
+30,TRAN,x5,7,range 6.5 7.5,,pass
+30,TRAN,y1,30.51e-6,range -0.5 0.5,,pass
+30,TRAN,y2,5,range 4.5 5.5,,pass
+30,TRAN,y3,3,range 2.5 3.5,,pass
+30,TRAN,y4,4,range 3.5 4.5,,pass
+30,TRAN,y5,4,range 3.5 4.5,,pass
+30,TRAN,Pavg,3.202e-3,,,
+30,TRAN,E_comp,56.03e-12,,,
+30,TRAN,arr_x,1.181e-9,,,
+30,TRAN,arr_y,568e-12,,,
+30,TRAN,arr_z,765.5e-12,,,
+Parameters: mc_iteration=31,,,,,,
+31,TRAN,/V1/MINUS,,,,
+31,TRAN,/V1/PLUS,,,,
+31,TRAN,x1,5,range 4.5 5.5,,pass
+31,TRAN,x2,5,range 4.5 5.5,,pass
+31,TRAN,x3,7,range 6.5 7.5,,pass
+31,TRAN,x4,7,range 6.5 7.5,,pass
+31,TRAN,x5,7,range 6.5 7.5,,pass
+31,TRAN,y1,24.44e-6,range -0.5 0.5,,pass
+31,TRAN,y2,5,range 4.5 5.5,,pass
+31,TRAN,y3,3,range 2.5 3.5,,pass
+31,TRAN,y4,4,range 3.5 4.5,,pass
+31,TRAN,y5,4,range 3.5 4.5,,pass
+31,TRAN,Pavg,3.221e-3,,,
+31,TRAN,E_comp,56.37e-12,,,
+31,TRAN,arr_x,1.122e-9,,,
+31,TRAN,arr_y,539.8e-12,,,
+31,TRAN,arr_z,721.8e-12,,,
+Parameters: mc_iteration=32,,,,,,
+32,TRAN,/V1/MINUS,,,,
+32,TRAN,/V1/PLUS,,,,
+32,TRAN,x1,5,range 4.5 5.5,,pass
+32,TRAN,x2,5,range 4.5 5.5,,pass
+32,TRAN,x3,7,range 6.5 7.5,,pass
+32,TRAN,x4,7,range 6.5 7.5,,pass
+32,TRAN,x5,7,range 6.5 7.5,,pass
+32,TRAN,y1,19.26e-6,range -0.5 0.5,,pass
+32,TRAN,y2,5,range 4.5 5.5,,pass
+32,TRAN,y3,3,range 2.5 3.5,,pass
+32,TRAN,y4,4,range 3.5 4.5,,pass
+32,TRAN,y5,4,range 3.5 4.5,,pass
+32,TRAN,Pavg,3.173e-3,,,
+32,TRAN,E_comp,55.53e-12,,,
+32,TRAN,arr_x,1.053e-9,,,
+32,TRAN,arr_y,503.4e-12,,,
+32,TRAN,arr_z,675.1e-12,,,
+Parameters: mc_iteration=33,,,,,,
+33,TRAN,/V1/MINUS,,,,
+33,TRAN,/V1/PLUS,,,,
+33,TRAN,x1,5,range 4.5 5.5,,pass
+33,TRAN,x2,5,range 4.5 5.5,,pass
+33,TRAN,x3,7,range 6.5 7.5,,pass
+33,TRAN,x4,7,range 6.5 7.5,,pass
+33,TRAN,x5,7,range 6.5 7.5,,pass
+33,TRAN,y1,16.67e-6,range -0.5 0.5,,pass
+33,TRAN,y2,5,range 4.5 5.5,,pass
+33,TRAN,y3,3,range 2.5 3.5,,pass
+33,TRAN,y4,4,range 3.5 4.5,,pass
+33,TRAN,y5,4,range 3.5 4.5,,pass
+33,TRAN,Pavg,3.041e-3,,,
+33,TRAN,E_comp,53.22e-12,,,
+33,TRAN,arr_x,1.153e-9,,,
+33,TRAN,arr_y,544.9e-12,,,
+33,TRAN,arr_z,734.5e-12,,,
+Parameters: mc_iteration=34,,,,,,
+34,TRAN,/V1/MINUS,,,,
+34,TRAN,/V1/PLUS,,,,
+34,TRAN,x1,5,range 4.5 5.5,,pass
+34,TRAN,x2,5,range 4.5 5.5,,pass
+34,TRAN,x3,7,range 6.5 7.5,,pass
+34,TRAN,x4,7,range 6.5 7.5,,pass
+34,TRAN,x5,7,range 6.5 7.5,,pass
+34,TRAN,y1,18.92e-6,range -0.5 0.5,,pass
+34,TRAN,y2,5,range 4.5 5.5,,pass
+34,TRAN,y3,3,range 2.5 3.5,,pass
+34,TRAN,y4,4,range 3.5 4.5,,pass
+34,TRAN,y5,4,range 3.5 4.5,,pass
+34,TRAN,Pavg,2.828e-3,,,
+34,TRAN,E_comp,49.5e-12,,,
+34,TRAN,arr_x,1.197e-9,,,
+34,TRAN,arr_y,543.3e-12,,,
+34,TRAN,arr_z,723.5e-12,,,
+Parameters: mc_iteration=35,,,,,,
+35,TRAN,/V1/MINUS,,,,
+35,TRAN,/V1/PLUS,,,,
+35,TRAN,x1,5,range 4.5 5.5,,pass
+35,TRAN,x2,5,range 4.5 5.5,,pass
+35,TRAN,x3,7,range 6.5 7.5,,pass
+35,TRAN,x4,7,range 6.5 7.5,,pass
+35,TRAN,x5,7,range 6.5 7.5,,pass
+35,TRAN,y1,19.46e-6,range -0.5 0.5,,pass
+35,TRAN,y2,5,range 4.5 5.5,,pass
+35,TRAN,y3,3,range 2.5 3.5,,pass
+35,TRAN,y4,4,range 3.5 4.5,,pass
+35,TRAN,y5,4,range 3.5 4.5,,pass
+35,TRAN,Pavg,3.03e-3,,,
+35,TRAN,E_comp,53.03e-12,,,
+35,TRAN,arr_x,1.104e-9,,,
+35,TRAN,arr_y,520.8e-12,,,
+35,TRAN,arr_z,695.1e-12,,,
+Parameters: mc_iteration=36,,,,,,
+36,TRAN,/V1/MINUS,,,,
+36,TRAN,/V1/PLUS,,,,
+36,TRAN,x1,5,range 4.5 5.5,,pass
+36,TRAN,x2,5,range 4.5 5.5,,pass
+36,TRAN,x3,7,range 6.5 7.5,,pass
+36,TRAN,x4,7,range 6.5 7.5,,pass
+36,TRAN,x5,7,range 6.5 7.5,,pass
+36,TRAN,y1,18.11e-6,range -0.5 0.5,,pass
+36,TRAN,y2,5,range 4.5 5.5,,pass
+36,TRAN,y3,3,range 2.5 3.5,,pass
+36,TRAN,y4,4,range 3.5 4.5,,pass
+36,TRAN,y5,4,range 3.5 4.5,,pass
+36,TRAN,Pavg,2.838e-3,,,
+36,TRAN,E_comp,49.67e-12,,,
+36,TRAN,arr_x,1.19e-9,,,
+36,TRAN,arr_y,548.6e-12,,,
+36,TRAN,arr_z,733.4e-12,,,
+Parameters: mc_iteration=37,,,,,,
+37,TRAN,/V1/MINUS,,,,
+37,TRAN,/V1/PLUS,,,,
+37,TRAN,x1,5,range 4.5 5.5,,pass
+37,TRAN,x2,5,range 4.5 5.5,,pass
+37,TRAN,x3,7,range 6.5 7.5,,pass
+37,TRAN,x4,7,range 6.5 7.5,,pass
+37,TRAN,x5,7,range 6.5 7.5,,pass
+37,TRAN,y1,20.54e-6,range -0.5 0.5,,pass
+37,TRAN,y2,5,range 4.5 5.5,,pass
+37,TRAN,y3,3,range 2.5 3.5,,pass
+37,TRAN,y4,4,range 3.5 4.5,,pass
+37,TRAN,y5,4,range 3.5 4.5,,pass
+37,TRAN,Pavg,3.05e-3,,,
+37,TRAN,E_comp,53.38e-12,,,
+37,TRAN,arr_x,1.031e-9,,,
+37,TRAN,arr_y,495.5e-12,,,
+37,TRAN,arr_z,665e-12,,,
+Parameters: mc_iteration=38,,,,,,
+38,TRAN,/V1/MINUS,,,,
+38,TRAN,/V1/PLUS,,,,
+38,TRAN,x1,5,range 4.5 5.5,,pass
+38,TRAN,x2,5,range 4.5 5.5,,pass
+38,TRAN,x3,7,range 6.5 7.5,,pass
+38,TRAN,x4,7,range 6.5 7.5,,pass
+38,TRAN,x5,7,range 6.5 7.5,,pass
+38,TRAN,y1,19.56e-6,range -0.5 0.5,,pass
+38,TRAN,y2,5,range 4.5 5.5,,pass
+38,TRAN,y3,3,range 2.5 3.5,,pass
+38,TRAN,y4,4,range 3.5 4.5,,pass
+38,TRAN,y5,4,range 3.5 4.5,,pass
+38,TRAN,Pavg,3.055e-3,,,
+38,TRAN,E_comp,53.46e-12,,,
+38,TRAN,arr_x,1.068e-9,,,
+38,TRAN,arr_y,507.6e-12,,,
+38,TRAN,arr_z,682.4e-12,,,
+Parameters: mc_iteration=39,,,,,,
+39,TRAN,/V1/MINUS,,,,
+39,TRAN,/V1/PLUS,,,,
+39,TRAN,x1,5,range 4.5 5.5,,pass
+39,TRAN,x2,5,range 4.5 5.5,,pass
+39,TRAN,x3,7,range 6.5 7.5,,pass
+39,TRAN,x4,7,range 6.5 7.5,,pass
+39,TRAN,x5,7,range 6.5 7.5,,pass
+39,TRAN,y1,20.48e-6,range -0.5 0.5,,pass
+39,TRAN,y2,5,range 4.5 5.5,,pass
+39,TRAN,y3,3,range 2.5 3.5,,pass
+39,TRAN,y4,4,range 3.5 4.5,,pass
+39,TRAN,y5,4,range 3.5 4.5,,pass
+39,TRAN,Pavg,2.746e-3,,,
+39,TRAN,E_comp,48.05e-12,,,
+39,TRAN,arr_x,1.063e-9,,,
+39,TRAN,arr_y,497.1e-12,,,
+39,TRAN,arr_z,662.2e-12,,,
+Parameters: mc_iteration=40,,,,,,
+40,TRAN,/V1/MINUS,,,,
+40,TRAN,/V1/PLUS,,,,
+40,TRAN,x1,5,range 4.5 5.5,,pass
+40,TRAN,x2,5,range 4.5 5.5,,pass
+40,TRAN,x3,7,range 6.5 7.5,,pass
+40,TRAN,x4,7,range 6.5 7.5,,pass
+40,TRAN,x5,7,range 6.5 7.5,,pass
+40,TRAN,y1,22.92e-6,range -0.5 0.5,,pass
+40,TRAN,y2,5,range 4.5 5.5,,pass
+40,TRAN,y3,3,range 2.5 3.5,,pass
+40,TRAN,y4,4,range 3.5 4.5,,pass
+40,TRAN,y5,4,range 3.5 4.5,,pass
+40,TRAN,Pavg,3.169e-3,,,
+40,TRAN,E_comp,55.45e-12,,,
+40,TRAN,arr_x,1.135e-9,,,
+40,TRAN,arr_y,536.7e-12,,,
+40,TRAN,arr_z,720.4e-12,,,
+Parameters: mc_iteration=41,,,,,,
+41,TRAN,/V1/MINUS,,,,
+41,TRAN,/V1/PLUS,,,,
+41,TRAN,x1,5,range 4.5 5.5,,pass
+41,TRAN,x2,5,range 4.5 5.5,,pass
+41,TRAN,x3,7,range 6.5 7.5,,pass
+41,TRAN,x4,7,range 6.5 7.5,,pass
+41,TRAN,x5,7,range 6.5 7.5,,pass
+41,TRAN,y1,20.71e-6,range -0.5 0.5,,pass
+41,TRAN,y2,5,range 4.5 5.5,,pass
+41,TRAN,y3,3,range 2.5 3.5,,pass
+41,TRAN,y4,4,range 3.5 4.5,,pass
+41,TRAN,y5,4,range 3.5 4.5,,pass
+41,TRAN,Pavg,3.201e-3,,,
+41,TRAN,E_comp,56.01e-12,,,
+41,TRAN,arr_x,1.053e-9,,,
+41,TRAN,arr_y,500.7e-12,,,
+41,TRAN,arr_z,673e-12,,,
+Parameters: mc_iteration=42,,,,,,
+42,TRAN,/V1/MINUS,,,,
+42,TRAN,/V1/PLUS,,,,
+42,TRAN,x1,5,range 4.5 5.5,,pass
+42,TRAN,x2,5,range 4.5 5.5,,pass
+42,TRAN,x3,7,range 6.5 7.5,,pass
+42,TRAN,x4,7,range 6.5 7.5,,pass
+42,TRAN,x5,7,range 6.5 7.5,,pass
+42,TRAN,y1,15.89e-6,range -0.5 0.5,,pass
+42,TRAN,y2,5,range 4.5 5.5,,pass
+42,TRAN,y3,3,range 2.5 3.5,,pass
+42,TRAN,y4,4,range 3.5 4.5,,pass
+42,TRAN,y5,4,range 3.5 4.5,,pass
+42,TRAN,Pavg,3.111e-3,,,
+42,TRAN,E_comp,54.45e-12,,,
+42,TRAN,arr_x,1.082e-9,,,
+42,TRAN,arr_y,504.7e-12,,,
+42,TRAN,arr_z,674.5e-12,,,
+Parameters: mc_iteration=43,,,,,,
+43,TRAN,/V1/MINUS,,,,
+43,TRAN,/V1/PLUS,,,,
+43,TRAN,x1,5,range 4.5 5.5,,pass
+43,TRAN,x2,5,range 4.5 5.5,,pass
+43,TRAN,x3,7,range 6.5 7.5,,pass
+43,TRAN,x4,7,range 6.5 7.5,,pass
+43,TRAN,x5,7,range 6.5 7.5,,pass
+43,TRAN,y1,23e-6,range -0.5 0.5,,pass
+43,TRAN,y2,5,range 4.5 5.5,,pass
+43,TRAN,y3,3,range 2.5 3.5,,pass
+43,TRAN,y4,4,range 3.5 4.5,,pass
+43,TRAN,y5,4,range 3.5 4.5,,pass
+43,TRAN,Pavg,3.179e-3,,,
+43,TRAN,E_comp,55.64e-12,,,
+43,TRAN,arr_x,1.188e-9,,,
+43,TRAN,arr_y,561.6e-12,,,
+43,TRAN,arr_z,753.1e-12,,,
+Parameters: mc_iteration=44,,,,,,
+44,TRAN,/V1/MINUS,,,,
+44,TRAN,/V1/PLUS,,,,
+44,TRAN,x1,5,range 4.5 5.5,,pass
+44,TRAN,x2,5,range 4.5 5.5,,pass
+44,TRAN,x3,7,range 6.5 7.5,,pass
+44,TRAN,x4,7,range 6.5 7.5,,pass
+44,TRAN,x5,7,range 6.5 7.5,,pass
+44,TRAN,y1,18.74e-6,range -0.5 0.5,,pass
+44,TRAN,y2,5,range 4.5 5.5,,pass
+44,TRAN,y3,3,range 2.5 3.5,,pass
+44,TRAN,y4,4,range 3.5 4.5,,pass
+44,TRAN,y5,4,range 3.5 4.5,,pass
+44,TRAN,Pavg,2.956e-3,,,
+44,TRAN,E_comp,51.73e-12,,,
+44,TRAN,arr_x,1.062e-9,,,
+44,TRAN,arr_y,509.3e-12,,,
+44,TRAN,arr_z,686e-12,,,
+Parameters: mc_iteration=45,,,,,,
+45,TRAN,/V1/MINUS,,,,
+45,TRAN,/V1/PLUS,,,,
+45,TRAN,x1,5,range 4.5 5.5,,pass
+45,TRAN,x2,5,range 4.5 5.5,,pass
+45,TRAN,x3,7,range 6.5 7.5,,pass
+45,TRAN,x4,7,range 6.5 7.5,,pass
+45,TRAN,x5,7,range 6.5 7.5,,pass
+45,TRAN,y1,20.77e-6,range -0.5 0.5,,pass
+45,TRAN,y2,5,range 4.5 5.5,,pass
+45,TRAN,y3,3,range 2.5 3.5,,pass
+45,TRAN,y4,4,range 3.5 4.5,,pass
+45,TRAN,y5,4,range 3.5 4.5,,pass
+45,TRAN,Pavg,2.977e-3,,,
+45,TRAN,E_comp,52.1e-12,,,
+45,TRAN,arr_x,1.04e-9,,,
+45,TRAN,arr_y,495e-12,,,
+45,TRAN,arr_z,662.2e-12,,,
+Parameters: mc_iteration=46,,,,,,
+46,TRAN,/V1/MINUS,,,,
+46,TRAN,/V1/PLUS,,,,
+46,TRAN,x1,5,range 4.5 5.5,,pass
+46,TRAN,x2,5,range 4.5 5.5,,pass
+46,TRAN,x3,7,range 6.5 7.5,,pass
+46,TRAN,x4,7,range 6.5 7.5,,pass
+46,TRAN,x5,7,range 6.5 7.5,,pass
+46,TRAN,y1,20.89e-6,range -0.5 0.5,,pass
+46,TRAN,y2,5,range 4.5 5.5,,pass
+46,TRAN,y3,3,range 2.5 3.5,,pass
+46,TRAN,y4,4,range 3.5 4.5,,pass
+46,TRAN,y5,4,range 3.5 4.5,,pass
+46,TRAN,Pavg,3.049e-3,,,
+46,TRAN,E_comp,53.35e-12,,,
+46,TRAN,arr_x,1.157e-9,,,
+46,TRAN,arr_y,542.9e-12,,,
+46,TRAN,arr_z,733e-12,,,
+Parameters: mc_iteration=47,,,,,,
+47,TRAN,/V1/MINUS,,,,
+47,TRAN,/V1/PLUS,,,,
+47,TRAN,x1,5,range 4.5 5.5,,pass
+47,TRAN,x2,5,range 4.5 5.5,,pass
+47,TRAN,x3,7,range 6.5 7.5,,pass
+47,TRAN,x4,7,range 6.5 7.5,,pass
+47,TRAN,x5,7,range 6.5 7.5,,pass
+47,TRAN,y1,19.1e-6,range -0.5 0.5,,pass
+47,TRAN,y2,5,range 4.5 5.5,,pass
+47,TRAN,y3,3,range 2.5 3.5,,pass
+47,TRAN,y4,4,range 3.5 4.5,,pass
+47,TRAN,y5,4,range 3.5 4.5,,pass
+47,TRAN,Pavg,2.89e-3,,,
+47,TRAN,E_comp,50.57e-12,,,
+47,TRAN,arr_x,1.086e-9,,,
+47,TRAN,arr_y,507.7e-12,,,
+47,TRAN,arr_z,675.9e-12,,,
+Parameters: mc_iteration=48,,,,,,
+48,TRAN,/V1/MINUS,,,,
+48,TRAN,/V1/PLUS,,,,
+48,TRAN,x1,5,range 4.5 5.5,,pass
+48,TRAN,x2,5,range 4.5 5.5,,pass
+48,TRAN,x3,7,range 6.5 7.5,,pass
+48,TRAN,x4,7,range 6.5 7.5,,pass
+48,TRAN,x5,7,range 6.5 7.5,,pass
+48,TRAN,y1,18.94e-6,range -0.5 0.5,,pass
+48,TRAN,y2,5,range 4.5 5.5,,pass
+48,TRAN,y3,3,range 2.5 3.5,,pass
+48,TRAN,y4,4,range 3.5 4.5,,pass
+48,TRAN,y5,4,range 3.5 4.5,,pass
+48,TRAN,Pavg,3.074e-3,,,
+48,TRAN,E_comp,53.8e-12,,,
+48,TRAN,arr_x,1.173e-9,,,
+48,TRAN,arr_y,535.3e-12,,,
+48,TRAN,arr_z,715.9e-12,,,
+Parameters: mc_iteration=49,,,,,,
+49,TRAN,/V1/MINUS,,,,
+49,TRAN,/V1/PLUS,,,,
+49,TRAN,x1,5,range 4.5 5.5,,pass
+49,TRAN,x2,5,range 4.5 5.5,,pass
+49,TRAN,x3,7,range 6.5 7.5,,pass
+49,TRAN,x4,7,range 6.5 7.5,,pass
+49,TRAN,x5,7,range 6.5 7.5,,pass
+49,TRAN,y1,18.07e-6,range -0.5 0.5,,pass
+49,TRAN,y2,5,range 4.5 5.5,,pass
+49,TRAN,y3,3,range 2.5 3.5,,pass
+49,TRAN,y4,4,range 3.5 4.5,,pass
+49,TRAN,y5,4,range 3.5 4.5,,pass
+49,TRAN,Pavg,2.894e-3,,,
+49,TRAN,E_comp,50.65e-12,,,
+49,TRAN,arr_x,1.19e-9,,,
+49,TRAN,arr_y,549.5e-12,,,
+49,TRAN,arr_z,736.2e-12,,,
+Parameters: mc_iteration=50,,,,,,
+50,TRAN,/V1/MINUS,,,,
+50,TRAN,/V1/PLUS,,,,
+50,TRAN,x1,5,range 4.5 5.5,,pass
+50,TRAN,x2,5,range 4.5 5.5,,pass
+50,TRAN,x3,7,range 6.5 7.5,,pass
+50,TRAN,x4,7,range 6.5 7.5,,pass
+50,TRAN,x5,7,range 6.5 7.5,,pass
+50,TRAN,y1,15.71e-6,range -0.5 0.5,,pass
+50,TRAN,y2,5,range 4.5 5.5,,pass
+50,TRAN,y3,3,range 2.5 3.5,,pass
+50,TRAN,y4,4,range 3.5 4.5,,pass
+50,TRAN,y5,4,range 3.5 4.5,,pass
+50,TRAN,Pavg,2.864e-3,,,
+50,TRAN,E_comp,50.12e-12,,,
+50,TRAN,arr_x,1.078e-9,,,
+50,TRAN,arr_y,506.4e-12,,,
+50,TRAN,arr_z,683.6e-12,,,
+Parameters: mc_iteration=51,,,,,,
+51,TRAN,/V1/MINUS,,,,
+51,TRAN,/V1/PLUS,,,,
+51,TRAN,x1,5,range 4.5 5.5,,pass
+51,TRAN,x2,5,range 4.5 5.5,,pass
+51,TRAN,x3,7,range 6.5 7.5,,pass
+51,TRAN,x4,7,range 6.5 7.5,,pass
+51,TRAN,x5,7,range 6.5 7.5,,pass
+51,TRAN,y1,22.15e-6,range -0.5 0.5,,pass
+51,TRAN,y2,5,range 4.5 5.5,,pass
+51,TRAN,y3,3,range 2.5 3.5,,pass
+51,TRAN,y4,4,range 3.5 4.5,,pass
+51,TRAN,y5,4,range 3.5 4.5,,pass
+51,TRAN,Pavg,3.14e-3,,,
+51,TRAN,E_comp,54.94e-12,,,
+51,TRAN,arr_x,1.245e-9,,,
+51,TRAN,arr_y,573.1e-12,,,
+51,TRAN,arr_z,768.4e-12,,,
+Parameters: mc_iteration=52,,,,,,
+52,TRAN,/V1/MINUS,,,,
+52,TRAN,/V1/PLUS,,,,
+52,TRAN,x1,5,range 4.5 5.5,,pass
+52,TRAN,x2,5,range 4.5 5.5,,pass
+52,TRAN,x3,7,range 6.5 7.5,,pass
+52,TRAN,x4,7,range 6.5 7.5,,pass
+52,TRAN,x5,7,range 6.5 7.5,,pass
+52,TRAN,y1,29.48e-6,range -0.5 0.5,,pass
+52,TRAN,y2,5,range 4.5 5.5,,pass
+52,TRAN,y3,3,range 2.5 3.5,,pass
+52,TRAN,y4,4,range 3.5 4.5,,pass
+52,TRAN,y5,4,range 3.5 4.5,,pass
+52,TRAN,Pavg,3.146e-3,,,
+52,TRAN,E_comp,55.06e-12,,,
+52,TRAN,arr_x,1.198e-9,,,
+52,TRAN,arr_y,565.9e-12,,,
+52,TRAN,arr_z,756.9e-12,,,
+Parameters: mc_iteration=53,,,,,,
+53,TRAN,/V1/MINUS,,,,
+53,TRAN,/V1/PLUS,,,,
+53,TRAN,x1,5,range 4.5 5.5,,pass
+53,TRAN,x2,5,range 4.5 5.5,,pass
+53,TRAN,x3,7,range 6.5 7.5,,pass
+53,TRAN,x4,7,range 6.5 7.5,,pass
+53,TRAN,x5,7,range 6.5 7.5,,pass
+53,TRAN,y1,22.71e-6,range -0.5 0.5,,pass
+53,TRAN,y2,5,range 4.5 5.5,,pass
+53,TRAN,y3,3,range 2.5 3.5,,pass
+53,TRAN,y4,4,range 3.5 4.5,,pass
+53,TRAN,y5,4,range 3.5 4.5,,pass
+53,TRAN,Pavg,3.362e-3,,,
+53,TRAN,E_comp,58.83e-12,,,
+53,TRAN,arr_x,1.184e-9,,,
+53,TRAN,arr_y,570.2e-12,,,
+53,TRAN,arr_z,764.6e-12,,,
+Parameters: mc_iteration=54,,,,,,
+54,TRAN,/V1/MINUS,,,,
+54,TRAN,/V1/PLUS,,,,
+54,TRAN,x1,5,range 4.5 5.5,,pass
+54,TRAN,x2,5,range 4.5 5.5,,pass
+54,TRAN,x3,7,range 6.5 7.5,,pass
+54,TRAN,x4,7,range 6.5 7.5,,pass
+54,TRAN,x5,7,range 6.5 7.5,,pass
+54,TRAN,y1,19.45e-6,range -0.5 0.5,,pass
+54,TRAN,y2,5,range 4.5 5.5,,pass
+54,TRAN,y3,3,range 2.5 3.5,,pass
+54,TRAN,y4,4,range 3.5 4.5,,pass
+54,TRAN,y5,4,range 3.5 4.5,,pass
+54,TRAN,Pavg,2.93e-3,,,
+54,TRAN,E_comp,51.28e-12,,,
+54,TRAN,arr_x,1.013e-9,,,
+54,TRAN,arr_y,483.6e-12,,,
+54,TRAN,arr_z,647.4e-12,,,
+Parameters: mc_iteration=55,,,,,,
+55,TRAN,/V1/MINUS,,,,
+55,TRAN,/V1/PLUS,,,,
+55,TRAN,x1,5,range 4.5 5.5,,pass
+55,TRAN,x2,5,range 4.5 5.5,,pass
+55,TRAN,x3,7,range 6.5 7.5,,pass
+55,TRAN,x4,7,range 6.5 7.5,,pass
+55,TRAN,x5,7,range 6.5 7.5,,pass
+55,TRAN,y1,30.69e-6,range -0.5 0.5,,pass
+55,TRAN,y2,5,range 4.5 5.5,,pass
+55,TRAN,y3,3,range 2.5 3.5,,pass
+55,TRAN,y4,4,range 3.5 4.5,,pass
+55,TRAN,y5,4,range 3.5 4.5,,pass
+55,TRAN,Pavg,3.224e-3,,,
+55,TRAN,E_comp,56.43e-12,,,
+55,TRAN,arr_x,1.212e-9,,,
+55,TRAN,arr_y,579.8e-12,,,
+55,TRAN,arr_z,778.3e-12,,,
+Parameters: mc_iteration=56,,,,,,
+56,TRAN,/V1/MINUS,,,,
+56,TRAN,/V1/PLUS,,,,
+56,TRAN,x1,5,range 4.5 5.5,,pass
+56,TRAN,x2,5,range 4.5 5.5,,pass
+56,TRAN,x3,7,range 6.5 7.5,,pass
+56,TRAN,x4,7,range 6.5 7.5,,pass
+56,TRAN,x5,7,range 6.5 7.5,,pass
+56,TRAN,y1,26.81e-6,range -0.5 0.5,,pass
+56,TRAN,y2,5,range 4.5 5.5,,pass
+56,TRAN,y3,3,range 2.5 3.5,,pass
+56,TRAN,y4,4,range 3.5 4.5,,pass
+56,TRAN,y5,4,range 3.5 4.5,,pass
+56,TRAN,Pavg,3.12e-3,,,
+56,TRAN,E_comp,54.6e-12,,,
+56,TRAN,arr_x,1.137e-9,,,
+56,TRAN,arr_y,539.6e-12,,,
+56,TRAN,arr_z,724.3e-12,,,
+Parameters: mc_iteration=57,,,,,,
+57,TRAN,/V1/MINUS,,,,
+57,TRAN,/V1/PLUS,,,,
+57,TRAN,x1,5,range 4.5 5.5,,pass
+57,TRAN,x2,5,range 4.5 5.5,,pass
+57,TRAN,x3,7,range 6.5 7.5,,pass
+57,TRAN,x4,7,range 6.5 7.5,,pass
+57,TRAN,x5,7,range 6.5 7.5,,pass
+57,TRAN,y1,21.53e-6,range -0.5 0.5,,pass
+57,TRAN,y2,5,range 4.5 5.5,,pass
+57,TRAN,y3,3,range 2.5 3.5,,pass
+57,TRAN,y4,4,range 3.5 4.5,,pass
+57,TRAN,y5,4,range 3.5 4.5,,pass
+57,TRAN,Pavg,3.115e-3,,,
+57,TRAN,E_comp,54.52e-12,,,
+57,TRAN,arr_x,1.042e-9,,,
+57,TRAN,arr_y,500.1e-12,,,
+57,TRAN,arr_z,672.6e-12,,,
+Parameters: mc_iteration=58,,,,,,
+58,TRAN,/V1/MINUS,,,,
+58,TRAN,/V1/PLUS,,,,
+58,TRAN,x1,5,range 4.5 5.5,,pass
+58,TRAN,x2,5,range 4.5 5.5,,pass
+58,TRAN,x3,7,range 6.5 7.5,,pass
+58,TRAN,x4,7,range 6.5 7.5,,pass
+58,TRAN,x5,7,range 6.5 7.5,,pass
+58,TRAN,y1,24.75e-6,range -0.5 0.5,,pass
+58,TRAN,y2,5,range 4.5 5.5,,pass
+58,TRAN,y3,3,range 2.5 3.5,,pass
+58,TRAN,y4,4,range 3.5 4.5,,pass
+58,TRAN,y5,4,range 3.5 4.5,,pass
+58,TRAN,Pavg,3.348e-3,,,
+58,TRAN,E_comp,58.58e-12,,,
+58,TRAN,arr_x,1.187e-9,,,
+58,TRAN,arr_y,560.2e-12,,,
+58,TRAN,arr_z,746.9e-12,,,
+Parameters: mc_iteration=59,,,,,,
+59,TRAN,/V1/MINUS,,,,
+59,TRAN,/V1/PLUS,,,,
+59,TRAN,x1,5,range 4.5 5.5,,pass
+59,TRAN,x2,5,range 4.5 5.5,,pass
+59,TRAN,x3,7,range 6.5 7.5,,pass
+59,TRAN,x4,7,range 6.5 7.5,,pass
+59,TRAN,x5,7,range 6.5 7.5,,pass
+59,TRAN,y1,15.09e-6,range -0.5 0.5,,pass
+59,TRAN,y2,5,range 4.5 5.5,,pass
+59,TRAN,y3,3,range 2.5 3.5,,pass
+59,TRAN,y4,4,range 3.5 4.5,,pass
+59,TRAN,y5,4,range 3.5 4.5,,pass
+59,TRAN,Pavg,2.804e-3,,,
+59,TRAN,E_comp,49.06e-12,,,
+59,TRAN,arr_x,1.083e-9,,,
+59,TRAN,arr_y,511.3e-12,,,
+59,TRAN,arr_z,685.6e-12,,,
+Parameters: mc_iteration=60,,,,,,
+60,TRAN,/V1/MINUS,,,,
+60,TRAN,/V1/PLUS,,,,
+60,TRAN,x1,5,range 4.5 5.5,,pass
+60,TRAN,x2,5,range 4.5 5.5,,pass
+60,TRAN,x3,7,range 6.5 7.5,,pass
+60,TRAN,x4,7,range 6.5 7.5,,pass
+60,TRAN,x5,7,range 6.5 7.5,,pass
+60,TRAN,y1,26.94e-6,range -0.5 0.5,,pass
+60,TRAN,y2,5,range 4.5 5.5,,pass
+60,TRAN,y3,3,range 2.5 3.5,,pass
+60,TRAN,y4,4,range 3.5 4.5,,pass
+60,TRAN,y5,4,range 3.5 4.5,,pass
+60,TRAN,Pavg,3.124e-3,,,
+60,TRAN,E_comp,54.67e-12,,,
+60,TRAN,arr_x,1.182e-9,,,
+60,TRAN,arr_y,564.2e-12,,,
+60,TRAN,arr_z,765.5e-12,,,
+Parameters: mc_iteration=61,,,,,,
+61,TRAN,/V1/MINUS,,,,
+61,TRAN,/V1/PLUS,,,,
+61,TRAN,x1,5,range 4.5 5.5,,pass
+61,TRAN,x2,5,range 4.5 5.5,,pass
+61,TRAN,x3,7,range 6.5 7.5,,pass
+61,TRAN,x4,7,range 6.5 7.5,,pass
+61,TRAN,x5,7,range 6.5 7.5,,pass
+61,TRAN,y1,32.41e-6,range -0.5 0.5,,pass
+61,TRAN,y2,5,range 4.5 5.5,,pass
+61,TRAN,y3,3,range 2.5 3.5,,pass
+61,TRAN,y4,4,range 3.5 4.5,,pass
+61,TRAN,y5,4,range 3.5 4.5,,pass
+61,TRAN,Pavg,3.385e-3,,,
+61,TRAN,E_comp,59.23e-12,,,
+61,TRAN,arr_x,1.131e-9,,,
+61,TRAN,arr_y,541e-12,,,
+61,TRAN,arr_z,725.8e-12,,,
+Parameters: mc_iteration=62,,,,,,
+62,TRAN,/V1/MINUS,,,,
+62,TRAN,/V1/PLUS,,,,
+62,TRAN,x1,5,range 4.5 5.5,,pass
+62,TRAN,x2,5,range 4.5 5.5,,pass
+62,TRAN,x3,7,range 6.5 7.5,,pass
+62,TRAN,x4,7,range 6.5 7.5,,pass
+62,TRAN,x5,7,range 6.5 7.5,,pass
+62,TRAN,y1,18.77e-6,range -0.5 0.5,,pass
+62,TRAN,y2,5,range 4.5 5.5,,pass
+62,TRAN,y3,3,range 2.5 3.5,,pass
+62,TRAN,y4,4,range 3.5 4.5,,pass
+62,TRAN,y5,4,range 3.5 4.5,,pass
+62,TRAN,Pavg,2.978e-3,,,
+62,TRAN,E_comp,52.11e-12,,,
+62,TRAN,arr_x,1.042e-9,,,
+62,TRAN,arr_y,500.3e-12,,,
+62,TRAN,arr_z,675e-12,,,
+Parameters: mc_iteration=63,,,,,,
+63,TRAN,/V1/MINUS,,,,
+63,TRAN,/V1/PLUS,,,,
+63,TRAN,x1,5,range 4.5 5.5,,pass
+63,TRAN,x2,5,range 4.5 5.5,,pass
+63,TRAN,x3,7,range 6.5 7.5,,pass
+63,TRAN,x4,7,range 6.5 7.5,,pass
+63,TRAN,x5,7,range 6.5 7.5,,pass
+63,TRAN,y1,9.055e-6,range -0.5 0.5,,pass
+63,TRAN,y2,5,range 4.5 5.5,,pass
+63,TRAN,y3,3,range 2.5 3.5,,pass
+63,TRAN,y4,4,range 3.5 4.5,,pass
+63,TRAN,y5,4,range 3.5 4.5,,pass
+63,TRAN,Pavg,3.136e-3,,,
+63,TRAN,E_comp,54.88e-12,,,
+63,TRAN,arr_x,1.136e-9,,,
+63,TRAN,arr_y,525.5e-12,,,
+63,TRAN,arr_z,698.6e-12,,,
+Parameters: mc_iteration=64,,,,,,
+64,TRAN,/V1/MINUS,,,,
+64,TRAN,/V1/PLUS,,,,
+64,TRAN,x1,5,range 4.5 5.5,,pass
+64,TRAN,x2,5,range 4.5 5.5,,pass
+64,TRAN,x3,7,range 6.5 7.5,,pass
+64,TRAN,x4,7,range 6.5 7.5,,pass
+64,TRAN,x5,7,range 6.5 7.5,,pass
+64,TRAN,y1,25.69e-6,range -0.5 0.5,,pass
+64,TRAN,y2,5,range 4.5 5.5,,pass
+64,TRAN,y3,3,range 2.5 3.5,,pass
+64,TRAN,y4,4,range 3.5 4.5,,pass
+64,TRAN,y5,4,range 3.5 4.5,,pass
+64,TRAN,Pavg,3.297e-3,,,
+64,TRAN,E_comp,57.69e-12,,,
+64,TRAN,arr_x,1.168e-9,,,
+64,TRAN,arr_y,562.2e-12,,,
+64,TRAN,arr_z,757.9e-12,,,
+Parameters: mc_iteration=65,,,,,,
+65,TRAN,/V1/MINUS,,,,
+65,TRAN,/V1/PLUS,,,,
+65,TRAN,x1,5,range 4.5 5.5,,pass
+65,TRAN,x2,5,range 4.5 5.5,,pass
+65,TRAN,x3,7,range 6.5 7.5,,pass
+65,TRAN,x4,7,range 6.5 7.5,,pass
+65,TRAN,x5,7,range 6.5 7.5,,pass
+65,TRAN,y1,35.21e-6,range -0.5 0.5,,pass
+65,TRAN,y2,5,range 4.5 5.5,,pass
+65,TRAN,y3,3,range 2.5 3.5,,pass
+65,TRAN,y4,4,range 3.5 4.5,,pass
+65,TRAN,y5,4,range 3.5 4.5,,pass
+65,TRAN,Pavg,3.283e-3,,,
+65,TRAN,E_comp,57.44e-12,,,
+65,TRAN,arr_x,1.265e-9,,,
+65,TRAN,arr_y,607.3e-12,,,
+65,TRAN,arr_z,815.7e-12,,,
+Parameters: mc_iteration=66,,,,,,
+66,TRAN,/V1/MINUS,,,,
+66,TRAN,/V1/PLUS,,,,
+66,TRAN,x1,5,range 4.5 5.5,,pass
+66,TRAN,x2,5,range 4.5 5.5,,pass
+66,TRAN,x3,7,range 6.5 7.5,,pass
+66,TRAN,x4,7,range 6.5 7.5,,pass
+66,TRAN,x5,7,range 6.5 7.5,,pass
+66,TRAN,y1,29.14e-6,range -0.5 0.5,,pass
+66,TRAN,y2,5,range 4.5 5.5,,pass
+66,TRAN,y3,3,range 2.5 3.5,,pass
+66,TRAN,y4,4,range 3.5 4.5,,pass
+66,TRAN,y5,4,range 3.5 4.5,,pass
+66,TRAN,Pavg,3.186e-3,,,
+66,TRAN,E_comp,55.76e-12,,,
+66,TRAN,arr_x,1.143e-9,,,
+66,TRAN,arr_y,542.7e-12,,,
+66,TRAN,arr_z,729.1e-12,,,
+Parameters: mc_iteration=67,,,,,,
+67,TRAN,/V1/MINUS,,,,
+67,TRAN,/V1/PLUS,,,,
+67,TRAN,x1,5,range 4.5 5.5,,pass
+67,TRAN,x2,5,range 4.5 5.5,,pass
+67,TRAN,x3,7,range 6.5 7.5,,pass
+67,TRAN,x4,7,range 6.5 7.5,,pass
+67,TRAN,x5,7,range 6.5 7.5,,pass
+67,TRAN,y1,22.42e-6,range -0.5 0.5,,pass
+67,TRAN,y2,5,range 4.5 5.5,,pass
+67,TRAN,y3,3,range 2.5 3.5,,pass
+67,TRAN,y4,4,range 3.5 4.5,,pass
+67,TRAN,y5,4,range 3.5 4.5,,pass
+67,TRAN,Pavg,2.992e-3,,,
+67,TRAN,E_comp,52.37e-12,,,
+67,TRAN,arr_x,1.114e-9,,,
+67,TRAN,arr_y,533.5e-12,,,
+67,TRAN,arr_z,713.4e-12,,,
+Parameters: mc_iteration=68,,,,,,
+68,TRAN,/V1/MINUS,,,,
+68,TRAN,/V1/PLUS,,,,
+68,TRAN,x1,5,range 4.5 5.5,,pass
+68,TRAN,x2,5,range 4.5 5.5,,pass
+68,TRAN,x3,7,range 6.5 7.5,,pass
+68,TRAN,x4,7,range 6.5 7.5,,pass
+68,TRAN,x5,7,range 6.5 7.5,,pass
+68,TRAN,y1,26.77e-6,range -0.5 0.5,,pass
+68,TRAN,y2,5,range 4.5 5.5,,pass
+68,TRAN,y3,3,range 2.5 3.5,,pass
+68,TRAN,y4,4,range 3.5 4.5,,pass
+68,TRAN,y5,4,range 3.5 4.5,,pass
+68,TRAN,Pavg,3.106e-3,,,
+68,TRAN,E_comp,54.36e-12,,,
+68,TRAN,arr_x,1.089e-9,,,
+68,TRAN,arr_y,525.7e-12,,,
+68,TRAN,arr_z,704.3e-12,,,
+Parameters: mc_iteration=69,,,,,,
+69,TRAN,/V1/MINUS,,,,
+69,TRAN,/V1/PLUS,,,,
+69,TRAN,x1,5,range 4.5 5.5,,pass
+69,TRAN,x2,5,range 4.5 5.5,,pass
+69,TRAN,x3,7,range 6.5 7.5,,pass
+69,TRAN,x4,7,range 6.5 7.5,,pass
+69,TRAN,x5,7,range 6.5 7.5,,pass
+69,TRAN,y1,18.84e-6,range -0.5 0.5,,pass
+69,TRAN,y2,5,range 4.5 5.5,,pass
+69,TRAN,y3,3,range 2.5 3.5,,pass
+69,TRAN,y4,4,range 3.5 4.5,,pass
+69,TRAN,y5,4,range 3.5 4.5,,pass
+69,TRAN,Pavg,3.051e-3,,,
+69,TRAN,E_comp,53.4e-12,,,
+69,TRAN,arr_x,1.152e-9,,,
+69,TRAN,arr_y,525.5e-12,,,
+69,TRAN,arr_z,699.8e-12,,,
+Parameters: mc_iteration=70,,,,,,
+70,TRAN,/V1/MINUS,,,,
+70,TRAN,/V1/PLUS,,,,
+70,TRAN,x1,5,range 4.5 5.5,,pass
+70,TRAN,x2,5,range 4.5 5.5,,pass
+70,TRAN,x3,7,range 6.5 7.5,,pass
+70,TRAN,x4,7,range 6.5 7.5,,pass
+70,TRAN,x5,7,range 6.5 7.5,,pass
+70,TRAN,y1,20.84e-6,range -0.5 0.5,,pass
+70,TRAN,y2,5,range 4.5 5.5,,pass
+70,TRAN,y3,3,range 2.5 3.5,,pass
+70,TRAN,y4,4,range 3.5 4.5,,pass
+70,TRAN,y5,4,range 3.5 4.5,,pass
+70,TRAN,Pavg,3.084e-3,,,
+70,TRAN,E_comp,53.97e-12,,,
+70,TRAN,arr_x,1.078e-9,,,
+70,TRAN,arr_y,512.8e-12,,,
+70,TRAN,arr_z,689.9e-12,,,
+Parameters: mc_iteration=71,,,,,,
+71,TRAN,/V1/MINUS,,,,
+71,TRAN,/V1/PLUS,,,,
+71,TRAN,x1,5,range 4.5 5.5,,pass
+71,TRAN,x2,5,range 4.5 5.5,,pass
+71,TRAN,x3,7,range 6.5 7.5,,pass
+71,TRAN,x4,7,range 6.5 7.5,,pass
+71,TRAN,x5,7,range 6.5 7.5,,pass
+71,TRAN,y1,24.22e-6,range -0.5 0.5,,pass
+71,TRAN,y2,5,range 4.5 5.5,,pass
+71,TRAN,y3,3,range 2.5 3.5,,pass
+71,TRAN,y4,4,range 3.5 4.5,,pass
+71,TRAN,y5,4,range 3.5 4.5,,pass
+71,TRAN,Pavg,3.174e-3,,,
+71,TRAN,E_comp,55.54e-12,,,
+71,TRAN,arr_x,1.113e-9,,,
+71,TRAN,arr_y,535.4e-12,,,
+71,TRAN,arr_z,716.2e-12,,,
+Parameters: mc_iteration=72,,,,,,
+72,TRAN,/V1/MINUS,,,,
+72,TRAN,/V1/PLUS,,,,
+72,TRAN,x1,5,range 4.5 5.5,,pass
+72,TRAN,x2,5,range 4.5 5.5,,pass
+72,TRAN,x3,7,range 6.5 7.5,,pass
+72,TRAN,x4,7,range 6.5 7.5,,pass
+72,TRAN,x5,7,range 6.5 7.5,,pass
+72,TRAN,y1,19.52e-6,range -0.5 0.5,,pass
+72,TRAN,y2,5,range 4.5 5.5,,pass
+72,TRAN,y3,3,range 2.5 3.5,,pass
+72,TRAN,y4,4,range 3.5 4.5,,pass
+72,TRAN,y5,4,range 3.5 4.5,,pass
+72,TRAN,Pavg,3.019e-3,,,
+72,TRAN,E_comp,52.82e-12,,,
+72,TRAN,arr_x,1.144e-9,,,
+72,TRAN,arr_y,541e-12,,,
+72,TRAN,arr_z,731.6e-12,,,
+Parameters: mc_iteration=73,,,,,,
+73,TRAN,/V1/MINUS,,,,
+73,TRAN,/V1/PLUS,,,,
+73,TRAN,x1,5,range 4.5 5.5,,pass
+73,TRAN,x2,5,range 4.5 5.5,,pass
+73,TRAN,x3,7,range 6.5 7.5,,pass
+73,TRAN,x4,7,range 6.5 7.5,,pass
+73,TRAN,x5,7,range 6.5 7.5,,pass
+73,TRAN,y1,20.15e-6,range -0.5 0.5,,pass
+73,TRAN,y2,5,range 4.5 5.5,,pass
+73,TRAN,y3,3,range 2.5 3.5,,pass
+73,TRAN,y4,4,range 3.5 4.5,,pass
+73,TRAN,y5,4,range 3.5 4.5,,pass
+73,TRAN,Pavg,3.005e-3,,,
+73,TRAN,E_comp,52.59e-12,,,
+73,TRAN,arr_x,1.169e-9,,,
+73,TRAN,arr_y,542.7e-12,,,
+73,TRAN,arr_z,728.4e-12,,,
+Parameters: mc_iteration=74,,,,,,
+74,TRAN,/V1/MINUS,,,,
+74,TRAN,/V1/PLUS,,,,
+74,TRAN,x1,5,range 4.5 5.5,,pass
+74,TRAN,x2,5,range 4.5 5.5,,pass
+74,TRAN,x3,7,range 6.5 7.5,,pass
+74,TRAN,x4,7,range 6.5 7.5,,pass
+74,TRAN,x5,7,range 6.5 7.5,,pass
+74,TRAN,y1,18.82e-6,range -0.5 0.5,,pass
+74,TRAN,y2,5,range 4.5 5.5,,pass
+74,TRAN,y3,3,range 2.5 3.5,,pass
+74,TRAN,y4,4,range 3.5 4.5,,pass
+74,TRAN,y5,4,range 3.5 4.5,,pass
+74,TRAN,Pavg,2.854e-3,,,
+74,TRAN,E_comp,49.94e-12,,,
+74,TRAN,arr_x,1.166e-9,,,
+74,TRAN,arr_y,551.1e-12,,,
+74,TRAN,arr_z,745.6e-12,,,
+Parameters: mc_iteration=75,,,,,,
+75,TRAN,/V1/MINUS,,,,
+75,TRAN,/V1/PLUS,,,,
+75,TRAN,x1,5,range 4.5 5.5,,pass
+75,TRAN,x2,5,range 4.5 5.5,,pass
+75,TRAN,x3,7,range 6.5 7.5,,pass
+75,TRAN,x4,7,range 6.5 7.5,,pass
+75,TRAN,x5,7,range 6.5 7.5,,pass
+75,TRAN,y1,20.19e-6,range -0.5 0.5,,pass
+75,TRAN,y2,5,range 4.5 5.5,,pass
+75,TRAN,y3,3,range 2.5 3.5,,pass
+75,TRAN,y4,4,range 3.5 4.5,,pass
+75,TRAN,y5,4,range 3.5 4.5,,pass
+75,TRAN,Pavg,3.268e-3,,,
+75,TRAN,E_comp,57.18e-12,,,
+75,TRAN,arr_x,1.147e-9,,,
+75,TRAN,arr_y,538.4e-12,,,
+75,TRAN,arr_z,718.8e-12,,,
+Parameters: mc_iteration=76,,,,,,
+76,TRAN,/V1/MINUS,,,,
+76,TRAN,/V1/PLUS,,,,
+76,TRAN,x1,5,range 4.5 5.5,,pass
+76,TRAN,x2,5,range 4.5 5.5,,pass
+76,TRAN,x3,7,range 6.5 7.5,,pass
+76,TRAN,x4,7,range 6.5 7.5,,pass
+76,TRAN,x5,7,range 6.5 7.5,,pass
+76,TRAN,y1,29.42e-6,range -0.5 0.5,,pass
+76,TRAN,y2,5,range 4.5 5.5,,pass
+76,TRAN,y3,3,range 2.5 3.5,,pass
+76,TRAN,y4,4,range 3.5 4.5,,pass
+76,TRAN,y5,4,range 3.5 4.5,,pass
+76,TRAN,Pavg,3.086e-3,,,
+76,TRAN,E_comp,54.01e-12,,,
+76,TRAN,arr_x,1.297e-9,,,
+76,TRAN,arr_y,589.8e-12,,,
+76,TRAN,arr_z,784.7e-12,,,
+Parameters: mc_iteration=77,,,,,,
+77,TRAN,/V1/MINUS,,,,
+77,TRAN,/V1/PLUS,,,,
+77,TRAN,x1,5,range 4.5 5.5,,pass
+77,TRAN,x2,5,range 4.5 5.5,,pass
+77,TRAN,x3,7,range 6.5 7.5,,pass
+77,TRAN,x4,7,range 6.5 7.5,,pass
+77,TRAN,x5,7,range 6.5 7.5,,pass
+77,TRAN,y1,20.38e-6,range -0.5 0.5,,pass
+77,TRAN,y2,5,range 4.5 5.5,,pass
+77,TRAN,y3,3,range 2.5 3.5,,pass
+77,TRAN,y4,4,range 3.5 4.5,,pass
+77,TRAN,y5,4,range 3.5 4.5,,pass
+77,TRAN,Pavg,3.187e-3,,,
+77,TRAN,E_comp,55.78e-12,,,
+77,TRAN,arr_x,1.124e-9,,,
+77,TRAN,arr_y,537.1e-12,,,
+77,TRAN,arr_z,717.9e-12,,,
+Parameters: mc_iteration=78,,,,,,
+78,TRAN,/V1/MINUS,,,,
+78,TRAN,/V1/PLUS,,,,
+78,TRAN,x1,5,range 4.5 5.5,,pass
+78,TRAN,x2,5,range 4.5 5.5,,pass
+78,TRAN,x3,7,range 6.5 7.5,,pass
+78,TRAN,x4,7,range 6.5 7.5,,pass
+78,TRAN,x5,7,range 6.5 7.5,,pass
+78,TRAN,y1,18.91e-6,range -0.5 0.5,,pass
+78,TRAN,y2,5,range 4.5 5.5,,pass
+78,TRAN,y3,3,range 2.5 3.5,,pass
+78,TRAN,y4,4,range 3.5 4.5,,pass
+78,TRAN,y5,4,range 3.5 4.5,,pass
+78,TRAN,Pavg,2.88e-3,,,
+78,TRAN,E_comp,50.41e-12,,,
+78,TRAN,arr_x,1.141e-9,,,
+78,TRAN,arr_y,527.6e-12,,,
+78,TRAN,arr_z,709.1e-12,,,
+Parameters: mc_iteration=79,,,,,,
+79,TRAN,/V1/MINUS,,,,
+79,TRAN,/V1/PLUS,,,,
+79,TRAN,x1,5,range 4.5 5.5,,pass
+79,TRAN,x2,5,range 4.5 5.5,,pass
+79,TRAN,x3,7,range 6.5 7.5,,pass
+79,TRAN,x4,7,range 6.5 7.5,,pass
+79,TRAN,x5,7,range 6.5 7.5,,pass
+79,TRAN,y1,33.14e-6,range -0.5 0.5,,pass
+79,TRAN,y2,5,range 4.5 5.5,,pass
+79,TRAN,y3,3,range 2.5 3.5,,pass
+79,TRAN,y4,4,range 3.5 4.5,,pass
+79,TRAN,y5,4,range 3.5 4.5,,pass
+79,TRAN,Pavg,3.618e-3,,,
+79,TRAN,E_comp,63.32e-12,,,
+79,TRAN,arr_x,1.258e-9,,,
+79,TRAN,arr_y,597.7e-12,,,
+79,TRAN,arr_z,801.7e-12,,,
+Parameters: mc_iteration=80,,,,,,
+80,TRAN,/V1/MINUS,,,,
+80,TRAN,/V1/PLUS,,,,
+80,TRAN,x1,5,range 4.5 5.5,,pass
+80,TRAN,x2,5,range 4.5 5.5,,pass
+80,TRAN,x3,7,range 6.5 7.5,,pass
+80,TRAN,x4,7,range 6.5 7.5,,pass
+80,TRAN,x5,7,range 6.5 7.5,,pass
+80,TRAN,y1,30.77e-6,range -0.5 0.5,,pass
+80,TRAN,y2,5,range 4.5 5.5,,pass
+80,TRAN,y3,3,range 2.5 3.5,,pass
+80,TRAN,y4,4,range 3.5 4.5,,pass
+80,TRAN,y5,4,range 3.5 4.5,,pass
+80,TRAN,Pavg,3.111e-3,,,
+80,TRAN,E_comp,54.43e-12,,,
+80,TRAN,arr_x,1.16e-9,,,
+80,TRAN,arr_y,542.1e-12,,,
+80,TRAN,arr_z,725.5e-12,,,
+Parameters: mc_iteration=81,,,,,,
+81,TRAN,/V1/MINUS,,,,
+81,TRAN,/V1/PLUS,,,,
+81,TRAN,x1,5,range 4.5 5.5,,pass
+81,TRAN,x2,5,range 4.5 5.5,,pass
+81,TRAN,x3,7,range 6.5 7.5,,pass
+81,TRAN,x4,7,range 6.5 7.5,,pass
+81,TRAN,x5,7,range 6.5 7.5,,pass
+81,TRAN,y1,24.28e-6,range -0.5 0.5,,pass
+81,TRAN,y2,5,range 4.5 5.5,,pass
+81,TRAN,y3,3,range 2.5 3.5,,pass
+81,TRAN,y4,4,range 3.5 4.5,,pass
+81,TRAN,y5,4,range 3.5 4.5,,pass
+81,TRAN,Pavg,3.304e-3,,,
+81,TRAN,E_comp,57.82e-12,,,
+81,TRAN,arr_x,1.035e-9,,,
+81,TRAN,arr_y,500.8e-12,,,
+81,TRAN,arr_z,673.2e-12,,,
+Parameters: mc_iteration=82,,,,,,
+82,TRAN,/V1/MINUS,,,,
+82,TRAN,/V1/PLUS,,,,
+82,TRAN,x1,5,range 4.5 5.5,,pass
+82,TRAN,x2,5,range 4.5 5.5,,pass
+82,TRAN,x3,7,range 6.5 7.5,,pass
+82,TRAN,x4,7,range 6.5 7.5,,pass
+82,TRAN,x5,7,range 6.5 7.5,,pass
+82,TRAN,y1,28.07e-6,range -0.5 0.5,,pass
+82,TRAN,y2,5,range 4.5 5.5,,pass
+82,TRAN,y3,3,range 2.5 3.5,,pass
+82,TRAN,y4,4,range 3.5 4.5,,pass
+82,TRAN,y5,4,range 3.5 4.5,,pass
+82,TRAN,Pavg,2.774e-3,,,
+82,TRAN,E_comp,48.54e-12,,,
+82,TRAN,arr_x,1.154e-9,,,
+82,TRAN,arr_y,540.8e-12,,,
+82,TRAN,arr_z,732.5e-12,,,
+Parameters: mc_iteration=83,,,,,,
+83,TRAN,/V1/MINUS,,,,
+83,TRAN,/V1/PLUS,,,,
+83,TRAN,x1,5,range 4.5 5.5,,pass
+83,TRAN,x2,5,range 4.5 5.5,,pass
+83,TRAN,x3,7,range 6.5 7.5,,pass
+83,TRAN,x4,7,range 6.5 7.5,,pass
+83,TRAN,x5,7,range 6.5 7.5,,pass
+83,TRAN,y1,24.58e-6,range -0.5 0.5,,pass
+83,TRAN,y2,5,range 4.5 5.5,,pass
+83,TRAN,y3,3,range 2.5 3.5,,pass
+83,TRAN,y4,4,range 3.5 4.5,,pass
+83,TRAN,y5,4,range 3.5 4.5,,pass
+83,TRAN,Pavg,3.43e-3,,,
+83,TRAN,E_comp,60.02e-12,,,
+83,TRAN,arr_x,1.254e-9,,,
+83,TRAN,arr_y,583.5e-12,,,
+83,TRAN,arr_z,774.8e-12,,,
+Parameters: mc_iteration=84,,,,,,
+84,TRAN,/V1/MINUS,,,,
+84,TRAN,/V1/PLUS,,,,
+84,TRAN,x1,5,range 4.5 5.5,,pass
+84,TRAN,x2,5,range 4.5 5.5,,pass
+84,TRAN,x3,7,range 6.5 7.5,,pass
+84,TRAN,x4,7,range 6.5 7.5,,pass
+84,TRAN,x5,7,range 6.5 7.5,,pass
+84,TRAN,y1,20.89e-6,range -0.5 0.5,,pass
+84,TRAN,y2,5,range 4.5 5.5,,pass
+84,TRAN,y3,3,range 2.5 3.5,,pass
+84,TRAN,y4,4,range 3.5 4.5,,pass
+84,TRAN,y5,4,range 3.5 4.5,,pass
+84,TRAN,Pavg,3.019e-3,,,
+84,TRAN,E_comp,52.84e-12,,,
+84,TRAN,arr_x,1.248e-9,,,
+84,TRAN,arr_y,584.3e-12,,,
+84,TRAN,arr_z,787.4e-12,,,
+Parameters: mc_iteration=85,,,,,,
+85,TRAN,/V1/MINUS,,,,
+85,TRAN,/V1/PLUS,,,,
+85,TRAN,x1,5,range 4.5 5.5,,pass
+85,TRAN,x2,5,range 4.5 5.5,,pass
+85,TRAN,x3,7,range 6.5 7.5,,pass
+85,TRAN,x4,7,range 6.5 7.5,,pass
+85,TRAN,x5,7,range 6.5 7.5,,pass
+85,TRAN,y1,18.62e-6,range -0.5 0.5,,pass
+85,TRAN,y2,5,range 4.5 5.5,,pass
+85,TRAN,y3,3,range 2.5 3.5,,pass
+85,TRAN,y4,4,range 3.5 4.5,,pass
+85,TRAN,y5,4,range 3.5 4.5,,pass
+85,TRAN,Pavg,3.063e-3,,,
+85,TRAN,E_comp,53.6e-12,,,
+85,TRAN,arr_x,1.022e-9,,,
+85,TRAN,arr_y,484.7e-12,,,
+85,TRAN,arr_z,660e-12,,,
+Parameters: mc_iteration=86,,,,,,
+86,TRAN,/V1/MINUS,,,,
+86,TRAN,/V1/PLUS,,,,
+86,TRAN,x1,5,range 4.5 5.5,,pass
+86,TRAN,x2,5,range 4.5 5.5,,pass
+86,TRAN,x3,7,range 6.5 7.5,,pass
+86,TRAN,x4,7,range 6.5 7.5,,pass
+86,TRAN,x5,7,range 6.5 7.5,,pass
+86,TRAN,y1,19.47e-6,range -0.5 0.5,,pass
+86,TRAN,y2,5,range 4.5 5.5,,pass
+86,TRAN,y3,3,range 2.5 3.5,,pass
+86,TRAN,y4,4,range 3.5 4.5,,pass
+86,TRAN,y5,4,range 3.5 4.5,,pass
+86,TRAN,Pavg,3.21e-3,,,
+86,TRAN,E_comp,56.17e-12,,,
+86,TRAN,arr_x,1.015e-9,,,
+86,TRAN,arr_y,484.9e-12,,,
+86,TRAN,arr_z,649.1e-12,,,
+Parameters: mc_iteration=87,,,,,,
+87,TRAN,/V1/MINUS,,,,
+87,TRAN,/V1/PLUS,,,,
+87,TRAN,x1,5,range 4.5 5.5,,pass
+87,TRAN,x2,5,range 4.5 5.5,,pass
+87,TRAN,x3,7,range 6.5 7.5,,pass
+87,TRAN,x4,7,range 6.5 7.5,,pass
+87,TRAN,x5,7,range 6.5 7.5,,pass
+87,TRAN,y1,24.54e-6,range -0.5 0.5,,pass
+87,TRAN,y2,5,range 4.5 5.5,,pass
+87,TRAN,y3,3,range 2.5 3.5,,pass
+87,TRAN,y4,4,range 3.5 4.5,,pass
+87,TRAN,y5,4,range 3.5 4.5,,pass
+87,TRAN,Pavg,3.116e-3,,,
+87,TRAN,E_comp,54.52e-12,,,
+87,TRAN,arr_x,1.051e-9,,,
+87,TRAN,arr_y,504.2e-12,,,
+87,TRAN,arr_z,681.6e-12,,,
+Parameters: mc_iteration=88,,,,,,
+88,TRAN,/V1/MINUS,,,,
+88,TRAN,/V1/PLUS,,,,
+88,TRAN,x1,5,range 4.5 5.5,,pass
+88,TRAN,x2,5,range 4.5 5.5,,pass
+88,TRAN,x3,7,range 6.5 7.5,,pass
+88,TRAN,x4,7,range 6.5 7.5,,pass
+88,TRAN,x5,7,range 6.5 7.5,,pass
+88,TRAN,y1,19.49e-6,range -0.5 0.5,,pass
+88,TRAN,y2,5,range 4.5 5.5,,pass
+88,TRAN,y3,3,range 2.5 3.5,,pass
+88,TRAN,y4,4,range 3.5 4.5,,pass
+88,TRAN,y5,4,range 3.5 4.5,,pass
+88,TRAN,Pavg,2.687e-3,,,
+88,TRAN,E_comp,47.01e-12,,,
+88,TRAN,arr_x,1.054e-9,,,
+88,TRAN,arr_y,504e-12,,,
+88,TRAN,arr_z,681.2e-12,,,
+Parameters: mc_iteration=89,,,,,,
+89,TRAN,/V1/MINUS,,,,
+89,TRAN,/V1/PLUS,,,,
+89,TRAN,x1,5,range 4.5 5.5,,pass
+89,TRAN,x2,5,range 4.5 5.5,,pass
+89,TRAN,x3,7,range 6.5 7.5,,pass
+89,TRAN,x4,7,range 6.5 7.5,,pass
+89,TRAN,x5,7,range 6.5 7.5,,pass
+89,TRAN,y1,20.66e-6,range -0.5 0.5,,pass
+89,TRAN,y2,5,range 4.5 5.5,,pass
+89,TRAN,y3,3,range 2.5 3.5,,pass
+89,TRAN,y4,4,range 3.5 4.5,,pass
+89,TRAN,y5,4,range 3.5 4.5,,pass
+89,TRAN,Pavg,3.151e-3,,,
+89,TRAN,E_comp,55.13e-12,,,
+89,TRAN,arr_x,1.028e-9,,,
+89,TRAN,arr_y,493.5e-12,,,
+89,TRAN,arr_z,661.7e-12,,,
+Parameters: mc_iteration=90,,,,,,
+90,TRAN,/V1/MINUS,,,,
+90,TRAN,/V1/PLUS,,,,
+90,TRAN,x1,5,range 4.5 5.5,,pass
+90,TRAN,x2,5,range 4.5 5.5,,pass
+90,TRAN,x3,7,range 6.5 7.5,,pass
+90,TRAN,x4,7,range 6.5 7.5,,pass
+90,TRAN,x5,7,range 6.5 7.5,,pass
+90,TRAN,y1,18.95e-6,range -0.5 0.5,,pass
+90,TRAN,y2,5,range 4.5 5.5,,pass
+90,TRAN,y3,3,range 2.5 3.5,,pass
+90,TRAN,y4,4,range 3.5 4.5,,pass
+90,TRAN,y5,4,range 3.5 4.5,,pass
+90,TRAN,Pavg,2.912e-3,,,
+90,TRAN,E_comp,50.96e-12,,,
+90,TRAN,arr_x,1.164e-9,,,
+90,TRAN,arr_y,559e-12,,,
+90,TRAN,arr_z,753.9e-12,,,
+Parameters: mc_iteration=91,,,,,,
+91,TRAN,/V1/MINUS,,,,
+91,TRAN,/V1/PLUS,,,,
+91,TRAN,x1,5,range 4.5 5.5,,pass
+91,TRAN,x2,5,range 4.5 5.5,,pass
+91,TRAN,x3,7,range 6.5 7.5,,pass
+91,TRAN,x4,7,range 6.5 7.5,,pass
+91,TRAN,x5,7,range 6.5 7.5,,pass
+91,TRAN,y1,28.88e-6,range -0.5 0.5,,pass
+91,TRAN,y2,5,range 4.5 5.5,,pass
+91,TRAN,y3,3,range 2.5 3.5,,pass
+91,TRAN,y4,4,range 3.5 4.5,,pass
+91,TRAN,y5,4,range 3.5 4.5,,pass
+91,TRAN,Pavg,3.261e-3,,,
+91,TRAN,E_comp,57.07e-12,,,
+91,TRAN,arr_x,1.213e-9,,,
+91,TRAN,arr_y,568.4e-12,,,
+91,TRAN,arr_z,758.8e-12,,,
+Parameters: mc_iteration=92,,,,,,
+92,TRAN,/V1/MINUS,,,,
+92,TRAN,/V1/PLUS,,,,
+92,TRAN,x1,5,range 4.5 5.5,,pass
+92,TRAN,x2,5,range 4.5 5.5,,pass
+92,TRAN,x3,7,range 6.5 7.5,,pass
+92,TRAN,x4,7,range 6.5 7.5,,pass
+92,TRAN,x5,7,range 6.5 7.5,,pass
+92,TRAN,y1,21.51e-6,range -0.5 0.5,,pass
+92,TRAN,y2,5,range 4.5 5.5,,pass
+92,TRAN,y3,3,range 2.5 3.5,,pass
+92,TRAN,y4,4,range 3.5 4.5,,pass
+92,TRAN,y5,4,range 3.5 4.5,,pass
+92,TRAN,Pavg,3.197e-3,,,
+92,TRAN,E_comp,55.94e-12,,,
+92,TRAN,arr_x,1.112e-9,,,
+92,TRAN,arr_y,535.2e-12,,,
+92,TRAN,arr_z,722.8e-12,,,
+Parameters: mc_iteration=93,,,,,,
+93,TRAN,/V1/MINUS,,,,
+93,TRAN,/V1/PLUS,,,,
+93,TRAN,x1,5,range 4.5 5.5,,pass
+93,TRAN,x2,5,range 4.5 5.5,,pass
+93,TRAN,x3,7,range 6.5 7.5,,pass
+93,TRAN,x4,7,range 6.5 7.5,,pass
+93,TRAN,x5,7,range 6.5 7.5,,pass
+93,TRAN,y1,26.07e-6,range -0.5 0.5,,pass
+93,TRAN,y2,5,range 4.5 5.5,,pass
+93,TRAN,y3,3,range 2.5 3.5,,pass
+93,TRAN,y4,4,range 3.5 4.5,,pass
+93,TRAN,y5,4,range 3.5 4.5,,pass
+93,TRAN,Pavg,3.262e-3,,,
+93,TRAN,E_comp,57.08e-12,,,
+93,TRAN,arr_x,1.131e-9,,,
+93,TRAN,arr_y,544.1e-12,,,
+93,TRAN,arr_z,734.4e-12,,,
+Parameters: mc_iteration=94,,,,,,
+94,TRAN,/V1/MINUS,,,,
+94,TRAN,/V1/PLUS,,,,
+94,TRAN,x1,5,range 4.5 5.5,,pass
+94,TRAN,x2,5,range 4.5 5.5,,pass
+94,TRAN,x3,7,range 6.5 7.5,,pass
+94,TRAN,x4,7,range 6.5 7.5,,pass
+94,TRAN,x5,7,range 6.5 7.5,,pass
+94,TRAN,y1,25.44e-6,range -0.5 0.5,,pass
+94,TRAN,y2,5,range 4.5 5.5,,pass
+94,TRAN,y3,3,range 2.5 3.5,,pass
+94,TRAN,y4,4,range 3.5 4.5,,pass
+94,TRAN,y5,4,range 3.5 4.5,,pass
+94,TRAN,Pavg,3.069e-3,,,
+94,TRAN,E_comp,53.71e-12,,,
+94,TRAN,arr_x,1.225e-9,,,
+94,TRAN,arr_y,578.3e-12,,,
+94,TRAN,arr_z,782.3e-12,,,
+Parameters: mc_iteration=95,,,,,,
+95,TRAN,/V1/MINUS,,,,
+95,TRAN,/V1/PLUS,,,,
+95,TRAN,x1,5,range 4.5 5.5,,pass
+95,TRAN,x2,5,range 4.5 5.5,,pass
+95,TRAN,x3,7,range 6.5 7.5,,pass
+95,TRAN,x4,7,range 6.5 7.5,,pass
+95,TRAN,x5,7,range 6.5 7.5,,pass
+95,TRAN,y1,19.44e-6,range -0.5 0.5,,pass
+95,TRAN,y2,5,range 4.5 5.5,,pass
+95,TRAN,y3,3,range 2.5 3.5,,pass
+95,TRAN,y4,4,range 3.5 4.5,,pass
+95,TRAN,y5,4,range 3.5 4.5,,pass
+95,TRAN,Pavg,2.955e-3,,,
+95,TRAN,E_comp,51.7e-12,,,
+95,TRAN,arr_x,1.049e-9,,,
+95,TRAN,arr_y,501.2e-12,,,
+95,TRAN,arr_z,675.1e-12,,,
+Parameters: mc_iteration=96,,,,,,
+96,TRAN,/V1/MINUS,,,,
+96,TRAN,/V1/PLUS,,,,
+96,TRAN,x1,5,range 4.5 5.5,,pass
+96,TRAN,x2,5,range 4.5 5.5,,pass
+96,TRAN,x3,7,range 6.5 7.5,,pass
+96,TRAN,x4,7,range 6.5 7.5,,pass
+96,TRAN,x5,7,range 6.5 7.5,,pass
+96,TRAN,y1,18.58e-6,range -0.5 0.5,,pass
+96,TRAN,y2,5,range 4.5 5.5,,pass
+96,TRAN,y3,3,range 2.5 3.5,,pass
+96,TRAN,y4,4,range 3.5 4.5,,pass
+96,TRAN,y5,4,range 3.5 4.5,,pass
+96,TRAN,Pavg,3.138e-3,,,
+96,TRAN,E_comp,54.91e-12,,,
+96,TRAN,arr_x,1.047e-9,,,
+96,TRAN,arr_y,496.5e-12,,,
+96,TRAN,arr_z,669.6e-12,,,
+Parameters: mc_iteration=97,,,,,,
+97,TRAN,/V1/MINUS,,,,
+97,TRAN,/V1/PLUS,,,,
+97,TRAN,x1,5,range 4.5 5.5,,pass
+97,TRAN,x2,5,range 4.5 5.5,,pass
+97,TRAN,x3,7,range 6.5 7.5,,pass
+97,TRAN,x4,7,range 6.5 7.5,,pass
+97,TRAN,x5,7,range 6.5 7.5,,pass
+97,TRAN,y1,16.18e-6,range -0.5 0.5,,pass
+97,TRAN,y2,5,range 4.5 5.5,,pass
+97,TRAN,y3,3,range 2.5 3.5,,pass
+97,TRAN,y4,4,range 3.5 4.5,,pass
+97,TRAN,y5,4,range 3.5 4.5,,pass
+97,TRAN,Pavg,2.706e-3,,,
+97,TRAN,E_comp,47.35e-12,,,
+97,TRAN,arr_x,1.185e-9,,,
+97,TRAN,arr_y,537.7e-12,,,
+97,TRAN,arr_z,717.7e-12,,,
+Parameters: mc_iteration=98,,,,,,
+98,TRAN,/V1/MINUS,,,,
+98,TRAN,/V1/PLUS,,,,
+98,TRAN,x1,5,range 4.5 5.5,,pass
+98,TRAN,x2,5,range 4.5 5.5,,pass
+98,TRAN,x3,7,range 6.5 7.5,,pass
+98,TRAN,x4,7,range 6.5 7.5,,pass
+98,TRAN,x5,7,range 6.5 7.5,,pass
+98,TRAN,y1,24.81e-6,range -0.5 0.5,,pass
+98,TRAN,y2,5,range 4.5 5.5,,pass
+98,TRAN,y3,3,range 2.5 3.5,,pass
+98,TRAN,y4,4,range 3.5 4.5,,pass
+98,TRAN,y5,4,range 3.5 4.5,,pass
+98,TRAN,Pavg,2.958e-3,,,
+98,TRAN,E_comp,51.76e-12,,,
+98,TRAN,arr_x,1.156e-9,,,
+98,TRAN,arr_y,545.3e-12,,,
+98,TRAN,arr_z,735.9e-12,,,
+Parameters: mc_iteration=99,,,,,,
+99,TRAN,/V1/MINUS,,,,
+99,TRAN,/V1/PLUS,,,,
+99,TRAN,x1,5,range 4.5 5.5,,pass
+99,TRAN,x2,5,range 4.5 5.5,,pass
+99,TRAN,x3,7,range 6.5 7.5,,pass
+99,TRAN,x4,7,range 6.5 7.5,,pass
+99,TRAN,x5,7,range 6.5 7.5,,pass
+99,TRAN,y1,26.03e-6,range -0.5 0.5,,pass
+99,TRAN,y2,5,range 4.5 5.5,,pass
+99,TRAN,y3,3,range 2.5 3.5,,pass
+99,TRAN,y4,4,range 3.5 4.5,,pass
+99,TRAN,y5,4,range 3.5 4.5,,pass
+99,TRAN,Pavg,3.121e-3,,,
+99,TRAN,E_comp,54.62e-12,,,
+99,TRAN,arr_x,1.214e-9,,,
+99,TRAN,arr_y,585.2e-12,,,
+99,TRAN,arr_z,785.5e-12,,,
+Parameters: mc_iteration=100,,,,,,
+100,TRAN,/V1/MINUS,,,,
+100,TRAN,/V1/PLUS,,,,
+100,TRAN,x1,5,range 4.5 5.5,,pass
+100,TRAN,x2,5,range 4.5 5.5,,pass
+100,TRAN,x3,7,range 6.5 7.5,,pass
+100,TRAN,x4,7,range 6.5 7.5,,pass
+100,TRAN,x5,7,range 6.5 7.5,,pass
+100,TRAN,y1,25.47e-6,range -0.5 0.5,,pass
+100,TRAN,y2,5,range 4.5 5.5,,pass
+100,TRAN,y3,3,range 2.5 3.5,,pass
+100,TRAN,y4,4,range 3.5 4.5,,pass
+100,TRAN,y5,4,range 3.5 4.5,,pass
+100,TRAN,Pavg,3.278e-3,,,
+100,TRAN,E_comp,57.36e-12,,,
+100,TRAN,arr_x,1.125e-9,,,
+100,TRAN,arr_y,531.1e-12,,,
+100,TRAN,arr_z,709.2e-12,,,
+Parameters: mc_iteration=101,,,,,,
+101,TRAN,/V1/MINUS,,,,
+101,TRAN,/V1/PLUS,,,,
+101,TRAN,x1,5,range 4.5 5.5,,pass
+101,TRAN,x2,5,range 4.5 5.5,,pass
+101,TRAN,x3,7,range 6.5 7.5,,pass
+101,TRAN,x4,7,range 6.5 7.5,,pass
+101,TRAN,x5,7,range 6.5 7.5,,pass
+101,TRAN,y1,17.04e-6,range -0.5 0.5,,pass
+101,TRAN,y2,5,range 4.5 5.5,,pass
+101,TRAN,y3,3,range 2.5 3.5,,pass
+101,TRAN,y4,4,range 3.5 4.5,,pass
+101,TRAN,y5,4,range 3.5 4.5,,pass
+101,TRAN,Pavg,3.196e-3,,,
+101,TRAN,E_comp,55.93e-12,,,
+101,TRAN,arr_x,1.096e-9,,,
+101,TRAN,arr_y,521e-12,,,
+101,TRAN,arr_z,699.2e-12,,,
+Parameters: mc_iteration=102,,,,,,
+102,TRAN,/V1/MINUS,,,,
+102,TRAN,/V1/PLUS,,,,
+102,TRAN,x1,5,range 4.5 5.5,,pass
+102,TRAN,x2,5,range 4.5 5.5,,pass
+102,TRAN,x3,7,range 6.5 7.5,,pass
+102,TRAN,x4,7,range 6.5 7.5,,pass
+102,TRAN,x5,7,range 6.5 7.5,,pass
+102,TRAN,y1,26.37e-6,range -0.5 0.5,,pass
+102,TRAN,y2,5,range 4.5 5.5,,pass
+102,TRAN,y3,3,range 2.5 3.5,,pass
+102,TRAN,y4,4,range 3.5 4.5,,pass
+102,TRAN,y5,4,range 3.5 4.5,,pass
+102,TRAN,Pavg,3.303e-3,,,
+102,TRAN,E_comp,57.81e-12,,,
+102,TRAN,arr_x,1.157e-9,,,
+102,TRAN,arr_y,555.8e-12,,,
+102,TRAN,arr_z,741.5e-12,,,
+Parameters: mc_iteration=103,,,,,,
+103,TRAN,/V1/MINUS,,,,
+103,TRAN,/V1/PLUS,,,,
+103,TRAN,x1,5,range 4.5 5.5,,pass
+103,TRAN,x2,5,range 4.5 5.5,,pass
+103,TRAN,x3,7,range 6.5 7.5,,pass
+103,TRAN,x4,7,range 6.5 7.5,,pass
+103,TRAN,x5,7,range 6.5 7.5,,pass
+103,TRAN,y1,15.35e-6,range -0.5 0.5,,pass
+103,TRAN,y2,5,range 4.5 5.5,,pass
+103,TRAN,y3,3,range 2.5 3.5,,pass
+103,TRAN,y4,4,range 3.5 4.5,,pass
+103,TRAN,y5,4,range 3.5 4.5,,pass
+103,TRAN,Pavg,3.021e-3,,,
+103,TRAN,E_comp,52.86e-12,,,
+103,TRAN,arr_x,945.9e-12,,,
+103,TRAN,arr_y,458.5e-12,,,
+103,TRAN,arr_z,615.7e-12,,,
+Parameters: mc_iteration=104,,,,,,
+104,TRAN,/V1/MINUS,,,,
+104,TRAN,/V1/PLUS,,,,
+104,TRAN,x1,5,range 4.5 5.5,,pass
+104,TRAN,x2,5,range 4.5 5.5,,pass
+104,TRAN,x3,7,range 6.5 7.5,,pass
+104,TRAN,x4,7,range 6.5 7.5,,pass
+104,TRAN,x5,7,range 6.5 7.5,,pass
+104,TRAN,y1,17.48e-6,range -0.5 0.5,,pass
+104,TRAN,y2,5,range 4.5 5.5,,pass
+104,TRAN,y3,3,range 2.5 3.5,,pass
+104,TRAN,y4,4,range 3.5 4.5,,pass
+104,TRAN,y5,4,range 3.5 4.5,,pass
+104,TRAN,Pavg,3.08e-3,,,
+104,TRAN,E_comp,53.89e-12,,,
+104,TRAN,arr_x,1.016e-9,,,
+104,TRAN,arr_y,477.7e-12,,,
+104,TRAN,arr_z,642e-12,,,
+Parameters: mc_iteration=105,,,,,,
+105,TRAN,/V1/MINUS,,,,
+105,TRAN,/V1/PLUS,,,,
+105,TRAN,x1,5,range 4.5 5.5,,pass
+105,TRAN,x2,5,range 4.5 5.5,,pass
+105,TRAN,x3,7,range 6.5 7.5,,pass
+105,TRAN,x4,7,range 6.5 7.5,,pass
+105,TRAN,x5,7,range 6.5 7.5,,pass
+105,TRAN,y1,22.76e-6,range -0.5 0.5,,pass
+105,TRAN,y2,5,range 4.5 5.5,,pass
+105,TRAN,y3,3,range 2.5 3.5,,pass
+105,TRAN,y4,4,range 3.5 4.5,,pass
+105,TRAN,y5,4,range 3.5 4.5,,pass
+105,TRAN,Pavg,3.4e-3,,,
+105,TRAN,E_comp,59.5e-12,,,
+105,TRAN,arr_x,1.224e-9,,,
+105,TRAN,arr_y,559.5e-12,,,
+105,TRAN,arr_z,735.9e-12,,,
+Parameters: mc_iteration=106,,,,,,
+106,TRAN,/V1/MINUS,,,,
+106,TRAN,/V1/PLUS,,,,
+106,TRAN,x1,5,range 4.5 5.5,,pass
+106,TRAN,x2,5,range 4.5 5.5,,pass
+106,TRAN,x3,7,range 6.5 7.5,,pass
+106,TRAN,x4,7,range 6.5 7.5,,pass
+106,TRAN,x5,7,range 6.5 7.5,,pass
+106,TRAN,y1,19.7e-6,range -0.5 0.5,,pass
+106,TRAN,y2,5,range 4.5 5.5,,pass
+106,TRAN,y3,3,range 2.5 3.5,,pass
+106,TRAN,y4,4,range 3.5 4.5,,pass
+106,TRAN,y5,4,range 3.5 4.5,,pass
+106,TRAN,Pavg,3.031e-3,,,
+106,TRAN,E_comp,53.04e-12,,,
+106,TRAN,arr_x,1.183e-9,,,
+106,TRAN,arr_y,557.8e-12,,,
+106,TRAN,arr_z,744.9e-12,,,
+Parameters: mc_iteration=107,,,,,,
+107,TRAN,/V1/MINUS,,,,
+107,TRAN,/V1/PLUS,,,,
+107,TRAN,x1,5,range 4.5 5.5,,pass
+107,TRAN,x2,5,range 4.5 5.5,,pass
+107,TRAN,x3,7,range 6.5 7.5,,pass
+107,TRAN,x4,7,range 6.5 7.5,,pass
+107,TRAN,x5,7,range 6.5 7.5,,pass
+107,TRAN,y1,25e-6,range -0.5 0.5,,pass
+107,TRAN,y2,5,range 4.5 5.5,,pass
+107,TRAN,y3,3,range 2.5 3.5,,pass
+107,TRAN,y4,4,range 3.5 4.5,,pass
+107,TRAN,y5,4,range 3.5 4.5,,pass
+107,TRAN,Pavg,3.086e-3,,,
+107,TRAN,E_comp,54.01e-12,,,
+107,TRAN,arr_x,1.218e-9,,,
+107,TRAN,arr_y,580.1e-12,,,
+107,TRAN,arr_z,777.6e-12,,,
+Parameters: mc_iteration=108,,,,,,
+108,TRAN,/V1/MINUS,,,,
+108,TRAN,/V1/PLUS,,,,
+108,TRAN,x1,5,range 4.5 5.5,,pass
+108,TRAN,x2,5,range 4.5 5.5,,pass
+108,TRAN,x3,7,range 6.5 7.5,,pass
+108,TRAN,x4,7,range 6.5 7.5,,pass
+108,TRAN,x5,7,range 6.5 7.5,,pass
+108,TRAN,y1,21.49e-6,range -0.5 0.5,,pass
+108,TRAN,y2,5,range 4.5 5.5,,pass
+108,TRAN,y3,3,range 2.5 3.5,,pass
+108,TRAN,y4,4,range 3.5 4.5,,pass
+108,TRAN,y5,4,range 3.5 4.5,,pass
+108,TRAN,Pavg,3.027e-3,,,
+108,TRAN,E_comp,52.98e-12,,,
+108,TRAN,arr_x,1.158e-9,,,
+108,TRAN,arr_y,554.5e-12,,,
+108,TRAN,arr_z,749.8e-12,,,
+Parameters: mc_iteration=109,,,,,,
+109,TRAN,/V1/MINUS,,,,
+109,TRAN,/V1/PLUS,,,,
+109,TRAN,x1,5,range 4.5 5.5,,pass
+109,TRAN,x2,5,range 4.5 5.5,,pass
+109,TRAN,x3,7,range 6.5 7.5,,pass
+109,TRAN,x4,7,range 6.5 7.5,,pass
+109,TRAN,x5,7,range 6.5 7.5,,pass
+109,TRAN,y1,27.29e-6,range -0.5 0.5,,pass
+109,TRAN,y2,5,range 4.5 5.5,,pass
+109,TRAN,y3,3,range 2.5 3.5,,pass
+109,TRAN,y4,4,range 3.5 4.5,,pass
+109,TRAN,y5,4,range 3.5 4.5,,pass
+109,TRAN,Pavg,3.228e-3,,,
+109,TRAN,E_comp,56.48e-12,,,
+109,TRAN,arr_x,1.15e-9,,,
+109,TRAN,arr_y,540.6e-12,,,
+109,TRAN,arr_z,716.5e-12,,,
+Parameters: mc_iteration=110,,,,,,
+110,TRAN,/V1/MINUS,,,,
+110,TRAN,/V1/PLUS,,,,
+110,TRAN,x1,5,range 4.5 5.5,,pass
+110,TRAN,x2,5,range 4.5 5.5,,pass
+110,TRAN,x3,7,range 6.5 7.5,,pass
+110,TRAN,x4,7,range 6.5 7.5,,pass
+110,TRAN,x5,7,range 6.5 7.5,,pass
+110,TRAN,y1,16.44e-6,range -0.5 0.5,,pass
+110,TRAN,y2,5,range 4.5 5.5,,pass
+110,TRAN,y3,3,range 2.5 3.5,,pass
+110,TRAN,y4,4,range 3.5 4.5,,pass
+110,TRAN,y5,4,range 3.5 4.5,,pass
+110,TRAN,Pavg,3.371e-3,,,
+110,TRAN,E_comp,59e-12,,,
+110,TRAN,arr_x,1.162e-9,,,
+110,TRAN,arr_y,554.9e-12,,,
+110,TRAN,arr_z,751.8e-12,,,
+Parameters: mc_iteration=111,,,,,,
+111,TRAN,/V1/MINUS,,,,
+111,TRAN,/V1/PLUS,,,,
+111,TRAN,x1,5,range 4.5 5.5,,pass
+111,TRAN,x2,5,range 4.5 5.5,,pass
+111,TRAN,x3,7,range 6.5 7.5,,pass
+111,TRAN,x4,7,range 6.5 7.5,,pass
+111,TRAN,x5,7,range 6.5 7.5,,pass
+111,TRAN,y1,21.96e-6,range -0.5 0.5,,pass
+111,TRAN,y2,5,range 4.5 5.5,,pass
+111,TRAN,y3,3,range 2.5 3.5,,pass
+111,TRAN,y4,4,range 3.5 4.5,,pass
+111,TRAN,y5,4,range 3.5 4.5,,pass
+111,TRAN,Pavg,2.877e-3,,,
+111,TRAN,E_comp,50.35e-12,,,
+111,TRAN,arr_x,1.115e-9,,,
+111,TRAN,arr_y,530.1e-12,,,
+111,TRAN,arr_z,715.6e-12,,,
+Parameters: mc_iteration=112,,,,,,
+112,TRAN,/V1/MINUS,,,,
+112,TRAN,/V1/PLUS,,,,
+112,TRAN,x1,5,range 4.5 5.5,,pass
+112,TRAN,x2,5,range 4.5 5.5,,pass
+112,TRAN,x3,7,range 6.5 7.5,,pass
+112,TRAN,x4,7,range 6.5 7.5,,pass
+112,TRAN,x5,7,range 6.5 7.5,,pass
+112,TRAN,y1,19.04e-6,range -0.5 0.5,,pass
+112,TRAN,y2,5,range 4.5 5.5,,pass
+112,TRAN,y3,3,range 2.5 3.5,,pass
+112,TRAN,y4,4,range 3.5 4.5,,pass
+112,TRAN,y5,4,range 3.5 4.5,,pass
+112,TRAN,Pavg,3.101e-3,,,
+112,TRAN,E_comp,54.27e-12,,,
+112,TRAN,arr_x,1.161e-9,,,
+112,TRAN,arr_y,549e-12,,,
+112,TRAN,arr_z,737.4e-12,,,
+Parameters: mc_iteration=113,,,,,,
+113,TRAN,/V1/MINUS,,,,
+113,TRAN,/V1/PLUS,,,,
+113,TRAN,x1,5,range 4.5 5.5,,pass
+113,TRAN,x2,5,range 4.5 5.5,,pass
+113,TRAN,x3,7,range 6.5 7.5,,pass
+113,TRAN,x4,7,range 6.5 7.5,,pass
+113,TRAN,x5,7,range 6.5 7.5,,pass
+113,TRAN,y1,17.23e-6,range -0.5 0.5,,pass
+113,TRAN,y2,5,range 4.5 5.5,,pass
+113,TRAN,y3,3,range 2.5 3.5,,pass
+113,TRAN,y4,4,range 3.5 4.5,,pass
+113,TRAN,y5,4,range 3.5 4.5,,pass
+113,TRAN,Pavg,3.104e-3,,,
+113,TRAN,E_comp,54.32e-12,,,
+113,TRAN,arr_x,1.001e-9,,,
+113,TRAN,arr_y,479.2e-12,,,
+113,TRAN,arr_z,645.2e-12,,,
+Parameters: mc_iteration=114,,,,,,
+114,TRAN,/V1/MINUS,,,,
+114,TRAN,/V1/PLUS,,,,
+114,TRAN,x1,5,range 4.5 5.5,,pass
+114,TRAN,x2,5,range 4.5 5.5,,pass
+114,TRAN,x3,7,range 6.5 7.5,,pass
+114,TRAN,x4,7,range 6.5 7.5,,pass
+114,TRAN,x5,7,range 6.5 7.5,,pass
+114,TRAN,y1,22.59e-6,range -0.5 0.5,,pass
+114,TRAN,y2,5,range 4.5 5.5,,pass
+114,TRAN,y3,3,range 2.5 3.5,,pass
+114,TRAN,y4,4,range 3.5 4.5,,pass
+114,TRAN,y5,4,range 3.5 4.5,,pass
+114,TRAN,Pavg,3.27e-3,,,
+114,TRAN,E_comp,57.23e-12,,,
+114,TRAN,arr_x,1.135e-9,,,
+114,TRAN,arr_y,528.8e-12,,,
+114,TRAN,arr_z,705.4e-12,,,
+Parameters: mc_iteration=115,,,,,,
+115,TRAN,/V1/MINUS,,,,
+115,TRAN,/V1/PLUS,,,,
+115,TRAN,x1,5,range 4.5 5.5,,pass
+115,TRAN,x2,5,range 4.5 5.5,,pass
+115,TRAN,x3,7,range 6.5 7.5,,pass
+115,TRAN,x4,7,range 6.5 7.5,,pass
+115,TRAN,x5,7,range 6.5 7.5,,pass
+115,TRAN,y1,21.63e-6,range -0.5 0.5,,pass
+115,TRAN,y2,5,range 4.5 5.5,,pass
+115,TRAN,y3,3,range 2.5 3.5,,pass
+115,TRAN,y4,4,range 3.5 4.5,,pass
+115,TRAN,y5,4,range 3.5 4.5,,pass
+115,TRAN,Pavg,3.049e-3,,,
+115,TRAN,E_comp,53.36e-12,,,
+115,TRAN,arr_x,1.204e-9,,,
+115,TRAN,arr_y,559.2e-12,,,
+115,TRAN,arr_z,748.6e-12,,,
+Parameters: mc_iteration=116,,,,,,
+116,TRAN,/V1/MINUS,,,,
+116,TRAN,/V1/PLUS,,,,
+116,TRAN,x1,5,range 4.5 5.5,,pass
+116,TRAN,x2,5,range 4.5 5.5,,pass
+116,TRAN,x3,7,range 6.5 7.5,,pass
+116,TRAN,x4,7,range 6.5 7.5,,pass
+116,TRAN,x5,7,range 6.5 7.5,,pass
+116,TRAN,y1,17.64e-6,range -0.5 0.5,,pass
+116,TRAN,y2,5,range 4.5 5.5,,pass
+116,TRAN,y3,3,range 2.5 3.5,,pass
+116,TRAN,y4,4,range 3.5 4.5,,pass
+116,TRAN,y5,4,range 3.5 4.5,,pass
+116,TRAN,Pavg,2.855e-3,,,
+116,TRAN,E_comp,49.97e-12,,,
+116,TRAN,arr_x,1.125e-9,,,
+116,TRAN,arr_y,532.7e-12,,,
+116,TRAN,arr_z,719.3e-12,,,
+Parameters: mc_iteration=117,,,,,,
+117,TRAN,/V1/MINUS,,,,
+117,TRAN,/V1/PLUS,,,,
+117,TRAN,x1,5,range 4.5 5.5,,pass
+117,TRAN,x2,5,range 4.5 5.5,,pass
+117,TRAN,x3,7,range 6.5 7.5,,pass
+117,TRAN,x4,7,range 6.5 7.5,,pass
+117,TRAN,x5,7,range 6.5 7.5,,pass
+117,TRAN,y1,21.17e-6,range -0.5 0.5,,pass
+117,TRAN,y2,5,range 4.5 5.5,,pass
+117,TRAN,y3,3,range 2.5 3.5,,pass
+117,TRAN,y4,4,range 3.5 4.5,,pass
+117,TRAN,y5,4,range 3.5 4.5,,pass
+117,TRAN,Pavg,2.969e-3,,,
+117,TRAN,E_comp,51.96e-12,,,
+117,TRAN,arr_x,1.16e-9,,,
+117,TRAN,arr_y,547.6e-12,,,
+117,TRAN,arr_z,743.8e-12,,,
+Parameters: mc_iteration=118,,,,,,
+118,TRAN,/V1/MINUS,,,,
+118,TRAN,/V1/PLUS,,,,
+118,TRAN,x1,5,range 4.5 5.5,,pass
+118,TRAN,x2,5,range 4.5 5.5,,pass
+118,TRAN,x3,7,range 6.5 7.5,,pass
+118,TRAN,x4,7,range 6.5 7.5,,pass
+118,TRAN,x5,7,range 6.5 7.5,,pass
+118,TRAN,y1,17.37e-6,range -0.5 0.5,,pass
+118,TRAN,y2,5,range 4.5 5.5,,pass
+118,TRAN,y3,3,range 2.5 3.5,,pass
+118,TRAN,y4,4,range 3.5 4.5,,pass
+118,TRAN,y5,4,range 3.5 4.5,,pass
+118,TRAN,Pavg,2.791e-3,,,
+118,TRAN,E_comp,48.85e-12,,,
+118,TRAN,arr_x,970.1e-12,,,
+118,TRAN,arr_y,468.5e-12,,,
+118,TRAN,arr_z,640.5e-12,,,
+Parameters: mc_iteration=119,,,,,,
+119,TRAN,/V1/MINUS,,,,
+119,TRAN,/V1/PLUS,,,,
+119,TRAN,x1,5,range 4.5 5.5,,pass
+119,TRAN,x2,5,range 4.5 5.5,,pass
+119,TRAN,x3,7,range 6.5 7.5,,pass
+119,TRAN,x4,7,range 6.5 7.5,,pass
+119,TRAN,x5,7,range 6.5 7.5,,pass
+119,TRAN,y1,16.15e-6,range -0.5 0.5,,pass
+119,TRAN,y2,5,range 4.5 5.5,,pass
+119,TRAN,y3,3,range 2.5 3.5,,pass
+119,TRAN,y4,4,range 3.5 4.5,,pass
+119,TRAN,y5,4,range 3.5 4.5,,pass
+119,TRAN,Pavg,3.182e-3,,,
+119,TRAN,E_comp,55.69e-12,,,
+119,TRAN,arr_x,1.114e-9,,,
+119,TRAN,arr_y,533.5e-12,,,
+119,TRAN,arr_z,715.9e-12,,,
+Parameters: mc_iteration=120,,,,,,
+120,TRAN,/V1/MINUS,,,,
+120,TRAN,/V1/PLUS,,,,
+120,TRAN,x1,5,range 4.5 5.5,,pass
+120,TRAN,x2,5,range 4.5 5.5,,pass
+120,TRAN,x3,7,range 6.5 7.5,,pass
+120,TRAN,x4,7,range 6.5 7.5,,pass
+120,TRAN,x5,7,range 6.5 7.5,,pass
+120,TRAN,y1,25.58e-6,range -0.5 0.5,,pass
+120,TRAN,y2,5,range 4.5 5.5,,pass
+120,TRAN,y3,3,range 2.5 3.5,,pass
+120,TRAN,y4,4,range 3.5 4.5,,pass
+120,TRAN,y5,4,range 3.5 4.5,,pass
+120,TRAN,Pavg,3.284e-3,,,
+120,TRAN,E_comp,57.47e-12,,,
+120,TRAN,arr_x,1.206e-9,,,
+120,TRAN,arr_y,576.9e-12,,,
+120,TRAN,arr_z,769.1e-12,,,
+Parameters: mc_iteration=121,,,,,,
+121,TRAN,/V1/MINUS,,,,
+121,TRAN,/V1/PLUS,,,,
+121,TRAN,x1,5,range 4.5 5.5,,pass
+121,TRAN,x2,5,range 4.5 5.5,,pass
+121,TRAN,x3,7,range 6.5 7.5,,pass
+121,TRAN,x4,7,range 6.5 7.5,,pass
+121,TRAN,x5,7,range 6.5 7.5,,pass
+121,TRAN,y1,26.08e-6,range -0.5 0.5,,pass
+121,TRAN,y2,5,range 4.5 5.5,,pass
+121,TRAN,y3,3,range 2.5 3.5,,pass
+121,TRAN,y4,4,range 3.5 4.5,,pass
+121,TRAN,y5,4,range 3.5 4.5,,pass
+121,TRAN,Pavg,2.961e-3,,,
+121,TRAN,E_comp,51.81e-12,,,
+121,TRAN,arr_x,1.129e-9,,,
+121,TRAN,arr_y,524e-12,,,
+121,TRAN,arr_z,700.5e-12,,,
+Parameters: mc_iteration=122,,,,,,
+122,TRAN,/V1/MINUS,,,,
+122,TRAN,/V1/PLUS,,,,
+122,TRAN,x1,5,range 4.5 5.5,,pass
+122,TRAN,x2,5,range 4.5 5.5,,pass
+122,TRAN,x3,7,range 6.5 7.5,,pass
+122,TRAN,x4,7,range 6.5 7.5,,pass
+122,TRAN,x5,7,range 6.5 7.5,,pass
+122,TRAN,y1,26.04e-6,range -0.5 0.5,,pass
+122,TRAN,y2,5,range 4.5 5.5,,pass
+122,TRAN,y3,3,range 2.5 3.5,,pass
+122,TRAN,y4,4,range 3.5 4.5,,pass
+122,TRAN,y5,4,range 3.5 4.5,,pass
+122,TRAN,Pavg,3.47e-3,,,
+122,TRAN,E_comp,60.73e-12,,,
+122,TRAN,arr_x,1.15e-9,,,
+122,TRAN,arr_y,551.9e-12,,,
+122,TRAN,arr_z,742.2e-12,,,
+Parameters: mc_iteration=123,,,,,,
+123,TRAN,/V1/MINUS,,,,
+123,TRAN,/V1/PLUS,,,,
+123,TRAN,x1,5,range 4.5 5.5,,pass
+123,TRAN,x2,5,range 4.5 5.5,,pass
+123,TRAN,x3,7,range 6.5 7.5,,pass
+123,TRAN,x4,7,range 6.5 7.5,,pass
+123,TRAN,x5,7,range 6.5 7.5,,pass
+123,TRAN,y1,18.45e-6,range -0.5 0.5,,pass
+123,TRAN,y2,5,range 4.5 5.5,,pass
+123,TRAN,y3,3,range 2.5 3.5,,pass
+123,TRAN,y4,4,range 3.5 4.5,,pass
+123,TRAN,y5,4,range 3.5 4.5,,pass
+123,TRAN,Pavg,3.043e-3,,,
+123,TRAN,E_comp,53.26e-12,,,
+123,TRAN,arr_x,1.081e-9,,,
+123,TRAN,arr_y,523.8e-12,,,
+123,TRAN,arr_z,702.9e-12,,,
+Parameters: mc_iteration=124,,,,,,
+124,TRAN,/V1/MINUS,,,,
+124,TRAN,/V1/PLUS,,,,
+124,TRAN,x1,5,range 4.5 5.5,,pass
+124,TRAN,x2,5,range 4.5 5.5,,pass
+124,TRAN,x3,7,range 6.5 7.5,,pass
+124,TRAN,x4,7,range 6.5 7.5,,pass
+124,TRAN,x5,7,range 6.5 7.5,,pass
+124,TRAN,y1,23.6e-6,range -0.5 0.5,,pass
+124,TRAN,y2,5,range 4.5 5.5,,pass
+124,TRAN,y3,3,range 2.5 3.5,,pass
+124,TRAN,y4,4,range 3.5 4.5,,pass
+124,TRAN,y5,4,range 3.5 4.5,,pass
+124,TRAN,Pavg,3.13e-3,,,
+124,TRAN,E_comp,54.78e-12,,,
+124,TRAN,arr_x,1.099e-9,,,
+124,TRAN,arr_y,525.5e-12,,,
+124,TRAN,arr_z,706.3e-12,,,
+Parameters: mc_iteration=125,,,,,,
+125,TRAN,/V1/MINUS,,,,
+125,TRAN,/V1/PLUS,,,,
+125,TRAN,x1,5,range 4.5 5.5,,pass
+125,TRAN,x2,5,range 4.5 5.5,,pass
+125,TRAN,x3,7,range 6.5 7.5,,pass
+125,TRAN,x4,7,range 6.5 7.5,,pass
+125,TRAN,x5,7,range 6.5 7.5,,pass
+125,TRAN,y1,31.94e-6,range -0.5 0.5,,pass
+125,TRAN,y2,5,range 4.5 5.5,,pass
+125,TRAN,y3,3,range 2.5 3.5,,pass
+125,TRAN,y4,4,range 3.5 4.5,,pass
+125,TRAN,y5,4,range 3.5 4.5,,pass
+125,TRAN,Pavg,3.092e-3,,,
+125,TRAN,E_comp,54.11e-12,,,
+125,TRAN,arr_x,1.174e-9,,,
+125,TRAN,arr_y,556.1e-12,,,
+125,TRAN,arr_z,751.4e-12,,,
+Parameters: mc_iteration=126,,,,,,
+126,TRAN,/V1/MINUS,,,,
+126,TRAN,/V1/PLUS,,,,
+126,TRAN,x1,5,range 4.5 5.5,,pass
+126,TRAN,x2,5,range 4.5 5.5,,pass
+126,TRAN,x3,7,range 6.5 7.5,,pass
+126,TRAN,x4,7,range 6.5 7.5,,pass
+126,TRAN,x5,7,range 6.5 7.5,,pass
+126,TRAN,y1,18.4e-6,range -0.5 0.5,,pass
+126,TRAN,y2,5,range 4.5 5.5,,pass
+126,TRAN,y3,3,range 2.5 3.5,,pass
+126,TRAN,y4,4,range 3.5 4.5,,pass
+126,TRAN,y5,4,range 3.5 4.5,,pass
+126,TRAN,Pavg,3.049e-3,,,
+126,TRAN,E_comp,53.35e-12,,,
+126,TRAN,arr_x,1.158e-9,,,
+126,TRAN,arr_y,538.5e-12,,,
+126,TRAN,arr_z,724.4e-12,,,
+Parameters: mc_iteration=127,,,,,,
+127,TRAN,/V1/MINUS,,,,
+127,TRAN,/V1/PLUS,,,,
+127,TRAN,x1,5,range 4.5 5.5,,pass
+127,TRAN,x2,5,range 4.5 5.5,,pass
+127,TRAN,x3,7,range 6.5 7.5,,pass
+127,TRAN,x4,7,range 6.5 7.5,,pass
+127,TRAN,x5,7,range 6.5 7.5,,pass
+127,TRAN,y1,19.14e-6,range -0.5 0.5,,pass
+127,TRAN,y2,5,range 4.5 5.5,,pass
+127,TRAN,y3,3,range 2.5 3.5,,pass
+127,TRAN,y4,4,range 3.5 4.5,,pass
+127,TRAN,y5,4,range 3.5 4.5,,pass
+127,TRAN,Pavg,2.929e-3,,,
+127,TRAN,E_comp,51.27e-12,,,
+127,TRAN,arr_x,1.086e-9,,,
+127,TRAN,arr_y,506.3e-12,,,
+127,TRAN,arr_z,683.5e-12,,,
+Parameters: mc_iteration=128,,,,,,
+128,TRAN,/V1/MINUS,,,,
+128,TRAN,/V1/PLUS,,,,
+128,TRAN,x1,5,range 4.5 5.5,,pass
+128,TRAN,x2,5,range 4.5 5.5,,pass
+128,TRAN,x3,7,range 6.5 7.5,,pass
+128,TRAN,x4,7,range 6.5 7.5,,pass
+128,TRAN,x5,7,range 6.5 7.5,,pass
+128,TRAN,y1,18.24e-6,range -0.5 0.5,,pass
+128,TRAN,y2,5,range 4.5 5.5,,pass
+128,TRAN,y3,3,range 2.5 3.5,,pass
+128,TRAN,y4,4,range 3.5 4.5,,pass
+128,TRAN,y5,4,range 3.5 4.5,,pass
+128,TRAN,Pavg,2.821e-3,,,
+128,TRAN,E_comp,49.38e-12,,,
+128,TRAN,arr_x,1.101e-9,,,
+128,TRAN,arr_y,514.6e-12,,,
+128,TRAN,arr_z,692e-12,,,
+Parameters: mc_iteration=129,,,,,,
+129,TRAN,/V1/MINUS,,,,
+129,TRAN,/V1/PLUS,,,,
+129,TRAN,x1,5,range 4.5 5.5,,pass
+129,TRAN,x2,5,range 4.5 5.5,,pass
+129,TRAN,x3,7,range 6.5 7.5,,pass
+129,TRAN,x4,7,range 6.5 7.5,,pass
+129,TRAN,x5,7,range 6.5 7.5,,pass
+129,TRAN,y1,23.49e-6,range -0.5 0.5,,pass
+129,TRAN,y2,5,range 4.5 5.5,,pass
+129,TRAN,y3,3,range 2.5 3.5,,pass
+129,TRAN,y4,4,range 3.5 4.5,,pass
+129,TRAN,y5,4,range 3.5 4.5,,pass
+129,TRAN,Pavg,2.925e-3,,,
+129,TRAN,E_comp,51.18e-12,,,
+129,TRAN,arr_x,1.146e-9,,,
+129,TRAN,arr_y,550.5e-12,,,
+129,TRAN,arr_z,746.8e-12,,,
+Parameters: mc_iteration=130,,,,,,
+130,TRAN,/V1/MINUS,,,,
+130,TRAN,/V1/PLUS,,,,
+130,TRAN,x1,5,range 4.5 5.5,,pass
+130,TRAN,x2,5,range 4.5 5.5,,pass
+130,TRAN,x3,7,range 6.5 7.5,,pass
+130,TRAN,x4,7,range 6.5 7.5,,pass
+130,TRAN,x5,7,range 6.5 7.5,,pass
+130,TRAN,y1,20.94e-6,range -0.5 0.5,,pass
+130,TRAN,y2,5,range 4.5 5.5,,pass
+130,TRAN,y3,3,range 2.5 3.5,,pass
+130,TRAN,y4,4,range 3.5 4.5,,pass
+130,TRAN,y5,4,range 3.5 4.5,,pass
+130,TRAN,Pavg,3.189e-3,,,
+130,TRAN,E_comp,55.8e-12,,,
+130,TRAN,arr_x,1.081e-9,,,
+130,TRAN,arr_y,518.2e-12,,,
+130,TRAN,arr_z,699.3e-12,,,
+Parameters: mc_iteration=131,,,,,,
+131,TRAN,/V1/MINUS,,,,
+131,TRAN,/V1/PLUS,,,,
+131,TRAN,x1,5,range 4.5 5.5,,pass
+131,TRAN,x2,5,range 4.5 5.5,,pass
+131,TRAN,x3,7,range 6.5 7.5,,pass
+131,TRAN,x4,7,range 6.5 7.5,,pass
+131,TRAN,x5,7,range 6.5 7.5,,pass
+131,TRAN,y1,33.86e-6,range -0.5 0.5,,pass
+131,TRAN,y2,5,range 4.5 5.5,,pass
+131,TRAN,y3,3,range 2.5 3.5,,pass
+131,TRAN,y4,4,range 3.5 4.5,,pass
+131,TRAN,y5,4,range 3.5 4.5,,pass
+131,TRAN,Pavg,3.394e-3,,,
+131,TRAN,E_comp,59.4e-12,,,
+131,TRAN,arr_x,1.33e-9,,,
+131,TRAN,arr_y,634.6e-12,,,
+131,TRAN,arr_z,848.1e-12,,,
+Parameters: mc_iteration=132,,,,,,
+132,TRAN,/V1/MINUS,,,,
+132,TRAN,/V1/PLUS,,,,
+132,TRAN,x1,5,range 4.5 5.5,,pass
+132,TRAN,x2,5,range 4.5 5.5,,pass
+132,TRAN,x3,7,range 6.5 7.5,,pass
+132,TRAN,x4,7,range 6.5 7.5,,pass
+132,TRAN,x5,7,range 6.5 7.5,,pass
+132,TRAN,y1,15.43e-6,range -0.5 0.5,,pass
+132,TRAN,y2,5,range 4.5 5.5,,pass
+132,TRAN,y3,3,range 2.5 3.5,,pass
+132,TRAN,y4,4,range 3.5 4.5,,pass
+132,TRAN,y5,4,range 3.5 4.5,,pass
+132,TRAN,Pavg,3.052e-3,,,
+132,TRAN,E_comp,53.41e-12,,,
+132,TRAN,arr_x,1.087e-9,,,
+132,TRAN,arr_y,522.3e-12,,,
+132,TRAN,arr_z,694.1e-12,,,
+Parameters: mc_iteration=133,,,,,,
+133,TRAN,/V1/MINUS,,,,
+133,TRAN,/V1/PLUS,,,,
+133,TRAN,x1,5,range 4.5 5.5,,pass
+133,TRAN,x2,5,range 4.5 5.5,,pass
+133,TRAN,x3,7,range 6.5 7.5,,pass
+133,TRAN,x4,7,range 6.5 7.5,,pass
+133,TRAN,x5,7,range 6.5 7.5,,pass
+133,TRAN,y1,29.96e-6,range -0.5 0.5,,pass
+133,TRAN,y2,5,range 4.5 5.5,,pass
+133,TRAN,y3,3,range 2.5 3.5,,pass
+133,TRAN,y4,4,range 3.5 4.5,,pass
+133,TRAN,y5,4,range 3.5 4.5,,pass
+133,TRAN,Pavg,3.199e-3,,,
+133,TRAN,E_comp,55.99e-12,,,
+133,TRAN,arr_x,1.235e-9,,,
+133,TRAN,arr_y,586.5e-12,,,
+133,TRAN,arr_z,783e-12,,,
+Parameters: mc_iteration=134,,,,,,
+134,TRAN,/V1/MINUS,,,,
+134,TRAN,/V1/PLUS,,,,
+134,TRAN,x1,5,range 4.5 5.5,,pass
+134,TRAN,x2,5,range 4.5 5.5,,pass
+134,TRAN,x3,7,range 6.5 7.5,,pass
+134,TRAN,x4,7,range 6.5 7.5,,pass
+134,TRAN,x5,7,range 6.5 7.5,,pass
+134,TRAN,y1,28.85e-6,range -0.5 0.5,,pass
+134,TRAN,y2,5,range 4.5 5.5,,pass
+134,TRAN,y3,3,range 2.5 3.5,,pass
+134,TRAN,y4,4,range 3.5 4.5,,pass
+134,TRAN,y5,4,range 3.5 4.5,,pass
+134,TRAN,Pavg,3.251e-3,,,
+134,TRAN,E_comp,56.89e-12,,,
+134,TRAN,arr_x,1.211e-9,,,
+134,TRAN,arr_y,578.1e-12,,,
+134,TRAN,arr_z,775.9e-12,,,
+Parameters: mc_iteration=135,,,,,,
+135,TRAN,/V1/MINUS,,,,
+135,TRAN,/V1/PLUS,,,,
+135,TRAN,x1,5,range 4.5 5.5,,pass
+135,TRAN,x2,5,range 4.5 5.5,,pass
+135,TRAN,x3,7,range 6.5 7.5,,pass
+135,TRAN,x4,7,range 6.5 7.5,,pass
+135,TRAN,x5,7,range 6.5 7.5,,pass
+135,TRAN,y1,17.47e-6,range -0.5 0.5,,pass
+135,TRAN,y2,5,range 4.5 5.5,,pass
+135,TRAN,y3,3,range 2.5 3.5,,pass
+135,TRAN,y4,4,range 3.5 4.5,,pass
+135,TRAN,y5,4,range 3.5 4.5,,pass
+135,TRAN,Pavg,3.123e-3,,,
+135,TRAN,E_comp,54.65e-12,,,
+135,TRAN,arr_x,1.219e-9,,,
+135,TRAN,arr_y,569.4e-12,,,
+135,TRAN,arr_z,765.6e-12,,,
+Parameters: mc_iteration=136,,,,,,
+136,TRAN,/V1/MINUS,,,,
+136,TRAN,/V1/PLUS,,,,
+136,TRAN,x1,5,range 4.5 5.5,,pass
+136,TRAN,x2,5,range 4.5 5.5,,pass
+136,TRAN,x3,7,range 6.5 7.5,,pass
+136,TRAN,x4,7,range 6.5 7.5,,pass
+136,TRAN,x5,7,range 6.5 7.5,,pass
+136,TRAN,y1,24.41e-6,range -0.5 0.5,,pass
+136,TRAN,y2,5,range 4.5 5.5,,pass
+136,TRAN,y3,3,range 2.5 3.5,,pass
+136,TRAN,y4,4,range 3.5 4.5,,pass
+136,TRAN,y5,4,range 3.5 4.5,,pass
+136,TRAN,Pavg,3.063e-3,,,
+136,TRAN,E_comp,53.59e-12,,,
+136,TRAN,arr_x,1.172e-9,,,
+136,TRAN,arr_y,546.6e-12,,,
+136,TRAN,arr_z,730.8e-12,,,
+Parameters: mc_iteration=137,,,,,,
+137,TRAN,/V1/MINUS,,,,
+137,TRAN,/V1/PLUS,,,,
+137,TRAN,x1,5,range 4.5 5.5,,pass
+137,TRAN,x2,5,range 4.5 5.5,,pass
+137,TRAN,x3,7,range 6.5 7.5,,pass
+137,TRAN,x4,7,range 6.5 7.5,,pass
+137,TRAN,x5,7,range 6.5 7.5,,pass
+137,TRAN,y1,20.31e-6,range -0.5 0.5,,pass
+137,TRAN,y2,5,range 4.5 5.5,,pass
+137,TRAN,y3,3,range 2.5 3.5,,pass
+137,TRAN,y4,4,range 3.5 4.5,,pass
+137,TRAN,y5,4,range 3.5 4.5,,pass
+137,TRAN,Pavg,2.765e-3,,,
+137,TRAN,E_comp,48.39e-12,,,
+137,TRAN,arr_x,1.117e-9,,,
+137,TRAN,arr_y,519.2e-12,,,
+137,TRAN,arr_z,701.4e-12,,,
+Parameters: mc_iteration=138,,,,,,
+138,TRAN,/V1/MINUS,,,,
+138,TRAN,/V1/PLUS,,,,
+138,TRAN,x1,5,range 4.5 5.5,,pass
+138,TRAN,x2,5,range 4.5 5.5,,pass
+138,TRAN,x3,7,range 6.5 7.5,,pass
+138,TRAN,x4,7,range 6.5 7.5,,pass
+138,TRAN,x5,7,range 6.5 7.5,,pass
+138,TRAN,y1,20.74e-6,range -0.5 0.5,,pass
+138,TRAN,y2,5,range 4.5 5.5,,pass
+138,TRAN,y3,3,range 2.5 3.5,,pass
+138,TRAN,y4,4,range 3.5 4.5,,pass
+138,TRAN,y5,4,range 3.5 4.5,,pass
+138,TRAN,Pavg,3.153e-3,,,
+138,TRAN,E_comp,55.18e-12,,,
+138,TRAN,arr_x,1.156e-9,,,
+138,TRAN,arr_y,542.1e-12,,,
+138,TRAN,arr_z,728.3e-12,,,
+Parameters: mc_iteration=139,,,,,,
+139,TRAN,/V1/MINUS,,,,
+139,TRAN,/V1/PLUS,,,,
+139,TRAN,x1,5,range 4.5 5.5,,pass
+139,TRAN,x2,5,range 4.5 5.5,,pass
+139,TRAN,x3,7,range 6.5 7.5,,pass
+139,TRAN,x4,7,range 6.5 7.5,,pass
+139,TRAN,x5,7,range 6.5 7.5,,pass
+139,TRAN,y1,22.66e-6,range -0.5 0.5,,pass
+139,TRAN,y2,5,range 4.5 5.5,,pass
+139,TRAN,y3,3,range 2.5 3.5,,pass
+139,TRAN,y4,4,range 3.5 4.5,,pass
+139,TRAN,y5,4,range 3.5 4.5,,pass
+139,TRAN,Pavg,2.961e-3,,,
+139,TRAN,E_comp,51.81e-12,,,
+139,TRAN,arr_x,1.108e-9,,,
+139,TRAN,arr_y,530.9e-12,,,
+139,TRAN,arr_z,715.7e-12,,,
+Parameters: mc_iteration=140,,,,,,
+140,TRAN,/V1/MINUS,,,,
+140,TRAN,/V1/PLUS,,,,
+140,TRAN,x1,5,range 4.5 5.5,,pass
+140,TRAN,x2,5,range 4.5 5.5,,pass
+140,TRAN,x3,7,range 6.5 7.5,,pass
+140,TRAN,x4,7,range 6.5 7.5,,pass
+140,TRAN,x5,7,range 6.5 7.5,,pass
+140,TRAN,y1,21.23e-6,range -0.5 0.5,,pass
+140,TRAN,y2,5,range 4.5 5.5,,pass
+140,TRAN,y3,3,range 2.5 3.5,,pass
+140,TRAN,y4,4,range 3.5 4.5,,pass
+140,TRAN,y5,4,range 3.5 4.5,,pass
+140,TRAN,Pavg,2.915e-3,,,
+140,TRAN,E_comp,51.02e-12,,,
+140,TRAN,arr_x,1.274e-9,,,
+140,TRAN,arr_y,585.1e-12,,,
+140,TRAN,arr_z,780e-12,,,
+Parameters: mc_iteration=141,,,,,,
+141,TRAN,/V1/MINUS,,,,
+141,TRAN,/V1/PLUS,,,,
+141,TRAN,x1,5,range 4.5 5.5,,pass
+141,TRAN,x2,5,range 4.5 5.5,,pass
+141,TRAN,x3,7,range 6.5 7.5,,pass
+141,TRAN,x4,7,range 6.5 7.5,,pass
+141,TRAN,x5,7,range 6.5 7.5,,pass
+141,TRAN,y1,23.28e-6,range -0.5 0.5,,pass
+141,TRAN,y2,5,range 4.5 5.5,,pass
+141,TRAN,y3,3,range 2.5 3.5,,pass
+141,TRAN,y4,4,range 3.5 4.5,,pass
+141,TRAN,y5,4,range 3.5 4.5,,pass
+141,TRAN,Pavg,3.108e-3,,,
+141,TRAN,E_comp,54.4e-12,,,
+141,TRAN,arr_x,1.174e-9,,,
+141,TRAN,arr_y,558.3e-12,,,
+141,TRAN,arr_z,750.7e-12,,,
+Parameters: mc_iteration=142,,,,,,
+142,TRAN,/V1/MINUS,,,,
+142,TRAN,/V1/PLUS,,,,
+142,TRAN,x1,5,range 4.5 5.5,,pass
+142,TRAN,x2,5,range 4.5 5.5,,pass
+142,TRAN,x3,7,range 6.5 7.5,,pass
+142,TRAN,x4,7,range 6.5 7.5,,pass
+142,TRAN,x5,7,range 6.5 7.5,,pass
+142,TRAN,y1,29.52e-6,range -0.5 0.5,,pass
+142,TRAN,y2,5,range 4.5 5.5,,pass
+142,TRAN,y3,3,range 2.5 3.5,,pass
+142,TRAN,y4,4,range 3.5 4.5,,pass
+142,TRAN,y5,4,range 3.5 4.5,,pass
+142,TRAN,Pavg,3.529e-3,,,
+142,TRAN,E_comp,61.76e-12,,,
+142,TRAN,arr_x,1.244e-9,,,
+142,TRAN,arr_y,591.3e-12,,,
+142,TRAN,arr_z,794.7e-12,,,
+Parameters: mc_iteration=143,,,,,,
+143,TRAN,/V1/MINUS,,,,
+143,TRAN,/V1/PLUS,,,,
+143,TRAN,x1,5,range 4.5 5.5,,pass
+143,TRAN,x2,5,range 4.5 5.5,,pass
+143,TRAN,x3,7,range 6.5 7.5,,pass
+143,TRAN,x4,7,range 6.5 7.5,,pass
+143,TRAN,x5,7,range 6.5 7.5,,pass
+143,TRAN,y1,21.31e-6,range -0.5 0.5,,pass
+143,TRAN,y2,5,range 4.5 5.5,,pass
+143,TRAN,y3,3,range 2.5 3.5,,pass
+143,TRAN,y4,4,range 3.5 4.5,,pass
+143,TRAN,y5,4,range 3.5 4.5,,pass
+143,TRAN,Pavg,3.212e-3,,,
+143,TRAN,E_comp,56.21e-12,,,
+143,TRAN,arr_x,1.159e-9,,,
+143,TRAN,arr_y,554e-12,,,
+143,TRAN,arr_z,736.7e-12,,,
+Parameters: mc_iteration=144,,,,,,
+144,TRAN,/V1/MINUS,,,,
+144,TRAN,/V1/PLUS,,,,
+144,TRAN,x1,5,range 4.5 5.5,,pass
+144,TRAN,x2,5,range 4.5 5.5,,pass
+144,TRAN,x3,7,range 6.5 7.5,,pass
+144,TRAN,x4,7,range 6.5 7.5,,pass
+144,TRAN,x5,7,range 6.5 7.5,,pass
+144,TRAN,y1,23.28e-6,range -0.5 0.5,,pass
+144,TRAN,y2,5,range 4.5 5.5,,pass
+144,TRAN,y3,3,range 2.5 3.5,,pass
+144,TRAN,y4,4,range 3.5 4.5,,pass
+144,TRAN,y5,4,range 3.5 4.5,,pass
+144,TRAN,Pavg,3.155e-3,,,
+144,TRAN,E_comp,55.22e-12,,,
+144,TRAN,arr_x,1.259e-9,,,
+144,TRAN,arr_y,596.3e-12,,,
+144,TRAN,arr_z,791.7e-12,,,
+Parameters: mc_iteration=145,,,,,,
+145,TRAN,/V1/MINUS,,,,
+145,TRAN,/V1/PLUS,,,,
+145,TRAN,x1,5,range 4.5 5.5,,pass
+145,TRAN,x2,5,range 4.5 5.5,,pass
+145,TRAN,x3,7,range 6.5 7.5,,pass
+145,TRAN,x4,7,range 6.5 7.5,,pass
+145,TRAN,x5,7,range 6.5 7.5,,pass
+145,TRAN,y1,17.81e-6,range -0.5 0.5,,pass
+145,TRAN,y2,5,range 4.5 5.5,,pass
+145,TRAN,y3,3,range 2.5 3.5,,pass
+145,TRAN,y4,4,range 3.5 4.5,,pass
+145,TRAN,y5,4,range 3.5 4.5,,pass
+145,TRAN,Pavg,2.841e-3,,,
+145,TRAN,E_comp,49.72e-12,,,
+145,TRAN,arr_x,1.174e-9,,,
+145,TRAN,arr_y,554e-12,,,
+145,TRAN,arr_z,747.6e-12,,,
+Parameters: mc_iteration=146,,,,,,
+146,TRAN,/V1/MINUS,,,,
+146,TRAN,/V1/PLUS,,,,
+146,TRAN,x1,5,range 4.5 5.5,,pass
+146,TRAN,x2,5,range 4.5 5.5,,pass
+146,TRAN,x3,7,range 6.5 7.5,,pass
+146,TRAN,x4,7,range 6.5 7.5,,pass
+146,TRAN,x5,7,range 6.5 7.5,,pass
+146,TRAN,y1,33.17e-6,range -0.5 0.5,,pass
+146,TRAN,y2,5,range 4.5 5.5,,pass
+146,TRAN,y3,3,range 2.5 3.5,,pass
+146,TRAN,y4,4,range 3.5 4.5,,pass
+146,TRAN,y5,4,range 3.5 4.5,,pass
+146,TRAN,Pavg,3.274e-3,,,
+146,TRAN,E_comp,57.29e-12,,,
+146,TRAN,arr_x,1.243e-9,,,
+146,TRAN,arr_y,590.1e-12,,,
+146,TRAN,arr_z,789e-12,,,
+Parameters: mc_iteration=147,,,,,,
+147,TRAN,/V1/MINUS,,,,
+147,TRAN,/V1/PLUS,,,,
+147,TRAN,x1,5,range 4.5 5.5,,pass
+147,TRAN,x2,5,range 4.5 5.5,,pass
+147,TRAN,x3,7,range 6.5 7.5,,pass
+147,TRAN,x4,7,range 6.5 7.5,,pass
+147,TRAN,x5,7,range 6.5 7.5,,pass
+147,TRAN,y1,23e-6,range -0.5 0.5,,pass
+147,TRAN,y2,5,range 4.5 5.5,,pass
+147,TRAN,y3,3,range 2.5 3.5,,pass
+147,TRAN,y4,4,range 3.5 4.5,,pass
+147,TRAN,y5,4,range 3.5 4.5,,pass
+147,TRAN,Pavg,3.1e-3,,,
+147,TRAN,E_comp,54.24e-12,,,
+147,TRAN,arr_x,1.085e-9,,,
+147,TRAN,arr_y,516.7e-12,,,
+147,TRAN,arr_z,691.5e-12,,,
+Parameters: mc_iteration=148,,,,,,
+148,TRAN,/V1/MINUS,,,,
+148,TRAN,/V1/PLUS,,,,
+148,TRAN,x1,5,range 4.5 5.5,,pass
+148,TRAN,x2,5,range 4.5 5.5,,pass
+148,TRAN,x3,7,range 6.5 7.5,,pass
+148,TRAN,x4,7,range 6.5 7.5,,pass
+148,TRAN,x5,7,range 6.5 7.5,,pass
+148,TRAN,y1,21.82e-6,range -0.5 0.5,,pass
+148,TRAN,y2,5,range 4.5 5.5,,pass
+148,TRAN,y3,3,range 2.5 3.5,,pass
+148,TRAN,y4,4,range 3.5 4.5,,pass
+148,TRAN,y5,4,range 3.5 4.5,,pass
+148,TRAN,Pavg,3.103e-3,,,
+148,TRAN,E_comp,54.31e-12,,,
+148,TRAN,arr_x,1.156e-9,,,
+148,TRAN,arr_y,534.5e-12,,,
+148,TRAN,arr_z,708.4e-12,,,
+Parameters: mc_iteration=149,,,,,,
+149,TRAN,/V1/MINUS,,,,
+149,TRAN,/V1/PLUS,,,,
+149,TRAN,x1,5,range 4.5 5.5,,pass
+149,TRAN,x2,5,range 4.5 5.5,,pass
+149,TRAN,x3,7,range 6.5 7.5,,pass
+149,TRAN,x4,7,range 6.5 7.5,,pass
+149,TRAN,x5,7,range 6.5 7.5,,pass
+149,TRAN,y1,15.01e-6,range -0.5 0.5,,pass
+149,TRAN,y2,5,range 4.5 5.5,,pass
+149,TRAN,y3,3,range 2.5 3.5,,pass
+149,TRAN,y4,4,range 3.5 4.5,,pass
+149,TRAN,y5,4,range 3.5 4.5,,pass
+149,TRAN,Pavg,2.856e-3,,,
+149,TRAN,E_comp,49.98e-12,,,
+149,TRAN,arr_x,1.066e-9,,,
+149,TRAN,arr_y,505.6e-12,,,
+149,TRAN,arr_z,677.4e-12,,,
+Parameters: mc_iteration=150,,,,,,
+150,TRAN,/V1/MINUS,,,,
+150,TRAN,/V1/PLUS,,,,
+150,TRAN,x1,5,range 4.5 5.5,,pass
+150,TRAN,x2,5,range 4.5 5.5,,pass
+150,TRAN,x3,7,range 6.5 7.5,,pass
+150,TRAN,x4,7,range 6.5 7.5,,pass
+150,TRAN,x5,7,range 6.5 7.5,,pass
+150,TRAN,y1,22.41e-6,range -0.5 0.5,,pass
+150,TRAN,y2,5,range 4.5 5.5,,pass
+150,TRAN,y3,3,range 2.5 3.5,,pass
+150,TRAN,y4,4,range 3.5 4.5,,pass
+150,TRAN,y5,4,range 3.5 4.5,,pass
+150,TRAN,Pavg,3.245e-3,,,
+150,TRAN,E_comp,56.79e-12,,,
+150,TRAN,arr_x,1.083e-9,,,
+150,TRAN,arr_y,521.7e-12,,,
+150,TRAN,arr_z,698.1e-12,,,
+Parameters: mc_iteration=151,,,,,,
+151,TRAN,/V1/MINUS,,,,
+151,TRAN,/V1/PLUS,,,,
+151,TRAN,x1,5,range 4.5 5.5,,pass
+151,TRAN,x2,5,range 4.5 5.5,,pass
+151,TRAN,x3,7,range 6.5 7.5,,pass
+151,TRAN,x4,7,range 6.5 7.5,,pass
+151,TRAN,x5,7,range 6.5 7.5,,pass
+151,TRAN,y1,25.2e-6,range -0.5 0.5,,pass
+151,TRAN,y2,5,range 4.5 5.5,,pass
+151,TRAN,y3,3,range 2.5 3.5,,pass
+151,TRAN,y4,4,range 3.5 4.5,,pass
+151,TRAN,y5,4,range 3.5 4.5,,pass
+151,TRAN,Pavg,3.097e-3,,,
+151,TRAN,E_comp,54.2e-12,,,
+151,TRAN,arr_x,1.122e-9,,,
+151,TRAN,arr_y,538.3e-12,,,
+151,TRAN,arr_z,731e-12,,,
+Parameters: mc_iteration=152,,,,,,
+152,TRAN,/V1/MINUS,,,,
+152,TRAN,/V1/PLUS,,,,
+152,TRAN,x1,5,range 4.5 5.5,,pass
+152,TRAN,x2,5,range 4.5 5.5,,pass
+152,TRAN,x3,7,range 6.5 7.5,,pass
+152,TRAN,x4,7,range 6.5 7.5,,pass
+152,TRAN,x5,7,range 6.5 7.5,,pass
+152,TRAN,y1,25.88e-6,range -0.5 0.5,,pass
+152,TRAN,y2,5,range 4.5 5.5,,pass
+152,TRAN,y3,3,range 2.5 3.5,,pass
+152,TRAN,y4,4,range 3.5 4.5,,pass
+152,TRAN,y5,4,range 3.5 4.5,,pass
+152,TRAN,Pavg,3.29e-3,,,
+152,TRAN,E_comp,57.57e-12,,,
+152,TRAN,arr_x,1.134e-9,,,
+152,TRAN,arr_y,540.6e-12,,,
+152,TRAN,arr_z,730.9e-12,,,
+Parameters: mc_iteration=153,,,,,,
+153,TRAN,/V1/MINUS,,,,
+153,TRAN,/V1/PLUS,,,,
+153,TRAN,x1,5,range 4.5 5.5,,pass
+153,TRAN,x2,5,range 4.5 5.5,,pass
+153,TRAN,x3,7,range 6.5 7.5,,pass
+153,TRAN,x4,7,range 6.5 7.5,,pass
+153,TRAN,x5,7,range 6.5 7.5,,pass
+153,TRAN,y1,16.61e-6,range -0.5 0.5,,pass
+153,TRAN,y2,5,range 4.5 5.5,,pass
+153,TRAN,y3,3,range 2.5 3.5,,pass
+153,TRAN,y4,4,range 3.5 4.5,,pass
+153,TRAN,y5,4,range 3.5 4.5,,pass
+153,TRAN,Pavg,2.836e-3,,,
+153,TRAN,E_comp,49.62e-12,,,
+153,TRAN,arr_x,1.028e-9,,,
+153,TRAN,arr_y,479.3e-12,,,
+153,TRAN,arr_z,640.9e-12,,,
+Parameters: mc_iteration=154,,,,,,
+154,TRAN,/V1/MINUS,,,,
+154,TRAN,/V1/PLUS,,,,
+154,TRAN,x1,5,range 4.5 5.5,,pass
+154,TRAN,x2,5,range 4.5 5.5,,pass
+154,TRAN,x3,7,range 6.5 7.5,,pass
+154,TRAN,x4,7,range 6.5 7.5,,pass
+154,TRAN,x5,7,range 6.5 7.5,,pass
+154,TRAN,y1,20.74e-6,range -0.5 0.5,,pass
+154,TRAN,y2,5,range 4.5 5.5,,pass
+154,TRAN,y3,3,range 2.5 3.5,,pass
+154,TRAN,y4,4,range 3.5 4.5,,pass
+154,TRAN,y5,4,range 3.5 4.5,,pass
+154,TRAN,Pavg,2.96e-3,,,
+154,TRAN,E_comp,51.8e-12,,,
+154,TRAN,arr_x,1.211e-9,,,
+154,TRAN,arr_y,551.1e-12,,,
+154,TRAN,arr_z,736.7e-12,,,
+Parameters: mc_iteration=155,,,,,,
+155,TRAN,/V1/MINUS,,,,
+155,TRAN,/V1/PLUS,,,,
+155,TRAN,x1,5,range 4.5 5.5,,pass
+155,TRAN,x2,5,range 4.5 5.5,,pass
+155,TRAN,x3,7,range 6.5 7.5,,pass
+155,TRAN,x4,7,range 6.5 7.5,,pass
+155,TRAN,x5,7,range 6.5 7.5,,pass
+155,TRAN,y1,19.19e-6,range -0.5 0.5,,pass
+155,TRAN,y2,5,range 4.5 5.5,,pass
+155,TRAN,y3,3,range 2.5 3.5,,pass
+155,TRAN,y4,4,range 3.5 4.5,,pass
+155,TRAN,y5,4,range 3.5 4.5,,pass
+155,TRAN,Pavg,3.098e-3,,,
+155,TRAN,E_comp,54.21e-12,,,
+155,TRAN,arr_x,1.256e-9,,,
+155,TRAN,arr_y,586.7e-12,,,
+155,TRAN,arr_z,779.5e-12,,,
+Parameters: mc_iteration=156,,,,,,
+156,TRAN,/V1/MINUS,,,,
+156,TRAN,/V1/PLUS,,,,
+156,TRAN,x1,5,range 4.5 5.5,,pass
+156,TRAN,x2,5,range 4.5 5.5,,pass
+156,TRAN,x3,7,range 6.5 7.5,,pass
+156,TRAN,x4,7,range 6.5 7.5,,pass
+156,TRAN,x5,7,range 6.5 7.5,,pass
+156,TRAN,y1,28.49e-6,range -0.5 0.5,,pass
+156,TRAN,y2,5,range 4.5 5.5,,pass
+156,TRAN,y3,3,range 2.5 3.5,,pass
+156,TRAN,y4,4,range 3.5 4.5,,pass
+156,TRAN,y5,4,range 3.5 4.5,,pass
+156,TRAN,Pavg,3.351e-3,,,
+156,TRAN,E_comp,58.65e-12,,,
+156,TRAN,arr_x,1.23e-9,,,
+156,TRAN,arr_y,587.7e-12,,,
+156,TRAN,arr_z,793.8e-12,,,
+Parameters: mc_iteration=157,,,,,,
+157,TRAN,/V1/MINUS,,,,
+157,TRAN,/V1/PLUS,,,,
+157,TRAN,x1,5,range 4.5 5.5,,pass
+157,TRAN,x2,5,range 4.5 5.5,,pass
+157,TRAN,x3,7,range 6.5 7.5,,pass
+157,TRAN,x4,7,range 6.5 7.5,,pass
+157,TRAN,x5,7,range 6.5 7.5,,pass
+157,TRAN,y1,20.83e-6,range -0.5 0.5,,pass
+157,TRAN,y2,5,range 4.5 5.5,,pass
+157,TRAN,y3,3,range 2.5 3.5,,pass
+157,TRAN,y4,4,range 3.5 4.5,,pass
+157,TRAN,y5,4,range 3.5 4.5,,pass
+157,TRAN,Pavg,2.996e-3,,,
+157,TRAN,E_comp,52.43e-12,,,
+157,TRAN,arr_x,1.211e-9,,,
+157,TRAN,arr_y,556.7e-12,,,
+157,TRAN,arr_z,749.4e-12,,,
+Parameters: mc_iteration=158,,,,,,
+158,TRAN,/V1/MINUS,,,,
+158,TRAN,/V1/PLUS,,,,
+158,TRAN,x1,5,range 4.5 5.5,,pass
+158,TRAN,x2,5,range 4.5 5.5,,pass
+158,TRAN,x3,7,range 6.5 7.5,,pass
+158,TRAN,x4,7,range 6.5 7.5,,pass
+158,TRAN,x5,7,range 6.5 7.5,,pass
+158,TRAN,y1,14.84e-6,range -0.5 0.5,,pass
+158,TRAN,y2,5,range 4.5 5.5,,pass
+158,TRAN,y3,3,range 2.5 3.5,,pass
+158,TRAN,y4,4,range 3.5 4.5,,pass
+158,TRAN,y5,4,range 3.5 4.5,,pass
+158,TRAN,Pavg,2.917e-3,,,
+158,TRAN,E_comp,51.04e-12,,,
+158,TRAN,arr_x,1.107e-9,,,
+158,TRAN,arr_y,517.6e-12,,,
+158,TRAN,arr_z,688.1e-12,,,
+Parameters: mc_iteration=159,,,,,,
+159,TRAN,/V1/MINUS,,,,
+159,TRAN,/V1/PLUS,,,,
+159,TRAN,x1,5,range 4.5 5.5,,pass
+159,TRAN,x2,5,range 4.5 5.5,,pass
+159,TRAN,x3,7,range 6.5 7.5,,pass
+159,TRAN,x4,7,range 6.5 7.5,,pass
+159,TRAN,x5,7,range 6.5 7.5,,pass
+159,TRAN,y1,25.77e-6,range -0.5 0.5,,pass
+159,TRAN,y2,5,range 4.5 5.5,,pass
+159,TRAN,y3,3,range 2.5 3.5,,pass
+159,TRAN,y4,4,range 3.5 4.5,,pass
+159,TRAN,y5,4,range 3.5 4.5,,pass
+159,TRAN,Pavg,3.122e-3,,,
+159,TRAN,E_comp,54.63e-12,,,
+159,TRAN,arr_x,1.197e-9,,,
+159,TRAN,arr_y,576.5e-12,,,
+159,TRAN,arr_z,773e-12,,,
+Parameters: mc_iteration=160,,,,,,
+160,TRAN,/V1/MINUS,,,,
+160,TRAN,/V1/PLUS,,,,
+160,TRAN,x1,5,range 4.5 5.5,,pass
+160,TRAN,x2,5,range 4.5 5.5,,pass
+160,TRAN,x3,7,range 6.5 7.5,,pass
+160,TRAN,x4,7,range 6.5 7.5,,pass
+160,TRAN,x5,7,range 6.5 7.5,,pass
+160,TRAN,y1,22.85e-6,range -0.5 0.5,,pass
+160,TRAN,y2,5,range 4.5 5.5,,pass
+160,TRAN,y3,3,range 2.5 3.5,,pass
+160,TRAN,y4,4,range 3.5 4.5,,pass
+160,TRAN,y5,4,range 3.5 4.5,,pass
+160,TRAN,Pavg,3.036e-3,,,
+160,TRAN,E_comp,53.13e-12,,,
+160,TRAN,arr_x,1.254e-9,,,
+160,TRAN,arr_y,569.6e-12,,,
+160,TRAN,arr_z,755.4e-12,,,
+Parameters: mc_iteration=161,,,,,,
+161,TRAN,/V1/MINUS,,,,
+161,TRAN,/V1/PLUS,,,,
+161,TRAN,x1,5,range 4.5 5.5,,pass
+161,TRAN,x2,5,range 4.5 5.5,,pass
+161,TRAN,x3,7,range 6.5 7.5,,pass
+161,TRAN,x4,7,range 6.5 7.5,,pass
+161,TRAN,x5,7,range 6.5 7.5,,pass
+161,TRAN,y1,28.8e-6,range -0.5 0.5,,pass
+161,TRAN,y2,5,range 4.5 5.5,,pass
+161,TRAN,y3,3,range 2.5 3.5,,pass
+161,TRAN,y4,4,range 3.5 4.5,,pass
+161,TRAN,y5,4,range 3.5 4.5,,pass
+161,TRAN,Pavg,3.17e-3,,,
+161,TRAN,E_comp,55.48e-12,,,
+161,TRAN,arr_x,1.313e-9,,,
+161,TRAN,arr_y,599.9e-12,,,
+161,TRAN,arr_z,796.4e-12,,,
+Parameters: mc_iteration=162,,,,,,
+162,TRAN,/V1/MINUS,,,,
+162,TRAN,/V1/PLUS,,,,
+162,TRAN,x1,5,range 4.5 5.5,,pass
+162,TRAN,x2,5,range 4.5 5.5,,pass
+162,TRAN,x3,7,range 6.5 7.5,,pass
+162,TRAN,x4,7,range 6.5 7.5,,pass
+162,TRAN,x5,7,range 6.5 7.5,,pass
+162,TRAN,y1,22.6e-6,range -0.5 0.5,,pass
+162,TRAN,y2,5,range 4.5 5.5,,pass
+162,TRAN,y3,3,range 2.5 3.5,,pass
+162,TRAN,y4,4,range 3.5 4.5,,pass
+162,TRAN,y5,4,range 3.5 4.5,,pass
+162,TRAN,Pavg,3.051e-3,,,
+162,TRAN,E_comp,53.4e-12,,,
+162,TRAN,arr_x,1.165e-9,,,
+162,TRAN,arr_y,544.8e-12,,,
+162,TRAN,arr_z,730.8e-12,,,
+Parameters: mc_iteration=163,,,,,,
+163,TRAN,/V1/MINUS,,,,
+163,TRAN,/V1/PLUS,,,,
+163,TRAN,x1,5,range 4.5 5.5,,pass
+163,TRAN,x2,5,range 4.5 5.5,,pass
+163,TRAN,x3,7,range 6.5 7.5,,pass
+163,TRAN,x4,7,range 6.5 7.5,,pass
+163,TRAN,x5,7,range 6.5 7.5,,pass
+163,TRAN,y1,21.91e-6,range -0.5 0.5,,pass
+163,TRAN,y2,5,range 4.5 5.5,,pass
+163,TRAN,y3,3,range 2.5 3.5,,pass
+163,TRAN,y4,4,range 3.5 4.5,,pass
+163,TRAN,y5,4,range 3.5 4.5,,pass
+163,TRAN,Pavg,2.991e-3,,,
+163,TRAN,E_comp,52.34e-12,,,
+163,TRAN,arr_x,1.22e-9,,,
+163,TRAN,arr_y,579.1e-12,,,
+163,TRAN,arr_z,778.5e-12,,,
+Parameters: mc_iteration=164,,,,,,
+164,TRAN,/V1/MINUS,,,,
+164,TRAN,/V1/PLUS,,,,
+164,TRAN,x1,5,range 4.5 5.5,,pass
+164,TRAN,x2,5,range 4.5 5.5,,pass
+164,TRAN,x3,7,range 6.5 7.5,,pass
+164,TRAN,x4,7,range 6.5 7.5,,pass
+164,TRAN,x5,7,range 6.5 7.5,,pass
+164,TRAN,y1,31.18e-6,range -0.5 0.5,,pass
+164,TRAN,y2,5,range 4.5 5.5,,pass
+164,TRAN,y3,3,range 2.5 3.5,,pass
+164,TRAN,y4,4,range 3.5 4.5,,pass
+164,TRAN,y5,4,range 3.5 4.5,,pass
+164,TRAN,Pavg,3.221e-3,,,
+164,TRAN,E_comp,56.36e-12,,,
+164,TRAN,arr_x,1.159e-9,,,
+164,TRAN,arr_y,557.9e-12,,,
+164,TRAN,arr_z,760.5e-12,,,
+Parameters: mc_iteration=165,,,,,,
+165,TRAN,/V1/MINUS,,,,
+165,TRAN,/V1/PLUS,,,,
+165,TRAN,x1,5,range 4.5 5.5,,pass
+165,TRAN,x2,5,range 4.5 5.5,,pass
+165,TRAN,x3,7,range 6.5 7.5,,pass
+165,TRAN,x4,7,range 6.5 7.5,,pass
+165,TRAN,x5,7,range 6.5 7.5,,pass
+165,TRAN,y1,21.88e-6,range -0.5 0.5,,pass
+165,TRAN,y2,5,range 4.5 5.5,,pass
+165,TRAN,y3,3,range 2.5 3.5,,pass
+165,TRAN,y4,4,range 3.5 4.5,,pass
+165,TRAN,y5,4,range 3.5 4.5,,pass
+165,TRAN,Pavg,2.973e-3,,,
+165,TRAN,E_comp,52.03e-12,,,
+165,TRAN,arr_x,1.147e-9,,,
+165,TRAN,arr_y,553.4e-12,,,
+165,TRAN,arr_z,747.6e-12,,,
+Parameters: mc_iteration=166,,,,,,
+166,TRAN,/V1/MINUS,,,,
+166,TRAN,/V1/PLUS,,,,
+166,TRAN,x1,5,range 4.5 5.5,,pass
+166,TRAN,x2,5,range 4.5 5.5,,pass
+166,TRAN,x3,7,range 6.5 7.5,,pass
+166,TRAN,x4,7,range 6.5 7.5,,pass
+166,TRAN,x5,7,range 6.5 7.5,,pass
+166,TRAN,y1,17.58e-6,range -0.5 0.5,,pass
+166,TRAN,y2,5,range 4.5 5.5,,pass
+166,TRAN,y3,3,range 2.5 3.5,,pass
+166,TRAN,y4,4,range 3.5 4.5,,pass
+166,TRAN,y5,4,range 3.5 4.5,,pass
+166,TRAN,Pavg,3.105e-3,,,
+166,TRAN,E_comp,54.33e-12,,,
+166,TRAN,arr_x,1.063e-9,,,
+166,TRAN,arr_y,504.7e-12,,,
+166,TRAN,arr_z,680.4e-12,,,
+Parameters: mc_iteration=167,,,,,,
+167,TRAN,/V1/MINUS,,,,
+167,TRAN,/V1/PLUS,,,,
+167,TRAN,x1,5,range 4.5 5.5,,pass
+167,TRAN,x2,5,range 4.5 5.5,,pass
+167,TRAN,x3,7,range 6.5 7.5,,pass
+167,TRAN,x4,7,range 6.5 7.5,,pass
+167,TRAN,x5,7,range 6.5 7.5,,pass
+167,TRAN,y1,21.55e-6,range -0.5 0.5,,pass
+167,TRAN,y2,5,range 4.5 5.5,,pass
+167,TRAN,y3,3,range 2.5 3.5,,pass
+167,TRAN,y4,4,range 3.5 4.5,,pass
+167,TRAN,y5,4,range 3.5 4.5,,pass
+167,TRAN,Pavg,3.011e-3,,,
+167,TRAN,E_comp,52.69e-12,,,
+167,TRAN,arr_x,1.154e-9,,,
+167,TRAN,arr_y,540.5e-12,,,
+167,TRAN,arr_z,727.9e-12,,,
+Parameters: mc_iteration=168,,,,,,
+168,TRAN,/V1/MINUS,,,,
+168,TRAN,/V1/PLUS,,,,
+168,TRAN,x1,5,range 4.5 5.5,,pass
+168,TRAN,x2,5,range 4.5 5.5,,pass
+168,TRAN,x3,7,range 6.5 7.5,,pass
+168,TRAN,x4,7,range 6.5 7.5,,pass
+168,TRAN,x5,7,range 6.5 7.5,,pass
+168,TRAN,y1,25.36e-6,range -0.5 0.5,,pass
+168,TRAN,y2,5,range 4.5 5.5,,pass
+168,TRAN,y3,3,range 2.5 3.5,,pass
+168,TRAN,y4,4,range 3.5 4.5,,pass
+168,TRAN,y5,4,range 3.5 4.5,,pass
+168,TRAN,Pavg,3.09e-3,,,
+168,TRAN,E_comp,54.08e-12,,,
+168,TRAN,arr_x,1.106e-9,,,
+168,TRAN,arr_y,528.5e-12,,,
+168,TRAN,arr_z,711.6e-12,,,
+Parameters: mc_iteration=169,,,,,,
+169,TRAN,/V1/MINUS,,,,
+169,TRAN,/V1/PLUS,,,,
+169,TRAN,x1,5,range 4.5 5.5,,pass
+169,TRAN,x2,5,range 4.5 5.5,,pass
+169,TRAN,x3,7,range 6.5 7.5,,pass
+169,TRAN,x4,7,range 6.5 7.5,,pass
+169,TRAN,x5,7,range 6.5 7.5,,pass
+169,TRAN,y1,15.35e-6,range -0.5 0.5,,pass
+169,TRAN,y2,5,range 4.5 5.5,,pass
+169,TRAN,y3,3,range 2.5 3.5,,pass
+169,TRAN,y4,4,range 3.5 4.5,,pass
+169,TRAN,y5,4,range 3.5 4.5,,pass
+169,TRAN,Pavg,3.119e-3,,,
+169,TRAN,E_comp,54.59e-12,,,
+169,TRAN,arr_x,1.024e-9,,,
+169,TRAN,arr_y,488.7e-12,,,
+169,TRAN,arr_z,650.1e-12,,,
+Parameters: mc_iteration=170,,,,,,
+170,TRAN,/V1/MINUS,,,,
+170,TRAN,/V1/PLUS,,,,
+170,TRAN,x1,5,range 4.5 5.5,,pass
+170,TRAN,x2,5,range 4.5 5.5,,pass
+170,TRAN,x3,7,range 6.5 7.5,,pass
+170,TRAN,x4,7,range 6.5 7.5,,pass
+170,TRAN,x5,7,range 6.5 7.5,,pass
+170,TRAN,y1,23.89e-6,range -0.5 0.5,,pass
+170,TRAN,y2,5,range 4.5 5.5,,pass
+170,TRAN,y3,3,range 2.5 3.5,,pass
+170,TRAN,y4,4,range 3.5 4.5,,pass
+170,TRAN,y5,4,range 3.5 4.5,,pass
+170,TRAN,Pavg,3.063e-3,,,
+170,TRAN,E_comp,53.6e-12,,,
+170,TRAN,arr_x,1.173e-9,,,
+170,TRAN,arr_y,551.5e-12,,,
+170,TRAN,arr_z,744.5e-12,,,
+Parameters: mc_iteration=171,,,,,,
+171,TRAN,/V1/MINUS,,,,
+171,TRAN,/V1/PLUS,,,,
+171,TRAN,x1,5,range 4.5 5.5,,pass
+171,TRAN,x2,5,range 4.5 5.5,,pass
+171,TRAN,x3,7,range 6.5 7.5,,pass
+171,TRAN,x4,7,range 6.5 7.5,,pass
+171,TRAN,x5,7,range 6.5 7.5,,pass
+171,TRAN,y1,26.82e-6,range -0.5 0.5,,pass
+171,TRAN,y2,5,range 4.5 5.5,,pass
+171,TRAN,y3,3,range 2.5 3.5,,pass
+171,TRAN,y4,4,range 3.5 4.5,,pass
+171,TRAN,y5,4,range 3.5 4.5,,pass
+171,TRAN,Pavg,3.31e-3,,,
+171,TRAN,E_comp,57.92e-12,,,
+171,TRAN,arr_x,1.141e-9,,,
+171,TRAN,arr_y,547.4e-12,,,
+171,TRAN,arr_z,734.1e-12,,,
+Parameters: mc_iteration=172,,,,,,
+172,TRAN,/V1/MINUS,,,,
+172,TRAN,/V1/PLUS,,,,
+172,TRAN,x1,5,range 4.5 5.5,,pass
+172,TRAN,x2,5,range 4.5 5.5,,pass
+172,TRAN,x3,7,range 6.5 7.5,,pass
+172,TRAN,x4,7,range 6.5 7.5,,pass
+172,TRAN,x5,7,range 6.5 7.5,,pass
+172,TRAN,y1,12.3e-6,range -0.5 0.5,,pass
+172,TRAN,y2,5,range 4.5 5.5,,pass
+172,TRAN,y3,3,range 2.5 3.5,,pass
+172,TRAN,y4,4,range 3.5 4.5,,pass
+172,TRAN,y5,4,range 3.5 4.5,,pass
+172,TRAN,Pavg,2.985e-3,,,
+172,TRAN,E_comp,52.23e-12,,,
+172,TRAN,arr_x,1.111e-9,,,
+172,TRAN,arr_y,525.4e-12,,,
+172,TRAN,arr_z,711.8e-12,,,
+Parameters: mc_iteration=173,,,,,,
+173,TRAN,/V1/MINUS,,,,
+173,TRAN,/V1/PLUS,,,,
+173,TRAN,x1,5,range 4.5 5.5,,pass
+173,TRAN,x2,5,range 4.5 5.5,,pass
+173,TRAN,x3,7,range 6.5 7.5,,pass
+173,TRAN,x4,7,range 6.5 7.5,,pass
+173,TRAN,x5,7,range 6.5 7.5,,pass
+173,TRAN,y1,26.6e-6,range -0.5 0.5,,pass
+173,TRAN,y2,5,range 4.5 5.5,,pass
+173,TRAN,y3,3,range 2.5 3.5,,pass
+173,TRAN,y4,4,range 3.5 4.5,,pass
+173,TRAN,y5,4,range 3.5 4.5,,pass
+173,TRAN,Pavg,3.409e-3,,,
+173,TRAN,E_comp,59.66e-12,,,
+173,TRAN,arr_x,1.128e-9,,,
+173,TRAN,arr_y,545.3e-12,,,
+173,TRAN,arr_z,729.1e-12,,,
+Parameters: mc_iteration=174,,,,,,
+174,TRAN,/V1/MINUS,,,,
+174,TRAN,/V1/PLUS,,,,
+174,TRAN,x1,5,range 4.5 5.5,,pass
+174,TRAN,x2,5,range 4.5 5.5,,pass
+174,TRAN,x3,7,range 6.5 7.5,,pass
+174,TRAN,x4,7,range 6.5 7.5,,pass
+174,TRAN,x5,7,range 6.5 7.5,,pass
+174,TRAN,y1,28.94e-6,range -0.5 0.5,,pass
+174,TRAN,y2,5,range 4.5 5.5,,pass
+174,TRAN,y3,3,range 2.5 3.5,,pass
+174,TRAN,y4,4,range 3.5 4.5,,pass
+174,TRAN,y5,4,range 3.5 4.5,,pass
+174,TRAN,Pavg,3.204e-3,,,
+174,TRAN,E_comp,56.07e-12,,,
+174,TRAN,arr_x,1.239e-9,,,
+174,TRAN,arr_y,584.6e-12,,,
+174,TRAN,arr_z,782.2e-12,,,
+Parameters: mc_iteration=175,,,,,,
+175,TRAN,/V1/MINUS,,,,
+175,TRAN,/V1/PLUS,,,,
+175,TRAN,x1,5,range 4.5 5.5,,pass
+175,TRAN,x2,5,range 4.5 5.5,,pass
+175,TRAN,x3,7,range 6.5 7.5,,pass
+175,TRAN,x4,7,range 6.5 7.5,,pass
+175,TRAN,x5,7,range 6.5 7.5,,pass
+175,TRAN,y1,21.8e-6,range -0.5 0.5,,pass
+175,TRAN,y2,5,range 4.5 5.5,,pass
+175,TRAN,y3,3,range 2.5 3.5,,pass
+175,TRAN,y4,4,range 3.5 4.5,,pass
+175,TRAN,y5,4,range 3.5 4.5,,pass
+175,TRAN,Pavg,2.941e-3,,,
+175,TRAN,E_comp,51.46e-12,,,
+175,TRAN,arr_x,1.031e-9,,,
+175,TRAN,arr_y,498.8e-12,,,
+175,TRAN,arr_z,677e-12,,,
+Parameters: mc_iteration=176,,,,,,
+176,TRAN,/V1/MINUS,,,,
+176,TRAN,/V1/PLUS,,,,
+176,TRAN,x1,5,range 4.5 5.5,,pass
+176,TRAN,x2,5,range 4.5 5.5,,pass
+176,TRAN,x3,7,range 6.5 7.5,,pass
+176,TRAN,x4,7,range 6.5 7.5,,pass
+176,TRAN,x5,7,range 6.5 7.5,,pass
+176,TRAN,y1,23.59e-6,range -0.5 0.5,,pass
+176,TRAN,y2,5,range 4.5 5.5,,pass
+176,TRAN,y3,3,range 2.5 3.5,,pass
+176,TRAN,y4,4,range 3.5 4.5,,pass
+176,TRAN,y5,4,range 3.5 4.5,,pass
+176,TRAN,Pavg,3.021e-3,,,
+176,TRAN,E_comp,52.86e-12,,,
+176,TRAN,arr_x,1.039e-9,,,
+176,TRAN,arr_y,489.2e-12,,,
+176,TRAN,arr_z,656.8e-12,,,
+Parameters: mc_iteration=177,,,,,,
+177,TRAN,/V1/MINUS,,,,
+177,TRAN,/V1/PLUS,,,,
+177,TRAN,x1,5,range 4.5 5.5,,pass
+177,TRAN,x2,5,range 4.5 5.5,,pass
+177,TRAN,x3,7,range 6.5 7.5,,pass
+177,TRAN,x4,7,range 6.5 7.5,,pass
+177,TRAN,x5,7,range 6.5 7.5,,pass
+177,TRAN,y1,28.54e-6,range -0.5 0.5,,pass
+177,TRAN,y2,5,range 4.5 5.5,,pass
+177,TRAN,y3,3,range 2.5 3.5,,pass
+177,TRAN,y4,4,range 3.5 4.5,,pass
+177,TRAN,y5,4,range 3.5 4.5,,pass
+177,TRAN,Pavg,3.192e-3,,,
+177,TRAN,E_comp,55.86e-12,,,
+177,TRAN,arr_x,1.165e-9,,,
+177,TRAN,arr_y,561.5e-12,,,
+177,TRAN,arr_z,758.5e-12,,,
+Parameters: mc_iteration=178,,,,,,
+178,TRAN,/V1/MINUS,,,,
+178,TRAN,/V1/PLUS,,,,
+178,TRAN,x1,5,range 4.5 5.5,,pass
+178,TRAN,x2,5,range 4.5 5.5,,pass
+178,TRAN,x3,7,range 6.5 7.5,,pass
+178,TRAN,x4,7,range 6.5 7.5,,pass
+178,TRAN,x5,7,range 6.5 7.5,,pass
+178,TRAN,y1,17.39e-6,range -0.5 0.5,,pass
+178,TRAN,y2,5,range 4.5 5.5,,pass
+178,TRAN,y3,3,range 2.5 3.5,,pass
+178,TRAN,y4,4,range 3.5 4.5,,pass
+178,TRAN,y5,4,range 3.5 4.5,,pass
+178,TRAN,Pavg,2.943e-3,,,
+178,TRAN,E_comp,51.5e-12,,,
+178,TRAN,arr_x,1.064e-9,,,
+178,TRAN,arr_y,489.8e-12,,,
+178,TRAN,arr_z,652.9e-12,,,
+Parameters: mc_iteration=179,,,,,,
+179,TRAN,/V1/MINUS,,,,
+179,TRAN,/V1/PLUS,,,,
+179,TRAN,x1,5,range 4.5 5.5,,pass
+179,TRAN,x2,5,range 4.5 5.5,,pass
+179,TRAN,x3,7,range 6.5 7.5,,pass
+179,TRAN,x4,7,range 6.5 7.5,,pass
+179,TRAN,x5,7,range 6.5 7.5,,pass
+179,TRAN,y1,24.08e-6,range -0.5 0.5,,pass
+179,TRAN,y2,5,range 4.5 5.5,,pass
+179,TRAN,y3,3,range 2.5 3.5,,pass
+179,TRAN,y4,4,range 3.5 4.5,,pass
+179,TRAN,y5,4,range 3.5 4.5,,pass
+179,TRAN,Pavg,3.17e-3,,,
+179,TRAN,E_comp,55.47e-12,,,
+179,TRAN,arr_x,1.112e-9,,,
+179,TRAN,arr_y,535.5e-12,,,
+179,TRAN,arr_z,710.2e-12,,,
+Parameters: mc_iteration=180,,,,,,
+180,TRAN,/V1/MINUS,,,,
+180,TRAN,/V1/PLUS,,,,
+180,TRAN,x1,5,range 4.5 5.5,,pass
+180,TRAN,x2,5,range 4.5 5.5,,pass
+180,TRAN,x3,7,range 6.5 7.5,,pass
+180,TRAN,x4,7,range 6.5 7.5,,pass
+180,TRAN,x5,7,range 6.5 7.5,,pass
+180,TRAN,y1,25.03e-6,range -0.5 0.5,,pass
+180,TRAN,y2,5,range 4.5 5.5,,pass
+180,TRAN,y3,3,range 2.5 3.5,,pass
+180,TRAN,y4,4,range 3.5 4.5,,pass
+180,TRAN,y5,4,range 3.5 4.5,,pass
+180,TRAN,Pavg,3.377e-3,,,
+180,TRAN,E_comp,59.09e-12,,,
+180,TRAN,arr_x,1.11e-9,,,
+180,TRAN,arr_y,528.5e-12,,,
+180,TRAN,arr_z,703.6e-12,,,
+Parameters: mc_iteration=181,,,,,,
+181,TRAN,/V1/MINUS,,,,
+181,TRAN,/V1/PLUS,,,,
+181,TRAN,x1,5,range 4.5 5.5,,pass
+181,TRAN,x2,5,range 4.5 5.5,,pass
+181,TRAN,x3,7,range 6.5 7.5,,pass
+181,TRAN,x4,7,range 6.5 7.5,,pass
+181,TRAN,x5,7,range 6.5 7.5,,pass
+181,TRAN,y1,19.17e-6,range -0.5 0.5,,pass
+181,TRAN,y2,5,range 4.5 5.5,,pass
+181,TRAN,y3,3,range 2.5 3.5,,pass
+181,TRAN,y4,4,range 3.5 4.5,,pass
+181,TRAN,y5,4,range 3.5 4.5,,pass
+181,TRAN,Pavg,3.068e-3,,,
+181,TRAN,E_comp,53.7e-12,,,
+181,TRAN,arr_x,1.164e-9,,,
+181,TRAN,arr_y,549.4e-12,,,
+181,TRAN,arr_z,739.2e-12,,,
+Parameters: mc_iteration=182,,,,,,
+182,TRAN,/V1/MINUS,,,,
+182,TRAN,/V1/PLUS,,,,
+182,TRAN,x1,5,range 4.5 5.5,,pass
+182,TRAN,x2,5,range 4.5 5.5,,pass
+182,TRAN,x3,7,range 6.5 7.5,,pass
+182,TRAN,x4,7,range 6.5 7.5,,pass
+182,TRAN,x5,7,range 6.5 7.5,,pass
+182,TRAN,y1,17.41e-6,range -0.5 0.5,,pass
+182,TRAN,y2,5,range 4.5 5.5,,pass
+182,TRAN,y3,3,range 2.5 3.5,,pass
+182,TRAN,y4,4,range 3.5 4.5,,pass
+182,TRAN,y5,4,range 3.5 4.5,,pass
+182,TRAN,Pavg,3.136e-3,,,
+182,TRAN,E_comp,54.88e-12,,,
+182,TRAN,arr_x,1.166e-9,,,
+182,TRAN,arr_y,548.6e-12,,,
+182,TRAN,arr_z,737.3e-12,,,
+Parameters: mc_iteration=183,,,,,,
+183,TRAN,/V1/MINUS,,,,
+183,TRAN,/V1/PLUS,,,,
+183,TRAN,x1,5,range 4.5 5.5,,pass
+183,TRAN,x2,5,range 4.5 5.5,,pass
+183,TRAN,x3,7,range 6.5 7.5,,pass
+183,TRAN,x4,7,range 6.5 7.5,,pass
+183,TRAN,x5,7,range 6.5 7.5,,pass
+183,TRAN,y1,19.38e-6,range -0.5 0.5,,pass
+183,TRAN,y2,5,range 4.5 5.5,,pass
+183,TRAN,y3,3,range 2.5 3.5,,pass
+183,TRAN,y4,4,range 3.5 4.5,,pass
+183,TRAN,y5,4,range 3.5 4.5,,pass
+183,TRAN,Pavg,3.108e-3,,,
+183,TRAN,E_comp,54.38e-12,,,
+183,TRAN,arr_x,1.092e-9,,,
+183,TRAN,arr_y,515.9e-12,,,
+183,TRAN,arr_z,691.4e-12,,,
+Parameters: mc_iteration=184,,,,,,
+184,TRAN,/V1/MINUS,,,,
+184,TRAN,/V1/PLUS,,,,
+184,TRAN,x1,5,range 4.5 5.5,,pass
+184,TRAN,x2,5,range 4.5 5.5,,pass
+184,TRAN,x3,7,range 6.5 7.5,,pass
+184,TRAN,x4,7,range 6.5 7.5,,pass
+184,TRAN,x5,7,range 6.5 7.5,,pass
+184,TRAN,y1,18.35e-6,range -0.5 0.5,,pass
+184,TRAN,y2,5,range 4.5 5.5,,pass
+184,TRAN,y3,3,range 2.5 3.5,,pass
+184,TRAN,y4,4,range 3.5 4.5,,pass
+184,TRAN,y5,4,range 3.5 4.5,,pass
+184,TRAN,Pavg,3.174e-3,,,
+184,TRAN,E_comp,55.54e-12,,,
+184,TRAN,arr_x,1.137e-9,,,
+184,TRAN,arr_y,541e-12,,,
+184,TRAN,arr_z,727.3e-12,,,
+Parameters: mc_iteration=185,,,,,,
+185,TRAN,/V1/MINUS,,,,
+185,TRAN,/V1/PLUS,,,,
+185,TRAN,x1,5,range 4.5 5.5,,pass
+185,TRAN,x2,5,range 4.5 5.5,,pass
+185,TRAN,x3,7,range 6.5 7.5,,pass
+185,TRAN,x4,7,range 6.5 7.5,,pass
+185,TRAN,x5,7,range 6.5 7.5,,pass
+185,TRAN,y1,17.08e-6,range -0.5 0.5,,pass
+185,TRAN,y2,5,range 4.5 5.5,,pass
+185,TRAN,y3,3,range 2.5 3.5,,pass
+185,TRAN,y4,4,range 3.5 4.5,,pass
+185,TRAN,y5,4,range 3.5 4.5,,pass
+185,TRAN,Pavg,2.802e-3,,,
+185,TRAN,E_comp,49.04e-12,,,
+185,TRAN,arr_x,1.129e-9,,,
+185,TRAN,arr_y,508.4e-12,,,
+185,TRAN,arr_z,675.6e-12,,,
+Parameters: mc_iteration=186,,,,,,
+186,TRAN,/V1/MINUS,,,,
+186,TRAN,/V1/PLUS,,,,
+186,TRAN,x1,5,range 4.5 5.5,,pass
+186,TRAN,x2,5,range 4.5 5.5,,pass
+186,TRAN,x3,7,range 6.5 7.5,,pass
+186,TRAN,x4,7,range 6.5 7.5,,pass
+186,TRAN,x5,7,range 6.5 7.5,,pass
+186,TRAN,y1,20.03e-6,range -0.5 0.5,,pass
+186,TRAN,y2,5,range 4.5 5.5,,pass
+186,TRAN,y3,3,range 2.5 3.5,,pass
+186,TRAN,y4,4,range 3.5 4.5,,pass
+186,TRAN,y5,4,range 3.5 4.5,,pass
+186,TRAN,Pavg,3.203e-3,,,
+186,TRAN,E_comp,56.04e-12,,,
+186,TRAN,arr_x,1.155e-9,,,
+186,TRAN,arr_y,543.7e-12,,,
+186,TRAN,arr_z,731.1e-12,,,
+Parameters: mc_iteration=187,,,,,,
+187,TRAN,/V1/MINUS,,,,
+187,TRAN,/V1/PLUS,,,,
+187,TRAN,x1,5,range 4.5 5.5,,pass
+187,TRAN,x2,5,range 4.5 5.5,,pass
+187,TRAN,x3,7,range 6.5 7.5,,pass
+187,TRAN,x4,7,range 6.5 7.5,,pass
+187,TRAN,x5,7,range 6.5 7.5,,pass
+187,TRAN,y1,23.05e-6,range -0.5 0.5,,pass
+187,TRAN,y2,5,range 4.5 5.5,,pass
+187,TRAN,y3,3,range 2.5 3.5,,pass
+187,TRAN,y4,4,range 3.5 4.5,,pass
+187,TRAN,y5,4,range 3.5 4.5,,pass
+187,TRAN,Pavg,3.204e-3,,,
+187,TRAN,E_comp,56.07e-12,,,
+187,TRAN,arr_x,1.134e-9,,,
+187,TRAN,arr_y,543.9e-12,,,
+187,TRAN,arr_z,728.8e-12,,,
+Parameters: mc_iteration=188,,,,,,
+188,TRAN,/V1/MINUS,,,,
+188,TRAN,/V1/PLUS,,,,
+188,TRAN,x1,5,range 4.5 5.5,,pass
+188,TRAN,x2,5,range 4.5 5.5,,pass
+188,TRAN,x3,7,range 6.5 7.5,,pass
+188,TRAN,x4,7,range 6.5 7.5,,pass
+188,TRAN,x5,7,range 6.5 7.5,,pass
+188,TRAN,y1,29.07e-6,range -0.5 0.5,,pass
+188,TRAN,y2,5,range 4.5 5.5,,pass
+188,TRAN,y3,3,range 2.5 3.5,,pass
+188,TRAN,y4,4,range 3.5 4.5,,pass
+188,TRAN,y5,4,range 3.5 4.5,,pass
+188,TRAN,Pavg,3.407e-3,,,
+188,TRAN,E_comp,59.63e-12,,,
+188,TRAN,arr_x,1.185e-9,,,
+188,TRAN,arr_y,570.4e-12,,,
+188,TRAN,arr_z,760.8e-12,,,
+Parameters: mc_iteration=189,,,,,,
+189,TRAN,/V1/MINUS,,,,
+189,TRAN,/V1/PLUS,,,,
+189,TRAN,x1,5,range 4.5 5.5,,pass
+189,TRAN,x2,5,range 4.5 5.5,,pass
+189,TRAN,x3,7,range 6.5 7.5,,pass
+189,TRAN,x4,7,range 6.5 7.5,,pass
+189,TRAN,x5,7,range 6.5 7.5,,pass
+189,TRAN,y1,37.02e-6,range -0.5 0.5,,pass
+189,TRAN,y2,5,range 4.5 5.5,,pass
+189,TRAN,y3,3,range 2.5 3.5,,pass
+189,TRAN,y4,4,range 3.5 4.5,,pass
+189,TRAN,y5,4,range 3.5 4.5,,pass
+189,TRAN,Pavg,3.231e-3,,,
+189,TRAN,E_comp,56.54e-12,,,
+189,TRAN,arr_x,1.438e-9,,,
+189,TRAN,arr_y,656.5e-12,,,
+189,TRAN,arr_z,877.6e-12,,,
+Parameters: mc_iteration=190,,,,,,
+190,TRAN,/V1/MINUS,,,,
+190,TRAN,/V1/PLUS,,,,
+190,TRAN,x1,5,range 4.5 5.5,,pass
+190,TRAN,x2,5,range 4.5 5.5,,pass
+190,TRAN,x3,7,range 6.5 7.5,,pass
+190,TRAN,x4,7,range 6.5 7.5,,pass
+190,TRAN,x5,7,range 6.5 7.5,,pass
+190,TRAN,y1,23.85e-6,range -0.5 0.5,,pass
+190,TRAN,y2,5,range 4.5 5.5,,pass
+190,TRAN,y3,3,range 2.5 3.5,,pass
+190,TRAN,y4,4,range 3.5 4.5,,pass
+190,TRAN,y5,4,range 3.5 4.5,,pass
+190,TRAN,Pavg,2.967e-3,,,
+190,TRAN,E_comp,51.93e-12,,,
+190,TRAN,arr_x,1.031e-9,,,
+190,TRAN,arr_y,500.2e-12,,,
+190,TRAN,arr_z,670.9e-12,,,
+Parameters: mc_iteration=191,,,,,,
+191,TRAN,/V1/MINUS,,,,
+191,TRAN,/V1/PLUS,,,,
+191,TRAN,x1,5,range 4.5 5.5,,pass
+191,TRAN,x2,5,range 4.5 5.5,,pass
+191,TRAN,x3,7,range 6.5 7.5,,pass
+191,TRAN,x4,7,range 6.5 7.5,,pass
+191,TRAN,x5,7,range 6.5 7.5,,pass
+191,TRAN,y1,20.2e-6,range -0.5 0.5,,pass
+191,TRAN,y2,5,range 4.5 5.5,,pass
+191,TRAN,y3,3,range 2.5 3.5,,pass
+191,TRAN,y4,4,range 3.5 4.5,,pass
+191,TRAN,y5,4,range 3.5 4.5,,pass
+191,TRAN,Pavg,3.059e-3,,,
+191,TRAN,E_comp,53.53e-12,,,
+191,TRAN,arr_x,1.226e-9,,,
+191,TRAN,arr_y,583.8e-12,,,
+191,TRAN,arr_z,786.1e-12,,,
+Parameters: mc_iteration=192,,,,,,
+192,TRAN,/V1/MINUS,,,,
+192,TRAN,/V1/PLUS,,,,
+192,TRAN,x1,5,range 4.5 5.5,,pass
+192,TRAN,x2,5,range 4.5 5.5,,pass
+192,TRAN,x3,7,range 6.5 7.5,,pass
+192,TRAN,x4,7,range 6.5 7.5,,pass
+192,TRAN,x5,7,range 6.5 7.5,,pass
+192,TRAN,y1,19.93e-6,range -0.5 0.5,,pass
+192,TRAN,y2,5,range 4.5 5.5,,pass
+192,TRAN,y3,3,range 2.5 3.5,,pass
+192,TRAN,y4,4,range 3.5 4.5,,pass
+192,TRAN,y5,4,range 3.5 4.5,,pass
+192,TRAN,Pavg,3.17e-3,,,
+192,TRAN,E_comp,55.48e-12,,,
+192,TRAN,arr_x,1.097e-9,,,
+192,TRAN,arr_y,522.2e-12,,,
+192,TRAN,arr_z,701.5e-12,,,
+Parameters: mc_iteration=193,,,,,,
+193,TRAN,/V1/MINUS,,,,
+193,TRAN,/V1/PLUS,,,,
+193,TRAN,x1,5,range 4.5 5.5,,pass
+193,TRAN,x2,5,range 4.5 5.5,,pass
+193,TRAN,x3,7,range 6.5 7.5,,pass
+193,TRAN,x4,7,range 6.5 7.5,,pass
+193,TRAN,x5,7,range 6.5 7.5,,pass
+193,TRAN,y1,26.28e-6,range -0.5 0.5,,pass
+193,TRAN,y2,5,range 4.5 5.5,,pass
+193,TRAN,y3,3,range 2.5 3.5,,pass
+193,TRAN,y4,4,range 3.5 4.5,,pass
+193,TRAN,y5,4,range 3.5 4.5,,pass
+193,TRAN,Pavg,3.247e-3,,,
+193,TRAN,E_comp,56.82e-12,,,
+193,TRAN,arr_x,1.144e-9,,,
+193,TRAN,arr_y,550.4e-12,,,
+193,TRAN,arr_z,728.8e-12,,,
+Parameters: mc_iteration=194,,,,,,
+194,TRAN,/V1/MINUS,,,,
+194,TRAN,/V1/PLUS,,,,
+194,TRAN,x1,5,range 4.5 5.5,,pass
+194,TRAN,x2,5,range 4.5 5.5,,pass
+194,TRAN,x3,7,range 6.5 7.5,,pass
+194,TRAN,x4,7,range 6.5 7.5,,pass
+194,TRAN,x5,7,range 6.5 7.5,,pass
+194,TRAN,y1,14.78e-6,range -0.5 0.5,,pass
+194,TRAN,y2,5,range 4.5 5.5,,pass
+194,TRAN,y3,3,range 2.5 3.5,,pass
+194,TRAN,y4,4,range 3.5 4.5,,pass
+194,TRAN,y5,4,range 3.5 4.5,,pass
+194,TRAN,Pavg,2.879e-3,,,
+194,TRAN,E_comp,50.39e-12,,,
+194,TRAN,arr_x,1.093e-9,,,
+194,TRAN,arr_y,513.8e-12,,,
+194,TRAN,arr_z,685.3e-12,,,
+Parameters: mc_iteration=195,,,,,,
+195,TRAN,/V1/MINUS,,,,
+195,TRAN,/V1/PLUS,,,,
+195,TRAN,x1,5,range 4.5 5.5,,pass
+195,TRAN,x2,5,range 4.5 5.5,,pass
+195,TRAN,x3,7,range 6.5 7.5,,pass
+195,TRAN,x4,7,range 6.5 7.5,,pass
+195,TRAN,x5,7,range 6.5 7.5,,pass
+195,TRAN,y1,23.26e-6,range -0.5 0.5,,pass
+195,TRAN,y2,5,range 4.5 5.5,,pass
+195,TRAN,y3,3,range 2.5 3.5,,pass
+195,TRAN,y4,4,range 3.5 4.5,,pass
+195,TRAN,y5,4,range 3.5 4.5,,pass
+195,TRAN,Pavg,3.006e-3,,,
+195,TRAN,E_comp,52.61e-12,,,
+195,TRAN,arr_x,1.171e-9,,,
+195,TRAN,arr_y,557.7e-12,,,
+195,TRAN,arr_z,749.6e-12,,,
+Parameters: mc_iteration=196,,,,,,
+196,TRAN,/V1/MINUS,,,,
+196,TRAN,/V1/PLUS,,,,
+196,TRAN,x1,5,range 4.5 5.5,,pass
+196,TRAN,x2,5,range 4.5 5.5,,pass
+196,TRAN,x3,7,range 6.5 7.5,,pass
+196,TRAN,x4,7,range 6.5 7.5,,pass
+196,TRAN,x5,7,range 6.5 7.5,,pass
+196,TRAN,y1,25.81e-6,range -0.5 0.5,,pass
+196,TRAN,y2,5,range 4.5 5.5,,pass
+196,TRAN,y3,3,range 2.5 3.5,,pass
+196,TRAN,y4,4,range 3.5 4.5,,pass
+196,TRAN,y5,4,range 3.5 4.5,,pass
+196,TRAN,Pavg,2.978e-3,,,
+196,TRAN,E_comp,52.12e-12,,,
+196,TRAN,arr_x,1.151e-9,,,
+196,TRAN,arr_y,543.7e-12,,,
+196,TRAN,arr_z,728.1e-12,,,
+Parameters: mc_iteration=197,,,,,,
+197,TRAN,/V1/MINUS,,,,
+197,TRAN,/V1/PLUS,,,,
+197,TRAN,x1,5,range 4.5 5.5,,pass
+197,TRAN,x2,5,range 4.5 5.5,,pass
+197,TRAN,x3,7,range 6.5 7.5,,pass
+197,TRAN,x4,7,range 6.5 7.5,,pass
+197,TRAN,x5,7,range 6.5 7.5,,pass
+197,TRAN,y1,24.62e-6,range -0.5 0.5,,pass
+197,TRAN,y2,5,range 4.5 5.5,,pass
+197,TRAN,y3,3,range 2.5 3.5,,pass
+197,TRAN,y4,4,range 3.5 4.5,,pass
+197,TRAN,y5,4,range 3.5 4.5,,pass
+197,TRAN,Pavg,2.959e-3,,,
+197,TRAN,E_comp,51.78e-12,,,
+197,TRAN,arr_x,1.198e-9,,,
+197,TRAN,arr_y,568.4e-12,,,
+197,TRAN,arr_z,764.5e-12,,,
+Parameters: mc_iteration=198,,,,,,
+198,TRAN,/V1/MINUS,,,,
+198,TRAN,/V1/PLUS,,,,
+198,TRAN,x1,5,range 4.5 5.5,,pass
+198,TRAN,x2,5,range 4.5 5.5,,pass
+198,TRAN,x3,7,range 6.5 7.5,,pass
+198,TRAN,x4,7,range 6.5 7.5,,pass
+198,TRAN,x5,7,range 6.5 7.5,,pass
+198,TRAN,y1,24.6e-6,range -0.5 0.5,,pass
+198,TRAN,y2,5,range 4.5 5.5,,pass
+198,TRAN,y3,3,range 2.5 3.5,,pass
+198,TRAN,y4,4,range 3.5 4.5,,pass
+198,TRAN,y5,4,range 3.5 4.5,,pass
+198,TRAN,Pavg,3.032e-3,,,
+198,TRAN,E_comp,53.06e-12,,,
+198,TRAN,arr_x,1.136e-9,,,
+198,TRAN,arr_y,538.6e-12,,,
+198,TRAN,arr_z,720.6e-12,,,
+Parameters: mc_iteration=199,,,,,,
+199,TRAN,/V1/MINUS,,,,
+199,TRAN,/V1/PLUS,,,,
+199,TRAN,x1,5,range 4.5 5.5,,pass
+199,TRAN,x2,5,range 4.5 5.5,,pass
+199,TRAN,x3,7,range 6.5 7.5,,pass
+199,TRAN,x4,7,range 6.5 7.5,,pass
+199,TRAN,x5,7,range 6.5 7.5,,pass
+199,TRAN,y1,21.19e-6,range -0.5 0.5,,pass
+199,TRAN,y2,5,range 4.5 5.5,,pass
+199,TRAN,y3,3,range 2.5 3.5,,pass
+199,TRAN,y4,4,range 3.5 4.5,,pass
+199,TRAN,y5,4,range 3.5 4.5,,pass
+199,TRAN,Pavg,2.921e-3,,,
+199,TRAN,E_comp,51.12e-12,,,
+199,TRAN,arr_x,1.113e-9,,,
+199,TRAN,arr_y,533.3e-12,,,
+199,TRAN,arr_z,715.6e-12,,,
+Parameters: mc_iteration=200,,,,,,
+200,TRAN,/V1/MINUS,,,,
+200,TRAN,/V1/PLUS,,,,
+200,TRAN,x1,5,range 4.5 5.5,,pass
+200,TRAN,x2,5,range 4.5 5.5,,pass
+200,TRAN,x3,7,range 6.5 7.5,,pass
+200,TRAN,x4,7,range 6.5 7.5,,pass
+200,TRAN,x5,7,range 6.5 7.5,,pass
+200,TRAN,y1,23.65e-6,range -0.5 0.5,,pass
+200,TRAN,y2,5,range 4.5 5.5,,pass
+200,TRAN,y3,3,range 2.5 3.5,,pass
+200,TRAN,y4,4,range 3.5 4.5,,pass
+200,TRAN,y5,4,range 3.5 4.5,,pass
+200,TRAN,Pavg,2.908e-3,,,
+200,TRAN,E_comp,50.89e-12,,,
+200,TRAN,arr_x,1.164e-9,,,
+200,TRAN,arr_y,544e-12,,,
+200,TRAN,arr_z,725.4e-12,,,
+Parameters: mc_iteration=201,,,,,,
+201,TRAN,/V1/MINUS,,,,
+201,TRAN,/V1/PLUS,,,,
+201,TRAN,x1,5,range 4.5 5.5,,pass
+201,TRAN,x2,5,range 4.5 5.5,,pass
+201,TRAN,x3,7,range 6.5 7.5,,pass
+201,TRAN,x4,7,range 6.5 7.5,,pass
+201,TRAN,x5,7,range 6.5 7.5,,pass
+201,TRAN,y1,20.29e-6,range -0.5 0.5,,pass
+201,TRAN,y2,5,range 4.5 5.5,,pass
+201,TRAN,y3,3,range 2.5 3.5,,pass
+201,TRAN,y4,4,range 3.5 4.5,,pass
+201,TRAN,y5,4,range 3.5 4.5,,pass
+201,TRAN,Pavg,3.062e-3,,,
+201,TRAN,E_comp,53.58e-12,,,
+201,TRAN,arr_x,1.103e-9,,,
+201,TRAN,arr_y,527.5e-12,,,
+201,TRAN,arr_z,712e-12,,,
+Parameters: mc_iteration=202,,,,,,
+202,TRAN,/V1/MINUS,,,,
+202,TRAN,/V1/PLUS,,,,
+202,TRAN,x1,5,range 4.5 5.5,,pass
+202,TRAN,x2,5,range 4.5 5.5,,pass
+202,TRAN,x3,7,range 6.5 7.5,,pass
+202,TRAN,x4,7,range 6.5 7.5,,pass
+202,TRAN,x5,7,range 6.5 7.5,,pass
+202,TRAN,y1,23.42e-6,range -0.5 0.5,,pass
+202,TRAN,y2,5,range 4.5 5.5,,pass
+202,TRAN,y3,3,range 2.5 3.5,,pass
+202,TRAN,y4,4,range 3.5 4.5,,pass
+202,TRAN,y5,4,range 3.5 4.5,,pass
+202,TRAN,Pavg,2.983e-3,,,
+202,TRAN,E_comp,52.2e-12,,,
+202,TRAN,arr_x,1.248e-9,,,
+202,TRAN,arr_y,577.8e-12,,,
+202,TRAN,arr_z,778.5e-12,,,
+Parameters: mc_iteration=203,,,,,,
+203,TRAN,/V1/MINUS,,,,
+203,TRAN,/V1/PLUS,,,,
+203,TRAN,x1,5,range 4.5 5.5,,pass
+203,TRAN,x2,5,range 4.5 5.5,,pass
+203,TRAN,x3,7,range 6.5 7.5,,pass
+203,TRAN,x4,7,range 6.5 7.5,,pass
+203,TRAN,x5,7,range 6.5 7.5,,pass
+203,TRAN,y1,21.97e-6,range -0.5 0.5,,pass
+203,TRAN,y2,5,range 4.5 5.5,,pass
+203,TRAN,y3,3,range 2.5 3.5,,pass
+203,TRAN,y4,4,range 3.5 4.5,,pass
+203,TRAN,y5,4,range 3.5 4.5,,pass
+203,TRAN,Pavg,3e-3,,,
+203,TRAN,E_comp,52.49e-12,,,
+203,TRAN,arr_x,1.212e-9,,,
+203,TRAN,arr_y,557.3e-12,,,
+203,TRAN,arr_z,743.8e-12,,,
+Parameters: mc_iteration=204,,,,,,
+204,TRAN,/V1/MINUS,,,,
+204,TRAN,/V1/PLUS,,,,
+204,TRAN,x1,5,range 4.5 5.5,,pass
+204,TRAN,x2,5,range 4.5 5.5,,pass
+204,TRAN,x3,7,range 6.5 7.5,,pass
+204,TRAN,x4,7,range 6.5 7.5,,pass
+204,TRAN,x5,7,range 6.5 7.5,,pass
+204,TRAN,y1,27.56e-6,range -0.5 0.5,,pass
+204,TRAN,y2,5,range 4.5 5.5,,pass
+204,TRAN,y3,3,range 2.5 3.5,,pass
+204,TRAN,y4,4,range 3.5 4.5,,pass
+204,TRAN,y5,4,range 3.5 4.5,,pass
+204,TRAN,Pavg,3.064e-3,,,
+204,TRAN,E_comp,53.62e-12,,,
+204,TRAN,arr_x,1.227e-9,,,
+204,TRAN,arr_y,577e-12,,,
+204,TRAN,arr_z,776.6e-12,,,
+Parameters: mc_iteration=205,,,,,,
+205,TRAN,/V1/MINUS,,,,
+205,TRAN,/V1/PLUS,,,,
+205,TRAN,x1,5,range 4.5 5.5,,pass
+205,TRAN,x2,5,range 4.5 5.5,,pass
+205,TRAN,x3,7,range 6.5 7.5,,pass
+205,TRAN,x4,7,range 6.5 7.5,,pass
+205,TRAN,x5,7,range 6.5 7.5,,pass
+205,TRAN,y1,10.94e-6,range -0.5 0.5,,pass
+205,TRAN,y2,5,range 4.5 5.5,,pass
+205,TRAN,y3,3,range 2.5 3.5,,pass
+205,TRAN,y4,4,range 3.5 4.5,,pass
+205,TRAN,y5,4,range 3.5 4.5,,pass
+205,TRAN,Pavg,2.457e-3,,,
+205,TRAN,E_comp,42.99e-12,,,
+205,TRAN,arr_x,1.021e-9,,,
+205,TRAN,arr_y,467.6e-12,,,
+205,TRAN,arr_z,631.5e-12,,,
+Parameters: mc_iteration=206,,,,,,
+206,TRAN,/V1/MINUS,,,,
+206,TRAN,/V1/PLUS,,,,
+206,TRAN,x1,5,range 4.5 5.5,,pass
+206,TRAN,x2,5,range 4.5 5.5,,pass
+206,TRAN,x3,7,range 6.5 7.5,,pass
+206,TRAN,x4,7,range 6.5 7.5,,pass
+206,TRAN,x5,7,range 6.5 7.5,,pass
+206,TRAN,y1,16.19e-6,range -0.5 0.5,,pass
+206,TRAN,y2,5,range 4.5 5.5,,pass
+206,TRAN,y3,3,range 2.5 3.5,,pass
+206,TRAN,y4,4,range 3.5 4.5,,pass
+206,TRAN,y5,4,range 3.5 4.5,,pass
+206,TRAN,Pavg,3.083e-3,,,
+206,TRAN,E_comp,53.96e-12,,,
+206,TRAN,arr_x,1.046e-9,,,
+206,TRAN,arr_y,499.7e-12,,,
+206,TRAN,arr_z,674.1e-12,,,
+Parameters: mc_iteration=207,,,,,,
+207,TRAN,/V1/MINUS,,,,
+207,TRAN,/V1/PLUS,,,,
+207,TRAN,x1,5,range 4.5 5.5,,pass
+207,TRAN,x2,5,range 4.5 5.5,,pass
+207,TRAN,x3,7,range 6.5 7.5,,pass
+207,TRAN,x4,7,range 6.5 7.5,,pass
+207,TRAN,x5,7,range 6.5 7.5,,pass
+207,TRAN,y1,20.17e-6,range -0.5 0.5,,pass
+207,TRAN,y2,5,range 4.5 5.5,,pass
+207,TRAN,y3,3,range 2.5 3.5,,pass
+207,TRAN,y4,4,range 3.5 4.5,,pass
+207,TRAN,y5,4,range 3.5 4.5,,pass
+207,TRAN,Pavg,3.13e-3,,,
+207,TRAN,E_comp,54.77e-12,,,
+207,TRAN,arr_x,1.165e-9,,,
+207,TRAN,arr_y,550e-12,,,
+207,TRAN,arr_z,729.1e-12,,,
+Parameters: mc_iteration=208,,,,,,
+208,TRAN,/V1/MINUS,,,,
+208,TRAN,/V1/PLUS,,,,
+208,TRAN,x1,5,range 4.5 5.5,,pass
+208,TRAN,x2,5,range 4.5 5.5,,pass
+208,TRAN,x3,7,range 6.5 7.5,,pass
+208,TRAN,x4,7,range 6.5 7.5,,pass
+208,TRAN,x5,7,range 6.5 7.5,,pass
+208,TRAN,y1,21.8e-6,range -0.5 0.5,,pass
+208,TRAN,y2,5,range 4.5 5.5,,pass
+208,TRAN,y3,3,range 2.5 3.5,,pass
+208,TRAN,y4,4,range 3.5 4.5,,pass
+208,TRAN,y5,4,range 3.5 4.5,,pass
+208,TRAN,Pavg,3.067e-3,,,
+208,TRAN,E_comp,53.67e-12,,,
+208,TRAN,arr_x,1.269e-9,,,
+208,TRAN,arr_y,591e-12,,,
+208,TRAN,arr_z,795.4e-12,,,
+Parameters: mc_iteration=209,,,,,,
+209,TRAN,/V1/MINUS,,,,
+209,TRAN,/V1/PLUS,,,,
+209,TRAN,x1,5,range 4.5 5.5,,pass
+209,TRAN,x2,5,range 4.5 5.5,,pass
+209,TRAN,x3,7,range 6.5 7.5,,pass
+209,TRAN,x4,7,range 6.5 7.5,,pass
+209,TRAN,x5,7,range 6.5 7.5,,pass
+209,TRAN,y1,19.72e-6,range -0.5 0.5,,pass
+209,TRAN,y2,5,range 4.5 5.5,,pass
+209,TRAN,y3,3,range 2.5 3.5,,pass
+209,TRAN,y4,4,range 3.5 4.5,,pass
+209,TRAN,y5,4,range 3.5 4.5,,pass
+209,TRAN,Pavg,3.022e-3,,,
+209,TRAN,E_comp,52.88e-12,,,
+209,TRAN,arr_x,1.015e-9,,,
+209,TRAN,arr_y,488.4e-12,,,
+209,TRAN,arr_z,656.5e-12,,,
+Parameters: mc_iteration=210,,,,,,
+210,TRAN,/V1/MINUS,,,,
+210,TRAN,/V1/PLUS,,,,
+210,TRAN,x1,5,range 4.5 5.5,,pass
+210,TRAN,x2,5,range 4.5 5.5,,pass
+210,TRAN,x3,7,range 6.5 7.5,,pass
+210,TRAN,x4,7,range 6.5 7.5,,pass
+210,TRAN,x5,7,range 6.5 7.5,,pass
+210,TRAN,y1,14.29e-6,range -0.5 0.5,,pass
+210,TRAN,y2,5,range 4.5 5.5,,pass
+210,TRAN,y3,3,range 2.5 3.5,,pass
+210,TRAN,y4,4,range 3.5 4.5,,pass
+210,TRAN,y5,4,range 3.5 4.5,,pass
+210,TRAN,Pavg,2.734e-3,,,
+210,TRAN,E_comp,47.85e-12,,,
+210,TRAN,arr_x,1.154e-9,,,
+210,TRAN,arr_y,518.9e-12,,,
+210,TRAN,arr_z,694.8e-12,,,
+Parameters: mc_iteration=211,,,,,,
+211,TRAN,/V1/MINUS,,,,
+211,TRAN,/V1/PLUS,,,,
+211,TRAN,x1,5,range 4.5 5.5,,pass
+211,TRAN,x2,5,range 4.5 5.5,,pass
+211,TRAN,x3,7,range 6.5 7.5,,pass
+211,TRAN,x4,7,range 6.5 7.5,,pass
+211,TRAN,x5,7,range 6.5 7.5,,pass
+211,TRAN,y1,30.12e-6,range -0.5 0.5,,pass
+211,TRAN,y2,5,range 4.5 5.5,,pass
+211,TRAN,y3,3,range 2.5 3.5,,pass
+211,TRAN,y4,4,range 3.5 4.5,,pass
+211,TRAN,y5,4,range 3.5 4.5,,pass
+211,TRAN,Pavg,3.223e-3,,,
+211,TRAN,E_comp,56.4e-12,,,
+211,TRAN,arr_x,1.207e-9,,,
+211,TRAN,arr_y,566.7e-12,,,
+211,TRAN,arr_z,761.5e-12,,,
+Parameters: mc_iteration=212,,,,,,
+212,TRAN,/V1/MINUS,,,,
+212,TRAN,/V1/PLUS,,,,
+212,TRAN,x1,5,range 4.5 5.5,,pass
+212,TRAN,x2,5,range 4.5 5.5,,pass
+212,TRAN,x3,7,range 6.5 7.5,,pass
+212,TRAN,x4,7,range 6.5 7.5,,pass
+212,TRAN,x5,7,range 6.5 7.5,,pass
+212,TRAN,y1,15.28e-6,range -0.5 0.5,,pass
+212,TRAN,y2,5,range 4.5 5.5,,pass
+212,TRAN,y3,3,range 2.5 3.5,,pass
+212,TRAN,y4,4,range 3.5 4.5,,pass
+212,TRAN,y5,4,range 3.5 4.5,,pass
+212,TRAN,Pavg,3.264e-3,,,
+212,TRAN,E_comp,57.11e-12,,,
+212,TRAN,arr_x,985.2e-12,,,
+212,TRAN,arr_y,474.8e-12,,,
+212,TRAN,arr_z,637.9e-12,,,
+Parameters: mc_iteration=213,,,,,,
+213,TRAN,/V1/MINUS,,,,
+213,TRAN,/V1/PLUS,,,,
+213,TRAN,x1,5,range 4.5 5.5,,pass
+213,TRAN,x2,5,range 4.5 5.5,,pass
+213,TRAN,x3,7,range 6.5 7.5,,pass
+213,TRAN,x4,7,range 6.5 7.5,,pass
+213,TRAN,x5,7,range 6.5 7.5,,pass
+213,TRAN,y1,17.57e-6,range -0.5 0.5,,pass
+213,TRAN,y2,5,range 4.5 5.5,,pass
+213,TRAN,y3,3,range 2.5 3.5,,pass
+213,TRAN,y4,4,range 3.5 4.5,,pass
+213,TRAN,y5,4,range 3.5 4.5,,pass
+213,TRAN,Pavg,2.965e-3,,,
+213,TRAN,E_comp,51.88e-12,,,
+213,TRAN,arr_x,974e-12,,,
+213,TRAN,arr_y,464.8e-12,,,
+213,TRAN,arr_z,629e-12,,,
+Parameters: mc_iteration=214,,,,,,
+214,TRAN,/V1/MINUS,,,,
+214,TRAN,/V1/PLUS,,,,
+214,TRAN,x1,5,range 4.5 5.5,,pass
+214,TRAN,x2,5,range 4.5 5.5,,pass
+214,TRAN,x3,7,range 6.5 7.5,,pass
+214,TRAN,x4,7,range 6.5 7.5,,pass
+214,TRAN,x5,7,range 6.5 7.5,,pass
+214,TRAN,y1,19.49e-6,range -0.5 0.5,,pass
+214,TRAN,y2,5,range 4.5 5.5,,pass
+214,TRAN,y3,3,range 2.5 3.5,,pass
+214,TRAN,y4,4,range 3.5 4.5,,pass
+214,TRAN,y5,4,range 3.5 4.5,,pass
+214,TRAN,Pavg,2.954e-3,,,
+214,TRAN,E_comp,51.7e-12,,,
+214,TRAN,arr_x,1.034e-9,,,
+214,TRAN,arr_y,495.7e-12,,,
+214,TRAN,arr_z,667.7e-12,,,
+Parameters: mc_iteration=215,,,,,,
+215,TRAN,/V1/MINUS,,,,
+215,TRAN,/V1/PLUS,,,,
+215,TRAN,x1,5,range 4.5 5.5,,pass
+215,TRAN,x2,5,range 4.5 5.5,,pass
+215,TRAN,x3,7,range 6.5 7.5,,pass
+215,TRAN,x4,7,range 6.5 7.5,,pass
+215,TRAN,x5,7,range 6.5 7.5,,pass
+215,TRAN,y1,30.1e-6,range -0.5 0.5,,pass
+215,TRAN,y2,5,range 4.5 5.5,,pass
+215,TRAN,y3,3,range 2.5 3.5,,pass
+215,TRAN,y4,4,range 3.5 4.5,,pass
+215,TRAN,y5,4,range 3.5 4.5,,pass
+215,TRAN,Pavg,3.462e-3,,,
+215,TRAN,E_comp,60.59e-12,,,
+215,TRAN,arr_x,1.135e-9,,,
+215,TRAN,arr_y,540.2e-12,,,
+215,TRAN,arr_z,724.1e-12,,,
+Parameters: mc_iteration=216,,,,,,
+216,TRAN,/V1/MINUS,,,,
+216,TRAN,/V1/PLUS,,,,
+216,TRAN,x1,5,range 4.5 5.5,,pass
+216,TRAN,x2,5,range 4.5 5.5,,pass
+216,TRAN,x3,7,range 6.5 7.5,,pass
+216,TRAN,x4,7,range 6.5 7.5,,pass
+216,TRAN,x5,7,range 6.5 7.5,,pass
+216,TRAN,y1,19.36e-6,range -0.5 0.5,,pass
+216,TRAN,y2,5,range 4.5 5.5,,pass
+216,TRAN,y3,3,range 2.5 3.5,,pass
+216,TRAN,y4,4,range 3.5 4.5,,pass
+216,TRAN,y5,4,range 3.5 4.5,,pass
+216,TRAN,Pavg,3.113e-3,,,
+216,TRAN,E_comp,54.47e-12,,,
+216,TRAN,arr_x,1.209e-9,,,
+216,TRAN,arr_y,562.9e-12,,,
+216,TRAN,arr_z,758.4e-12,,,
+Parameters: mc_iteration=217,,,,,,
+217,TRAN,/V1/MINUS,,,,
+217,TRAN,/V1/PLUS,,,,
+217,TRAN,x1,5,range 4.5 5.5,,pass
+217,TRAN,x2,5,range 4.5 5.5,,pass
+217,TRAN,x3,7,range 6.5 7.5,,pass
+217,TRAN,x4,7,range 6.5 7.5,,pass
+217,TRAN,x5,7,range 6.5 7.5,,pass
+217,TRAN,y1,31.35e-6,range -0.5 0.5,,pass
+217,TRAN,y2,5,range 4.5 5.5,,pass
+217,TRAN,y3,3,range 2.5 3.5,,pass
+217,TRAN,y4,4,range 3.5 4.5,,pass
+217,TRAN,y5,4,range 3.5 4.5,,pass
+217,TRAN,Pavg,3.203e-3,,,
+217,TRAN,E_comp,56.06e-12,,,
+217,TRAN,arr_x,1.217e-9,,,
+217,TRAN,arr_y,585.8e-12,,,
+217,TRAN,arr_z,800.9e-12,,,
+Parameters: mc_iteration=218,,,,,,
+218,TRAN,/V1/MINUS,,,,
+218,TRAN,/V1/PLUS,,,,
+218,TRAN,x1,5,range 4.5 5.5,,pass
+218,TRAN,x2,5,range 4.5 5.5,,pass
+218,TRAN,x3,7,range 6.5 7.5,,pass
+218,TRAN,x4,7,range 6.5 7.5,,pass
+218,TRAN,x5,7,range 6.5 7.5,,pass
+218,TRAN,y1,22.11e-6,range -0.5 0.5,,pass
+218,TRAN,y2,5,range 4.5 5.5,,pass
+218,TRAN,y3,3,range 2.5 3.5,,pass
+218,TRAN,y4,4,range 3.5 4.5,,pass
+218,TRAN,y5,4,range 3.5 4.5,,pass
+218,TRAN,Pavg,3.227e-3,,,
+218,TRAN,E_comp,56.48e-12,,,
+218,TRAN,arr_x,1.157e-9,,,
+218,TRAN,arr_y,548.6e-12,,,
+218,TRAN,arr_z,728.9e-12,,,
+Parameters: mc_iteration=219,,,,,,
+219,TRAN,/V1/MINUS,,,,
+219,TRAN,/V1/PLUS,,,,
+219,TRAN,x1,5,range 4.5 5.5,,pass
+219,TRAN,x2,5,range 4.5 5.5,,pass
+219,TRAN,x3,7,range 6.5 7.5,,pass
+219,TRAN,x4,7,range 6.5 7.5,,pass
+219,TRAN,x5,7,range 6.5 7.5,,pass
+219,TRAN,y1,17.4e-6,range -0.5 0.5,,pass
+219,TRAN,y2,5,range 4.5 5.5,,pass
+219,TRAN,y3,3,range 2.5 3.5,,pass
+219,TRAN,y4,4,range 3.5 4.5,,pass
+219,TRAN,y5,4,range 3.5 4.5,,pass
+219,TRAN,Pavg,2.747e-3,,,
+219,TRAN,E_comp,48.07e-12,,,
+219,TRAN,arr_x,1.02e-9,,,
+219,TRAN,arr_y,483.9e-12,,,
+219,TRAN,arr_z,649.3e-12,,,
+Parameters: mc_iteration=220,,,,,,
+220,TRAN,/V1/MINUS,,,,
+220,TRAN,/V1/PLUS,,,,
+220,TRAN,x1,5,range 4.5 5.5,,pass
+220,TRAN,x2,5,range 4.5 5.5,,pass
+220,TRAN,x3,7,range 6.5 7.5,,pass
+220,TRAN,x4,7,range 6.5 7.5,,pass
+220,TRAN,x5,7,range 6.5 7.5,,pass
+220,TRAN,y1,23.44e-6,range -0.5 0.5,,pass
+220,TRAN,y2,5,range 4.5 5.5,,pass
+220,TRAN,y3,3,range 2.5 3.5,,pass
+220,TRAN,y4,4,range 3.5 4.5,,pass
+220,TRAN,y5,4,range 3.5 4.5,,pass
+220,TRAN,Pavg,3.219e-3,,,
+220,TRAN,E_comp,56.34e-12,,,
+220,TRAN,arr_x,1.165e-9,,,
+220,TRAN,arr_y,555.5e-12,,,
+220,TRAN,arr_z,744.9e-12,,,
+Parameters: mc_iteration=221,,,,,,
+221,TRAN,/V1/MINUS,,,,
+221,TRAN,/V1/PLUS,,,,
+221,TRAN,x1,5,range 4.5 5.5,,pass
+221,TRAN,x2,5,range 4.5 5.5,,pass
+221,TRAN,x3,7,range 6.5 7.5,,pass
+221,TRAN,x4,7,range 6.5 7.5,,pass
+221,TRAN,x5,7,range 6.5 7.5,,pass
+221,TRAN,y1,25.1e-6,range -0.5 0.5,,pass
+221,TRAN,y2,5,range 4.5 5.5,,pass
+221,TRAN,y3,3,range 2.5 3.5,,pass
+221,TRAN,y4,4,range 3.5 4.5,,pass
+221,TRAN,y5,4,range 3.5 4.5,,pass
+221,TRAN,Pavg,3.277e-3,,,
+221,TRAN,E_comp,57.35e-12,,,
+221,TRAN,arr_x,1.109e-9,,,
+221,TRAN,arr_y,536.7e-12,,,
+221,TRAN,arr_z,718.4e-12,,,
+Parameters: mc_iteration=222,,,,,,
+222,TRAN,/V1/MINUS,,,,
+222,TRAN,/V1/PLUS,,,,
+222,TRAN,x1,5,range 4.5 5.5,,pass
+222,TRAN,x2,5,range 4.5 5.5,,pass
+222,TRAN,x3,7,range 6.5 7.5,,pass
+222,TRAN,x4,7,range 6.5 7.5,,pass
+222,TRAN,x5,7,range 6.5 7.5,,pass
+222,TRAN,y1,32.09e-6,range -0.5 0.5,,pass
+222,TRAN,y2,5,range 4.5 5.5,,pass
+222,TRAN,y3,3,range 2.5 3.5,,pass
+222,TRAN,y4,4,range 3.5 4.5,,pass
+222,TRAN,y5,4,range 3.5 4.5,,pass
+222,TRAN,Pavg,3.089e-3,,,
+222,TRAN,E_comp,54.06e-12,,,
+222,TRAN,arr_x,1.109e-9,,,
+222,TRAN,arr_y,525.4e-12,,,
+222,TRAN,arr_z,709e-12,,,
+Parameters: mc_iteration=223,,,,,,
+223,TRAN,/V1/MINUS,,,,
+223,TRAN,/V1/PLUS,,,,
+223,TRAN,x1,5,range 4.5 5.5,,pass
+223,TRAN,x2,5,range 4.5 5.5,,pass
+223,TRAN,x3,7,range 6.5 7.5,,pass
+223,TRAN,x4,7,range 6.5 7.5,,pass
+223,TRAN,x5,7,range 6.5 7.5,,pass
+223,TRAN,y1,19.91e-6,range -0.5 0.5,,pass
+223,TRAN,y2,5,range 4.5 5.5,,pass
+223,TRAN,y3,3,range 2.5 3.5,,pass
+223,TRAN,y4,4,range 3.5 4.5,,pass
+223,TRAN,y5,4,range 3.5 4.5,,pass
+223,TRAN,Pavg,3.155e-3,,,
+223,TRAN,E_comp,55.21e-12,,,
+223,TRAN,arr_x,1.052e-9,,,
+223,TRAN,arr_y,509e-12,,,
+223,TRAN,arr_z,686.6e-12,,,
+Parameters: mc_iteration=224,,,,,,
+224,TRAN,/V1/MINUS,,,,
+224,TRAN,/V1/PLUS,,,,
+224,TRAN,x1,5,range 4.5 5.5,,pass
+224,TRAN,x2,5,range 4.5 5.5,,pass
+224,TRAN,x3,7,range 6.5 7.5,,pass
+224,TRAN,x4,7,range 6.5 7.5,,pass
+224,TRAN,x5,7,range 6.5 7.5,,pass
+224,TRAN,y1,21.84e-6,range -0.5 0.5,,pass
+224,TRAN,y2,5,range 4.5 5.5,,pass
+224,TRAN,y3,3,range 2.5 3.5,,pass
+224,TRAN,y4,4,range 3.5 4.5,,pass
+224,TRAN,y5,4,range 3.5 4.5,,pass
+224,TRAN,Pavg,3.034e-3,,,
+224,TRAN,E_comp,53.1e-12,,,
+224,TRAN,arr_x,1.132e-9,,,
+224,TRAN,arr_y,536.5e-12,,,
+224,TRAN,arr_z,720e-12,,,
+Parameters: mc_iteration=225,,,,,,
+225,TRAN,/V1/MINUS,,,,
+225,TRAN,/V1/PLUS,,,,
+225,TRAN,x1,5,range 4.5 5.5,,pass
+225,TRAN,x2,5,range 4.5 5.5,,pass
+225,TRAN,x3,7,range 6.5 7.5,,pass
+225,TRAN,x4,7,range 6.5 7.5,,pass
+225,TRAN,x5,7,range 6.5 7.5,,pass
+225,TRAN,y1,29.81e-6,range -0.5 0.5,,pass
+225,TRAN,y2,5,range 4.5 5.5,,pass
+225,TRAN,y3,3,range 2.5 3.5,,pass
+225,TRAN,y4,4,range 3.5 4.5,,pass
+225,TRAN,y5,4,range 3.5 4.5,,pass
+225,TRAN,Pavg,2.935e-3,,,
+225,TRAN,E_comp,51.36e-12,,,
+225,TRAN,arr_x,1.211e-9,,,
+225,TRAN,arr_y,555.3e-12,,,
+225,TRAN,arr_z,743.1e-12,,,
+Parameters: mc_iteration=226,,,,,,
+226,TRAN,/V1/MINUS,,,,
+226,TRAN,/V1/PLUS,,,,
+226,TRAN,x1,5,range 4.5 5.5,,pass
+226,TRAN,x2,5,range 4.5 5.5,,pass
+226,TRAN,x3,7,range 6.5 7.5,,pass
+226,TRAN,x4,7,range 6.5 7.5,,pass
+226,TRAN,x5,7,range 6.5 7.5,,pass
+226,TRAN,y1,20.63e-6,range -0.5 0.5,,pass
+226,TRAN,y2,5,range 4.5 5.5,,pass
+226,TRAN,y3,3,range 2.5 3.5,,pass
+226,TRAN,y4,4,range 3.5 4.5,,pass
+226,TRAN,y5,4,range 3.5 4.5,,pass
+226,TRAN,Pavg,3.123e-3,,,
+226,TRAN,E_comp,54.65e-12,,,
+226,TRAN,arr_x,1.117e-9,,,
+226,TRAN,arr_y,525.3e-12,,,
+226,TRAN,arr_z,705.1e-12,,,
+Parameters: mc_iteration=227,,,,,,
+227,TRAN,/V1/MINUS,,,,
+227,TRAN,/V1/PLUS,,,,
+227,TRAN,x1,5,range 4.5 5.5,,pass
+227,TRAN,x2,5,range 4.5 5.5,,pass
+227,TRAN,x3,7,range 6.5 7.5,,pass
+227,TRAN,x4,7,range 6.5 7.5,,pass
+227,TRAN,x5,7,range 6.5 7.5,,pass
+227,TRAN,y1,20.88e-6,range -0.5 0.5,,pass
+227,TRAN,y2,5,range 4.5 5.5,,pass
+227,TRAN,y3,3,range 2.5 3.5,,pass
+227,TRAN,y4,4,range 3.5 4.5,,pass
+227,TRAN,y5,4,range 3.5 4.5,,pass
+227,TRAN,Pavg,3.256e-3,,,
+227,TRAN,E_comp,56.98e-12,,,
+227,TRAN,arr_x,1.183e-9,,,
+227,TRAN,arr_y,553.4e-12,,,
+227,TRAN,arr_z,743.4e-12,,,
+Parameters: mc_iteration=228,,,,,,
+228,TRAN,/V1/MINUS,,,,
+228,TRAN,/V1/PLUS,,,,
+228,TRAN,x1,5,range 4.5 5.5,,pass
+228,TRAN,x2,5,range 4.5 5.5,,pass
+228,TRAN,x3,7,range 6.5 7.5,,pass
+228,TRAN,x4,7,range 6.5 7.5,,pass
+228,TRAN,x5,7,range 6.5 7.5,,pass
+228,TRAN,y1,26.18e-6,range -0.5 0.5,,pass
+228,TRAN,y2,5,range 4.5 5.5,,pass
+228,TRAN,y3,3,range 2.5 3.5,,pass
+228,TRAN,y4,4,range 3.5 4.5,,pass
+228,TRAN,y5,4,range 3.5 4.5,,pass
+228,TRAN,Pavg,3.009e-3,,,
+228,TRAN,E_comp,52.66e-12,,,
+228,TRAN,arr_x,1.122e-9,,,
+228,TRAN,arr_y,537.8e-12,,,
+228,TRAN,arr_z,730.5e-12,,,
+Parameters: mc_iteration=229,,,,,,
+229,TRAN,/V1/MINUS,,,,
+229,TRAN,/V1/PLUS,,,,
+229,TRAN,x1,5,range 4.5 5.5,,pass
+229,TRAN,x2,5,range 4.5 5.5,,pass
+229,TRAN,x3,7,range 6.5 7.5,,pass
+229,TRAN,x4,7,range 6.5 7.5,,pass
+229,TRAN,x5,7,range 6.5 7.5,,pass
+229,TRAN,y1,17.98e-6,range -0.5 0.5,,pass
+229,TRAN,y2,5,range 4.5 5.5,,pass
+229,TRAN,y3,3,range 2.5 3.5,,pass
+229,TRAN,y4,4,range 3.5 4.5,,pass
+229,TRAN,y5,4,range 3.5 4.5,,pass
+229,TRAN,Pavg,3.25e-3,,,
+229,TRAN,E_comp,56.87e-12,,,
+229,TRAN,arr_x,1.07e-9,,,
+229,TRAN,arr_y,513.1e-12,,,
+229,TRAN,arr_z,685.3e-12,,,
+Parameters: mc_iteration=230,,,,,,
+230,TRAN,/V1/MINUS,,,,
+230,TRAN,/V1/PLUS,,,,
+230,TRAN,x1,5,range 4.5 5.5,,pass
+230,TRAN,x2,5,range 4.5 5.5,,pass
+230,TRAN,x3,7,range 6.5 7.5,,pass
+230,TRAN,x4,7,range 6.5 7.5,,pass
+230,TRAN,x5,7,range 6.5 7.5,,pass
+230,TRAN,y1,19.95e-6,range -0.5 0.5,,pass
+230,TRAN,y2,5,range 4.5 5.5,,pass
+230,TRAN,y3,3,range 2.5 3.5,,pass
+230,TRAN,y4,4,range 3.5 4.5,,pass
+230,TRAN,y5,4,range 3.5 4.5,,pass
+230,TRAN,Pavg,3.142e-3,,,
+230,TRAN,E_comp,54.99e-12,,,
+230,TRAN,arr_x,1.036e-9,,,
+230,TRAN,arr_y,501.9e-12,,,
+230,TRAN,arr_z,676.2e-12,,,
+Parameters: mc_iteration=231,,,,,,
+231,TRAN,/V1/MINUS,,,,
+231,TRAN,/V1/PLUS,,,,
+231,TRAN,x1,5,range 4.5 5.5,,pass
+231,TRAN,x2,5,range 4.5 5.5,,pass
+231,TRAN,x3,7,range 6.5 7.5,,pass
+231,TRAN,x4,7,range 6.5 7.5,,pass
+231,TRAN,x5,7,range 6.5 7.5,,pass
+231,TRAN,y1,24.07e-6,range -0.5 0.5,,pass
+231,TRAN,y2,5,range 4.5 5.5,,pass
+231,TRAN,y3,3,range 2.5 3.5,,pass
+231,TRAN,y4,4,range 3.5 4.5,,pass
+231,TRAN,y5,4,range 3.5 4.5,,pass
+231,TRAN,Pavg,3.078e-3,,,
+231,TRAN,E_comp,53.86e-12,,,
+231,TRAN,arr_x,1.146e-9,,,
+231,TRAN,arr_y,550.2e-12,,,
+231,TRAN,arr_z,740.9e-12,,,
+Parameters: mc_iteration=232,,,,,,
+232,TRAN,/V1/MINUS,,,,
+232,TRAN,/V1/PLUS,,,,
+232,TRAN,x1,5,range 4.5 5.5,,pass
+232,TRAN,x2,5,range 4.5 5.5,,pass
+232,TRAN,x3,7,range 6.5 7.5,,pass
+232,TRAN,x4,7,range 6.5 7.5,,pass
+232,TRAN,x5,7,range 6.5 7.5,,pass
+232,TRAN,y1,17.78e-6,range -0.5 0.5,,pass
+232,TRAN,y2,5,range 4.5 5.5,,pass
+232,TRAN,y3,3,range 2.5 3.5,,pass
+232,TRAN,y4,4,range 3.5 4.5,,pass
+232,TRAN,y5,4,range 3.5 4.5,,pass
+232,TRAN,Pavg,2.909e-3,,,
+232,TRAN,E_comp,50.91e-12,,,
+232,TRAN,arr_x,1.038e-9,,,
+232,TRAN,arr_y,507e-12,,,
+232,TRAN,arr_z,682.9e-12,,,
+Parameters: mc_iteration=233,,,,,,
+233,TRAN,/V1/MINUS,,,,
+233,TRAN,/V1/PLUS,,,,
+233,TRAN,x1,5,range 4.5 5.5,,pass
+233,TRAN,x2,5,range 4.5 5.5,,pass
+233,TRAN,x3,7,range 6.5 7.5,,pass
+233,TRAN,x4,7,range 6.5 7.5,,pass
+233,TRAN,x5,7,range 6.5 7.5,,pass
+233,TRAN,y1,22.54e-6,range -0.5 0.5,,pass
+233,TRAN,y2,5,range 4.5 5.5,,pass
+233,TRAN,y3,3,range 2.5 3.5,,pass
+233,TRAN,y4,4,range 3.5 4.5,,pass
+233,TRAN,y5,4,range 3.5 4.5,,pass
+233,TRAN,Pavg,2.829e-3,,,
+233,TRAN,E_comp,49.5e-12,,,
+233,TRAN,arr_x,1.151e-9,,,
+233,TRAN,arr_y,539.8e-12,,,
+233,TRAN,arr_z,726.2e-12,,,
+Parameters: mc_iteration=234,,,,,,
+234,TRAN,/V1/MINUS,,,,
+234,TRAN,/V1/PLUS,,,,
+234,TRAN,x1,5,range 4.5 5.5,,pass
+234,TRAN,x2,5,range 4.5 5.5,,pass
+234,TRAN,x3,7,range 6.5 7.5,,pass
+234,TRAN,x4,7,range 6.5 7.5,,pass
+234,TRAN,x5,7,range 6.5 7.5,,pass
+234,TRAN,y1,15.93e-6,range -0.5 0.5,,pass
+234,TRAN,y2,5,range 4.5 5.5,,pass
+234,TRAN,y3,3,range 2.5 3.5,,pass
+234,TRAN,y4,4,range 3.5 4.5,,pass
+234,TRAN,y5,4,range 3.5 4.5,,pass
+234,TRAN,Pavg,2.85e-3,,,
+234,TRAN,E_comp,49.87e-12,,,
+234,TRAN,arr_x,1.079e-9,,,
+234,TRAN,arr_y,493.2e-12,,,
+234,TRAN,arr_z,660.1e-12,,,
+Parameters: mc_iteration=235,,,,,,
+235,TRAN,/V1/MINUS,,,,
+235,TRAN,/V1/PLUS,,,,
+235,TRAN,x1,5,range 4.5 5.5,,pass
+235,TRAN,x2,5,range 4.5 5.5,,pass
+235,TRAN,x3,7,range 6.5 7.5,,pass
+235,TRAN,x4,7,range 6.5 7.5,,pass
+235,TRAN,x5,7,range 6.5 7.5,,pass
+235,TRAN,y1,23.31e-6,range -0.5 0.5,,pass
+235,TRAN,y2,5,range 4.5 5.5,,pass
+235,TRAN,y3,3,range 2.5 3.5,,pass
+235,TRAN,y4,4,range 3.5 4.5,,pass
+235,TRAN,y5,4,range 3.5 4.5,,pass
+235,TRAN,Pavg,3.122e-3,,,
+235,TRAN,E_comp,54.64e-12,,,
+235,TRAN,arr_x,1.158e-9,,,
+235,TRAN,arr_y,538.3e-12,,,
+235,TRAN,arr_z,725e-12,,,
+Parameters: mc_iteration=236,,,,,,
+236,TRAN,/V1/MINUS,,,,
+236,TRAN,/V1/PLUS,,,,
+236,TRAN,x1,5,range 4.5 5.5,,pass
+236,TRAN,x2,5,range 4.5 5.5,,pass
+236,TRAN,x3,7,range 6.5 7.5,,pass
+236,TRAN,x4,7,range 6.5 7.5,,pass
+236,TRAN,x5,7,range 6.5 7.5,,pass
+236,TRAN,y1,19.19e-6,range -0.5 0.5,,pass
+236,TRAN,y2,5,range 4.5 5.5,,pass
+236,TRAN,y3,3,range 2.5 3.5,,pass
+236,TRAN,y4,4,range 3.5 4.5,,pass
+236,TRAN,y5,4,range 3.5 4.5,,pass
+236,TRAN,Pavg,3.253e-3,,,
+236,TRAN,E_comp,56.93e-12,,,
+236,TRAN,arr_x,1.049e-9,,,
+236,TRAN,arr_y,508e-12,,,
+236,TRAN,arr_z,684.1e-12,,,
+Parameters: mc_iteration=237,,,,,,
+237,TRAN,/V1/MINUS,,,,
+237,TRAN,/V1/PLUS,,,,
+237,TRAN,x1,5,range 4.5 5.5,,pass
+237,TRAN,x2,5,range 4.5 5.5,,pass
+237,TRAN,x3,7,range 6.5 7.5,,pass
+237,TRAN,x4,7,range 6.5 7.5,,pass
+237,TRAN,x5,7,range 6.5 7.5,,pass
+237,TRAN,y1,24.59e-6,range -0.5 0.5,,pass
+237,TRAN,y2,5,range 4.5 5.5,,pass
+237,TRAN,y3,3,range 2.5 3.5,,pass
+237,TRAN,y4,4,range 3.5 4.5,,pass
+237,TRAN,y5,4,range 3.5 4.5,,pass
+237,TRAN,Pavg,3.017e-3,,,
+237,TRAN,E_comp,52.79e-12,,,
+237,TRAN,arr_x,1.088e-9,,,
+237,TRAN,arr_y,519.3e-12,,,
+237,TRAN,arr_z,699.2e-12,,,
+Parameters: mc_iteration=238,,,,,,
+238,TRAN,/V1/MINUS,,,,
+238,TRAN,/V1/PLUS,,,,
+238,TRAN,x1,5,range 4.5 5.5,,pass
+238,TRAN,x2,5,range 4.5 5.5,,pass
+238,TRAN,x3,7,range 6.5 7.5,,pass
+238,TRAN,x4,7,range 6.5 7.5,,pass
+238,TRAN,x5,7,range 6.5 7.5,,pass
+238,TRAN,y1,23.4e-6,range -0.5 0.5,,pass
+238,TRAN,y2,5,range 4.5 5.5,,pass
+238,TRAN,y3,3,range 2.5 3.5,,pass
+238,TRAN,y4,4,range 3.5 4.5,,pass
+238,TRAN,y5,4,range 3.5 4.5,,pass
+238,TRAN,Pavg,3.276e-3,,,
+238,TRAN,E_comp,57.33e-12,,,
+238,TRAN,arr_x,1.001e-9,,,
+238,TRAN,arr_y,480.1e-12,,,
+238,TRAN,arr_z,650.6e-12,,,
+Parameters: mc_iteration=239,,,,,,
+239,TRAN,/V1/MINUS,,,,
+239,TRAN,/V1/PLUS,,,,
+239,TRAN,x1,5,range 4.5 5.5,,pass
+239,TRAN,x2,5,range 4.5 5.5,,pass
+239,TRAN,x3,7,range 6.5 7.5,,pass
+239,TRAN,x4,7,range 6.5 7.5,,pass
+239,TRAN,x5,7,range 6.5 7.5,,pass
+239,TRAN,y1,22.52e-6,range -0.5 0.5,,pass
+239,TRAN,y2,5,range 4.5 5.5,,pass
+239,TRAN,y3,3,range 2.5 3.5,,pass
+239,TRAN,y4,4,range 3.5 4.5,,pass
+239,TRAN,y5,4,range 3.5 4.5,,pass
+239,TRAN,Pavg,3.013e-3,,,
+239,TRAN,E_comp,52.73e-12,,,
+239,TRAN,arr_x,1.197e-9,,,
+239,TRAN,arr_y,563.9e-12,,,
+239,TRAN,arr_z,755.2e-12,,,
+Parameters: mc_iteration=240,,,,,,
+240,TRAN,/V1/MINUS,,,,
+240,TRAN,/V1/PLUS,,,,
+240,TRAN,x1,5,range 4.5 5.5,,pass
+240,TRAN,x2,5,range 4.5 5.5,,pass
+240,TRAN,x3,7,range 6.5 7.5,,pass
+240,TRAN,x4,7,range 6.5 7.5,,pass
+240,TRAN,x5,7,range 6.5 7.5,,pass
+240,TRAN,y1,26.86e-6,range -0.5 0.5,,pass
+240,TRAN,y2,5,range 4.5 5.5,,pass
+240,TRAN,y3,3,range 2.5 3.5,,pass
+240,TRAN,y4,4,range 3.5 4.5,,pass
+240,TRAN,y5,4,range 3.5 4.5,,pass
+240,TRAN,Pavg,3.166e-3,,,
+240,TRAN,E_comp,55.41e-12,,,
+240,TRAN,arr_x,1.26e-9,,,
+240,TRAN,arr_y,601.2e-12,,,
+240,TRAN,arr_z,803.7e-12,,,
+Parameters: mc_iteration=241,,,,,,
+241,TRAN,/V1/MINUS,,,,
+241,TRAN,/V1/PLUS,,,,
+241,TRAN,x1,5,range 4.5 5.5,,pass
+241,TRAN,x2,5,range 4.5 5.5,,pass
+241,TRAN,x3,7,range 6.5 7.5,,pass
+241,TRAN,x4,7,range 6.5 7.5,,pass
+241,TRAN,x5,7,range 6.5 7.5,,pass
+241,TRAN,y1,15.9e-6,range -0.5 0.5,,pass
+241,TRAN,y2,5,range 4.5 5.5,,pass
+241,TRAN,y3,3,range 2.5 3.5,,pass
+241,TRAN,y4,4,range 3.5 4.5,,pass
+241,TRAN,y5,4,range 3.5 4.5,,pass
+241,TRAN,Pavg,2.946e-3,,,
+241,TRAN,E_comp,51.55e-12,,,
+241,TRAN,arr_x,1.063e-9,,,
+241,TRAN,arr_y,508.9e-12,,,
+241,TRAN,arr_z,683.8e-12,,,
+Parameters: mc_iteration=242,,,,,,
+242,TRAN,/V1/MINUS,,,,
+242,TRAN,/V1/PLUS,,,,
+242,TRAN,x1,5,range 4.5 5.5,,pass
+242,TRAN,x2,5,range 4.5 5.5,,pass
+242,TRAN,x3,7,range 6.5 7.5,,pass
+242,TRAN,x4,7,range 6.5 7.5,,pass
+242,TRAN,x5,7,range 6.5 7.5,,pass
+242,TRAN,y1,25.61e-6,range -0.5 0.5,,pass
+242,TRAN,y2,5,range 4.5 5.5,,pass
+242,TRAN,y3,3,range 2.5 3.5,,pass
+242,TRAN,y4,4,range 3.5 4.5,,pass
+242,TRAN,y5,4,range 3.5 4.5,,pass
+242,TRAN,Pavg,3.324e-3,,,
+242,TRAN,E_comp,58.16e-12,,,
+242,TRAN,arr_x,1.193e-9,,,
+242,TRAN,arr_y,572.7e-12,,,
+242,TRAN,arr_z,776.6e-12,,,
+Parameters: mc_iteration=243,,,,,,
+243,TRAN,/V1/MINUS,,,,
+243,TRAN,/V1/PLUS,,,,
+243,TRAN,x1,5,range 4.5 5.5,,pass
+243,TRAN,x2,5,range 4.5 5.5,,pass
+243,TRAN,x3,7,range 6.5 7.5,,pass
+243,TRAN,x4,7,range 6.5 7.5,,pass
+243,TRAN,x5,7,range 6.5 7.5,,pass
+243,TRAN,y1,19.71e-6,range -0.5 0.5,,pass
+243,TRAN,y2,5,range 4.5 5.5,,pass
+243,TRAN,y3,3,range 2.5 3.5,,pass
+243,TRAN,y4,4,range 3.5 4.5,,pass
+243,TRAN,y5,4,range 3.5 4.5,,pass
+243,TRAN,Pavg,3.109e-3,,,
+243,TRAN,E_comp,54.41e-12,,,
+243,TRAN,arr_x,1.156e-9,,,
+243,TRAN,arr_y,550.5e-12,,,
+243,TRAN,arr_z,739.6e-12,,,
+Parameters: mc_iteration=244,,,,,,
+244,TRAN,/V1/MINUS,,,,
+244,TRAN,/V1/PLUS,,,,
+244,TRAN,x1,5,range 4.5 5.5,,pass
+244,TRAN,x2,5,range 4.5 5.5,,pass
+244,TRAN,x3,7,range 6.5 7.5,,pass
+244,TRAN,x4,7,range 6.5 7.5,,pass
+244,TRAN,x5,7,range 6.5 7.5,,pass
+244,TRAN,y1,31.78e-6,range -0.5 0.5,,pass
+244,TRAN,y2,5,range 4.5 5.5,,pass
+244,TRAN,y3,3,range 2.5 3.5,,pass
+244,TRAN,y4,4,range 3.5 4.5,,pass
+244,TRAN,y5,4,range 3.5 4.5,,pass
+244,TRAN,Pavg,3.188e-3,,,
+244,TRAN,E_comp,55.78e-12,,,
+244,TRAN,arr_x,1.173e-9,,,
+244,TRAN,arr_y,558.2e-12,,,
+244,TRAN,arr_z,750.1e-12,,,
+Parameters: mc_iteration=245,,,,,,
+245,TRAN,/V1/MINUS,,,,
+245,TRAN,/V1/PLUS,,,,
+245,TRAN,x1,5,range 4.5 5.5,,pass
+245,TRAN,x2,5,range 4.5 5.5,,pass
+245,TRAN,x3,7,range 6.5 7.5,,pass
+245,TRAN,x4,7,range 6.5 7.5,,pass
+245,TRAN,x5,7,range 6.5 7.5,,pass
+245,TRAN,y1,24.14e-6,range -0.5 0.5,,pass
+245,TRAN,y2,5,range 4.5 5.5,,pass
+245,TRAN,y3,3,range 2.5 3.5,,pass
+245,TRAN,y4,4,range 3.5 4.5,,pass
+245,TRAN,y5,4,range 3.5 4.5,,pass
+245,TRAN,Pavg,2.97e-3,,,
+245,TRAN,E_comp,51.97e-12,,,
+245,TRAN,arr_x,1.158e-9,,,
+245,TRAN,arr_y,555.8e-12,,,
+245,TRAN,arr_z,744.7e-12,,,
+Parameters: mc_iteration=246,,,,,,
+246,TRAN,/V1/MINUS,,,,
+246,TRAN,/V1/PLUS,,,,
+246,TRAN,x1,5,range 4.5 5.5,,pass
+246,TRAN,x2,5,range 4.5 5.5,,pass
+246,TRAN,x3,7,range 6.5 7.5,,pass
+246,TRAN,x4,7,range 6.5 7.5,,pass
+246,TRAN,x5,7,range 6.5 7.5,,pass
+246,TRAN,y1,15e-6,range -0.5 0.5,,pass
+246,TRAN,y2,5,range 4.5 5.5,,pass
+246,TRAN,y3,3,range 2.5 3.5,,pass
+246,TRAN,y4,4,range 3.5 4.5,,pass
+246,TRAN,y5,4,range 3.5 4.5,,pass
+246,TRAN,Pavg,2.614e-3,,,
+246,TRAN,E_comp,45.75e-12,,,
+246,TRAN,arr_x,992.3e-12,,,
+246,TRAN,arr_y,470.4e-12,,,
+246,TRAN,arr_z,640.3e-12,,,
+Parameters: mc_iteration=247,,,,,,
+247,TRAN,/V1/MINUS,,,,
+247,TRAN,/V1/PLUS,,,,
+247,TRAN,x1,5,range 4.5 5.5,,pass
+247,TRAN,x2,5,range 4.5 5.5,,pass
+247,TRAN,x3,7,range 6.5 7.5,,pass
+247,TRAN,x4,7,range 6.5 7.5,,pass
+247,TRAN,x5,7,range 6.5 7.5,,pass
+247,TRAN,y1,22.83e-6,range -0.5 0.5,,pass
+247,TRAN,y2,5,range 4.5 5.5,,pass
+247,TRAN,y3,3,range 2.5 3.5,,pass
+247,TRAN,y4,4,range 3.5 4.5,,pass
+247,TRAN,y5,4,range 3.5 4.5,,pass
+247,TRAN,Pavg,3.225e-3,,,
+247,TRAN,E_comp,56.44e-12,,,
+247,TRAN,arr_x,1.164e-9,,,
+247,TRAN,arr_y,558.1e-12,,,
+247,TRAN,arr_z,746.6e-12,,,
+Parameters: mc_iteration=248,,,,,,
+248,TRAN,/V1/MINUS,,,,
+248,TRAN,/V1/PLUS,,,,
+248,TRAN,x1,5,range 4.5 5.5,,pass
+248,TRAN,x2,5,range 4.5 5.5,,pass
+248,TRAN,x3,7,range 6.5 7.5,,pass
+248,TRAN,x4,7,range 6.5 7.5,,pass
+248,TRAN,x5,7,range 6.5 7.5,,pass
+248,TRAN,y1,27.76e-6,range -0.5 0.5,,pass
+248,TRAN,y2,5,range 4.5 5.5,,pass
+248,TRAN,y3,3,range 2.5 3.5,,pass
+248,TRAN,y4,4,range 3.5 4.5,,pass
+248,TRAN,y5,4,range 3.5 4.5,,pass
+248,TRAN,Pavg,3.085e-3,,,
+248,TRAN,E_comp,53.99e-12,,,
+248,TRAN,arr_x,1.211e-9,,,
+248,TRAN,arr_y,564.6e-12,,,
+248,TRAN,arr_z,758.5e-12,,,
+Parameters: mc_iteration=249,,,,,,
+249,TRAN,/V1/MINUS,,,,
+249,TRAN,/V1/PLUS,,,,
+249,TRAN,x1,5,range 4.5 5.5,,pass
+249,TRAN,x2,5,range 4.5 5.5,,pass
+249,TRAN,x3,7,range 6.5 7.5,,pass
+249,TRAN,x4,7,range 6.5 7.5,,pass
+249,TRAN,x5,7,range 6.5 7.5,,pass
+249,TRAN,y1,22.07e-6,range -0.5 0.5,,pass
+249,TRAN,y2,5,range 4.5 5.5,,pass
+249,TRAN,y3,3,range 2.5 3.5,,pass
+249,TRAN,y4,4,range 3.5 4.5,,pass
+249,TRAN,y5,4,range 3.5 4.5,,pass
+249,TRAN,Pavg,3.269e-3,,,
+249,TRAN,E_comp,57.2e-12,,,
+249,TRAN,arr_x,1.148e-9,,,
+249,TRAN,arr_y,525.2e-12,,,
+249,TRAN,arr_z,696.2e-12,,,
+Parameters: mc_iteration=250,,,,,,
+250,TRAN,/V1/MINUS,,,,
+250,TRAN,/V1/PLUS,,,,
+250,TRAN,x1,5,range 4.5 5.5,,pass
+250,TRAN,x2,5,range 4.5 5.5,,pass
+250,TRAN,x3,7,range 6.5 7.5,,pass
+250,TRAN,x4,7,range 6.5 7.5,,pass
+250,TRAN,x5,7,range 6.5 7.5,,pass
+250,TRAN,y1,23.95e-6,range -0.5 0.5,,pass
+250,TRAN,y2,5,range 4.5 5.5,,pass
+250,TRAN,y3,3,range 2.5 3.5,,pass
+250,TRAN,y4,4,range 3.5 4.5,,pass
+250,TRAN,y5,4,range 3.5 4.5,,pass
+250,TRAN,Pavg,3.171e-3,,,
+250,TRAN,E_comp,55.49e-12,,,
+250,TRAN,arr_x,1.178e-9,,,
+250,TRAN,arr_y,559.2e-12,,,
+250,TRAN,arr_z,750.2e-12,,,
+Parameters: mc_iteration=251,,,,,,
+251,TRAN,/V1/MINUS,,,,
+251,TRAN,/V1/PLUS,,,,
+251,TRAN,x1,5,range 4.5 5.5,,pass
+251,TRAN,x2,5,range 4.5 5.5,,pass
+251,TRAN,x3,7,range 6.5 7.5,,pass
+251,TRAN,x4,7,range 6.5 7.5,,pass
+251,TRAN,x5,7,range 6.5 7.5,,pass
+251,TRAN,y1,12.93e-6,range -0.5 0.5,,pass
+251,TRAN,y2,5,range 4.5 5.5,,pass
+251,TRAN,y3,3,range 2.5 3.5,,pass
+251,TRAN,y4,4,range 3.5 4.5,,pass
+251,TRAN,y5,4,range 3.5 4.5,,pass
+251,TRAN,Pavg,2.861e-3,,,
+251,TRAN,E_comp,50.08e-12,,,
+251,TRAN,arr_x,1.056e-9,,,
+251,TRAN,arr_y,500.6e-12,,,
+251,TRAN,arr_z,675.3e-12,,,
+Parameters: mc_iteration=252,,,,,,
+252,TRAN,/V1/MINUS,,,,
+252,TRAN,/V1/PLUS,,,,
+252,TRAN,x1,5,range 4.5 5.5,,pass
+252,TRAN,x2,5,range 4.5 5.5,,pass
+252,TRAN,x3,7,range 6.5 7.5,,pass
+252,TRAN,x4,7,range 6.5 7.5,,pass
+252,TRAN,x5,7,range 6.5 7.5,,pass
+252,TRAN,y1,26.37e-6,range -0.5 0.5,,pass
+252,TRAN,y2,5,range 4.5 5.5,,pass
+252,TRAN,y3,3,range 2.5 3.5,,pass
+252,TRAN,y4,4,range 3.5 4.5,,pass
+252,TRAN,y5,4,range 3.5 4.5,,pass
+252,TRAN,Pavg,3.132e-3,,,
+252,TRAN,E_comp,54.81e-12,,,
+252,TRAN,arr_x,1.19e-9,,,
+252,TRAN,arr_y,561.4e-12,,,
+252,TRAN,arr_z,752.8e-12,,,
+Parameters: mc_iteration=253,,,,,,
+253,TRAN,/V1/MINUS,,,,
+253,TRAN,/V1/PLUS,,,,
+253,TRAN,x1,5,range 4.5 5.5,,pass
+253,TRAN,x2,5,range 4.5 5.5,,pass
+253,TRAN,x3,7,range 6.5 7.5,,pass
+253,TRAN,x4,7,range 6.5 7.5,,pass
+253,TRAN,x5,7,range 6.5 7.5,,pass
+253,TRAN,y1,17.17e-6,range -0.5 0.5,,pass
+253,TRAN,y2,5,range 4.5 5.5,,pass
+253,TRAN,y3,3,range 2.5 3.5,,pass
+253,TRAN,y4,4,range 3.5 4.5,,pass
+253,TRAN,y5,4,range 3.5 4.5,,pass
+253,TRAN,Pavg,3.113e-3,,,
+253,TRAN,E_comp,54.48e-12,,,
+253,TRAN,arr_x,1.029e-9,,,
+253,TRAN,arr_y,493.4e-12,,,
+253,TRAN,arr_z,667.5e-12,,,
+Parameters: mc_iteration=254,,,,,,
+254,TRAN,/V1/MINUS,,,,
+254,TRAN,/V1/PLUS,,,,
+254,TRAN,x1,5,range 4.5 5.5,,pass
+254,TRAN,x2,5,range 4.5 5.5,,pass
+254,TRAN,x3,7,range 6.5 7.5,,pass
+254,TRAN,x4,7,range 6.5 7.5,,pass
+254,TRAN,x5,7,range 6.5 7.5,,pass
+254,TRAN,y1,16.39e-6,range -0.5 0.5,,pass
+254,TRAN,y2,5,range 4.5 5.5,,pass
+254,TRAN,y3,3,range 2.5 3.5,,pass
+254,TRAN,y4,4,range 3.5 4.5,,pass
+254,TRAN,y5,4,range 3.5 4.5,,pass
+254,TRAN,Pavg,3.095e-3,,,
+254,TRAN,E_comp,54.16e-12,,,
+254,TRAN,arr_x,1.092e-9,,,
+254,TRAN,arr_y,520.3e-12,,,
+254,TRAN,arr_z,696.6e-12,,,
+Parameters: mc_iteration=255,,,,,,
+255,TRAN,/V1/MINUS,,,,
+255,TRAN,/V1/PLUS,,,,
+255,TRAN,x1,5,range 4.5 5.5,,pass
+255,TRAN,x2,5,range 4.5 5.5,,pass
+255,TRAN,x3,7,range 6.5 7.5,,pass
+255,TRAN,x4,7,range 6.5 7.5,,pass
+255,TRAN,x5,7,range 6.5 7.5,,pass
+255,TRAN,y1,22.71e-6,range -0.5 0.5,,pass
+255,TRAN,y2,5,range 4.5 5.5,,pass
+255,TRAN,y3,3,range 2.5 3.5,,pass
+255,TRAN,y4,4,range 3.5 4.5,,pass
+255,TRAN,y5,4,range 3.5 4.5,,pass
+255,TRAN,Pavg,3.016e-3,,,
+255,TRAN,E_comp,52.77e-12,,,
+255,TRAN,arr_x,1.189e-9,,,
+255,TRAN,arr_y,568.4e-12,,,
+255,TRAN,arr_z,761.8e-12,,,
+Parameters: mc_iteration=256,,,,,,
+256,TRAN,/V1/MINUS,,,,
+256,TRAN,/V1/PLUS,,,,
+256,TRAN,x1,5,range 4.5 5.5,,pass
+256,TRAN,x2,5,range 4.5 5.5,,pass
+256,TRAN,x3,7,range 6.5 7.5,,pass
+256,TRAN,x4,7,range 6.5 7.5,,pass
+256,TRAN,x5,7,range 6.5 7.5,,pass
+256,TRAN,y1,18.46e-6,range -0.5 0.5,,pass
+256,TRAN,y2,5,range 4.5 5.5,,pass
+256,TRAN,y3,3,range 2.5 3.5,,pass
+256,TRAN,y4,4,range 3.5 4.5,,pass
+256,TRAN,y5,4,range 3.5 4.5,,pass
+256,TRAN,Pavg,3.133e-3,,,
+256,TRAN,E_comp,54.83e-12,,,
+256,TRAN,arr_x,1.11e-9,,,
+256,TRAN,arr_y,509.9e-12,,,
+256,TRAN,arr_z,673.3e-12,,,
+Parameters: mc_iteration=257,,,,,,
+257,TRAN,/V1/MINUS,,,,
+257,TRAN,/V1/PLUS,,,,
+257,TRAN,x1,5,range 4.5 5.5,,pass
+257,TRAN,x2,5,range 4.5 5.5,,pass
+257,TRAN,x3,7,range 6.5 7.5,,pass
+257,TRAN,x4,7,range 6.5 7.5,,pass
+257,TRAN,x5,7,range 6.5 7.5,,pass
+257,TRAN,y1,24.66e-6,range -0.5 0.5,,pass
+257,TRAN,y2,5,range 4.5 5.5,,pass
+257,TRAN,y3,3,range 2.5 3.5,,pass
+257,TRAN,y4,4,range 3.5 4.5,,pass
+257,TRAN,y5,4,range 3.5 4.5,,pass
+257,TRAN,Pavg,3.212e-3,,,
+257,TRAN,E_comp,56.22e-12,,,
+257,TRAN,arr_x,1.149e-9,,,
+257,TRAN,arr_y,541.2e-12,,,
+257,TRAN,arr_z,725.5e-12,,,
+Parameters: mc_iteration=258,,,,,,
+258,TRAN,/V1/MINUS,,,,
+258,TRAN,/V1/PLUS,,,,
+258,TRAN,x1,5,range 4.5 5.5,,pass
+258,TRAN,x2,5,range 4.5 5.5,,pass
+258,TRAN,x3,7,range 6.5 7.5,,pass
+258,TRAN,x4,7,range 6.5 7.5,,pass
+258,TRAN,x5,7,range 6.5 7.5,,pass
+258,TRAN,y1,22.7e-6,range -0.5 0.5,,pass
+258,TRAN,y2,5,range 4.5 5.5,,pass
+258,TRAN,y3,3,range 2.5 3.5,,pass
+258,TRAN,y4,4,range 3.5 4.5,,pass
+258,TRAN,y5,4,range 3.5 4.5,,pass
+258,TRAN,Pavg,3.183e-3,,,
+258,TRAN,E_comp,55.7e-12,,,
+258,TRAN,arr_x,1.143e-9,,,
+258,TRAN,arr_y,543.9e-12,,,
+258,TRAN,arr_z,730e-12,,,
+Parameters: mc_iteration=259,,,,,,
+259,TRAN,/V1/MINUS,,,,
+259,TRAN,/V1/PLUS,,,,
+259,TRAN,x1,5,range 4.5 5.5,,pass
+259,TRAN,x2,5,range 4.5 5.5,,pass
+259,TRAN,x3,7,range 6.5 7.5,,pass
+259,TRAN,x4,7,range 6.5 7.5,,pass
+259,TRAN,x5,7,range 6.5 7.5,,pass
+259,TRAN,y1,20.15e-6,range -0.5 0.5,,pass
+259,TRAN,y2,5,range 4.5 5.5,,pass
+259,TRAN,y3,3,range 2.5 3.5,,pass
+259,TRAN,y4,4,range 3.5 4.5,,pass
+259,TRAN,y5,4,range 3.5 4.5,,pass
+259,TRAN,Pavg,2.957e-3,,,
+259,TRAN,E_comp,51.75e-12,,,
+259,TRAN,arr_x,1.064e-9,,,
+259,TRAN,arr_y,508.5e-12,,,
+259,TRAN,arr_z,687.2e-12,,,
+Parameters: mc_iteration=260,,,,,,
+260,TRAN,/V1/MINUS,,,,
+260,TRAN,/V1/PLUS,,,,
+260,TRAN,x1,5,range 4.5 5.5,,pass
+260,TRAN,x2,5,range 4.5 5.5,,pass
+260,TRAN,x3,7,range 6.5 7.5,,pass
+260,TRAN,x4,7,range 6.5 7.5,,pass
+260,TRAN,x5,7,range 6.5 7.5,,pass
+260,TRAN,y1,20.01e-6,range -0.5 0.5,,pass
+260,TRAN,y2,5,range 4.5 5.5,,pass
+260,TRAN,y3,3,range 2.5 3.5,,pass
+260,TRAN,y4,4,range 3.5 4.5,,pass
+260,TRAN,y5,4,range 3.5 4.5,,pass
+260,TRAN,Pavg,3.165e-3,,,
+260,TRAN,E_comp,55.39e-12,,,
+260,TRAN,arr_x,1.153e-9,,,
+260,TRAN,arr_y,542e-12,,,
+260,TRAN,arr_z,725.9e-12,,,
+Parameters: mc_iteration=261,,,,,,
+261,TRAN,/V1/MINUS,,,,
+261,TRAN,/V1/PLUS,,,,
+261,TRAN,x1,5,range 4.5 5.5,,pass
+261,TRAN,x2,5,range 4.5 5.5,,pass
+261,TRAN,x3,7,range 6.5 7.5,,pass
+261,TRAN,x4,7,range 6.5 7.5,,pass
+261,TRAN,x5,7,range 6.5 7.5,,pass
+261,TRAN,y1,27.15e-6,range -0.5 0.5,,pass
+261,TRAN,y2,5,range 4.5 5.5,,pass
+261,TRAN,y3,3,range 2.5 3.5,,pass
+261,TRAN,y4,4,range 3.5 4.5,,pass
+261,TRAN,y5,4,range 3.5 4.5,,pass
+261,TRAN,Pavg,3.01e-3,,,
+261,TRAN,E_comp,52.68e-12,,,
+261,TRAN,arr_x,1.249e-9,,,
+261,TRAN,arr_y,589.5e-12,,,
+261,TRAN,arr_z,781.4e-12,,,
+Parameters: mc_iteration=262,,,,,,
+262,TRAN,/V1/MINUS,,,,
+262,TRAN,/V1/PLUS,,,,
+262,TRAN,x1,5,range 4.5 5.5,,pass
+262,TRAN,x2,5,range 4.5 5.5,,pass
+262,TRAN,x3,7,range 6.5 7.5,,pass
+262,TRAN,x4,7,range 6.5 7.5,,pass
+262,TRAN,x5,7,range 6.5 7.5,,pass
+262,TRAN,y1,16.26e-6,range -0.5 0.5,,pass
+262,TRAN,y2,5,range 4.5 5.5,,pass
+262,TRAN,y3,3,range 2.5 3.5,,pass
+262,TRAN,y4,4,range 3.5 4.5,,pass
+262,TRAN,y5,4,range 3.5 4.5,,pass
+262,TRAN,Pavg,2.909e-3,,,
+262,TRAN,E_comp,50.91e-12,,,
+262,TRAN,arr_x,1.088e-9,,,
+262,TRAN,arr_y,520.9e-12,,,
+262,TRAN,arr_z,700e-12,,,
+Parameters: mc_iteration=263,,,,,,
+263,TRAN,/V1/MINUS,,,,
+263,TRAN,/V1/PLUS,,,,
+263,TRAN,x1,5,range 4.5 5.5,,pass
+263,TRAN,x2,5,range 4.5 5.5,,pass
+263,TRAN,x3,7,range 6.5 7.5,,pass
+263,TRAN,x4,7,range 6.5 7.5,,pass
+263,TRAN,x5,7,range 6.5 7.5,,pass
+263,TRAN,y1,20.42e-6,range -0.5 0.5,,pass
+263,TRAN,y2,5,range 4.5 5.5,,pass
+263,TRAN,y3,3,range 2.5 3.5,,pass
+263,TRAN,y4,4,range 3.5 4.5,,pass
+263,TRAN,y5,4,range 3.5 4.5,,pass
+263,TRAN,Pavg,3.199e-3,,,
+263,TRAN,E_comp,55.99e-12,,,
+263,TRAN,arr_x,1.13e-9,,,
+263,TRAN,arr_y,550.2e-12,,,
+263,TRAN,arr_z,733.5e-12,,,
+Parameters: mc_iteration=264,,,,,,
+264,TRAN,/V1/MINUS,,,,
+264,TRAN,/V1/PLUS,,,,
+264,TRAN,x1,5,range 4.5 5.5,,pass
+264,TRAN,x2,5,range 4.5 5.5,,pass
+264,TRAN,x3,7,range 6.5 7.5,,pass
+264,TRAN,x4,7,range 6.5 7.5,,pass
+264,TRAN,x5,7,range 6.5 7.5,,pass
+264,TRAN,y1,21.98e-6,range -0.5 0.5,,pass
+264,TRAN,y2,5,range 4.5 5.5,,pass
+264,TRAN,y3,3,range 2.5 3.5,,pass
+264,TRAN,y4,4,range 3.5 4.5,,pass
+264,TRAN,y5,4,range 3.5 4.5,,pass
+264,TRAN,Pavg,3.189e-3,,,
+264,TRAN,E_comp,55.81e-12,,,
+264,TRAN,arr_x,1.137e-9,,,
+264,TRAN,arr_y,539.5e-12,,,
+264,TRAN,arr_z,721.8e-12,,,
+Parameters: mc_iteration=265,,,,,,
+265,TRAN,/V1/MINUS,,,,
+265,TRAN,/V1/PLUS,,,,
+265,TRAN,x1,5,range 4.5 5.5,,pass
+265,TRAN,x2,5,range 4.5 5.5,,pass
+265,TRAN,x3,7,range 6.5 7.5,,pass
+265,TRAN,x4,7,range 6.5 7.5,,pass
+265,TRAN,x5,7,range 6.5 7.5,,pass
+265,TRAN,y1,17.22e-6,range -0.5 0.5,,pass
+265,TRAN,y2,5,range 4.5 5.5,,pass
+265,TRAN,y3,3,range 2.5 3.5,,pass
+265,TRAN,y4,4,range 3.5 4.5,,pass
+265,TRAN,y5,4,range 3.5 4.5,,pass
+265,TRAN,Pavg,2.966e-3,,,
+265,TRAN,E_comp,51.9e-12,,,
+265,TRAN,arr_x,967.4e-12,,,
+265,TRAN,arr_y,467e-12,,,
+265,TRAN,arr_z,629.1e-12,,,
+Parameters: mc_iteration=266,,,,,,
+266,TRAN,/V1/MINUS,,,,
+266,TRAN,/V1/PLUS,,,,
+266,TRAN,x1,5,range 4.5 5.5,,pass
+266,TRAN,x2,5,range 4.5 5.5,,pass
+266,TRAN,x3,7,range 6.5 7.5,,pass
+266,TRAN,x4,7,range 6.5 7.5,,pass
+266,TRAN,x5,7,range 6.5 7.5,,pass
+266,TRAN,y1,25.07e-6,range -0.5 0.5,,pass
+266,TRAN,y2,5,range 4.5 5.5,,pass
+266,TRAN,y3,3,range 2.5 3.5,,pass
+266,TRAN,y4,4,range 3.5 4.5,,pass
+266,TRAN,y5,4,range 3.5 4.5,,pass
+266,TRAN,Pavg,3.009e-3,,,
+266,TRAN,E_comp,52.65e-12,,,
+266,TRAN,arr_x,1.078e-9,,,
+266,TRAN,arr_y,514e-12,,,
+266,TRAN,arr_z,694e-12,,,
+Parameters: mc_iteration=267,,,,,,
+267,TRAN,/V1/MINUS,,,,
+267,TRAN,/V1/PLUS,,,,
+267,TRAN,x1,5,range 4.5 5.5,,pass
+267,TRAN,x2,5,range 4.5 5.5,,pass
+267,TRAN,x3,7,range 6.5 7.5,,pass
+267,TRAN,x4,7,range 6.5 7.5,,pass
+267,TRAN,x5,7,range 6.5 7.5,,pass
+267,TRAN,y1,18.26e-6,range -0.5 0.5,,pass
+267,TRAN,y2,5,range 4.5 5.5,,pass
+267,TRAN,y3,3,range 2.5 3.5,,pass
+267,TRAN,y4,4,range 3.5 4.5,,pass
+267,TRAN,y5,4,range 3.5 4.5,,pass
+267,TRAN,Pavg,2.905e-3,,,
+267,TRAN,E_comp,50.84e-12,,,
+267,TRAN,arr_x,1.03e-9,,,
+267,TRAN,arr_y,490.5e-12,,,
+267,TRAN,arr_z,659.2e-12,,,
+Parameters: mc_iteration=268,,,,,,
+268,TRAN,/V1/MINUS,,,,
+268,TRAN,/V1/PLUS,,,,
+268,TRAN,x1,5,range 4.5 5.5,,pass
+268,TRAN,x2,5,range 4.5 5.5,,pass
+268,TRAN,x3,7,range 6.5 7.5,,pass
+268,TRAN,x4,7,range 6.5 7.5,,pass
+268,TRAN,x5,7,range 6.5 7.5,,pass
+268,TRAN,y1,22.87e-6,range -0.5 0.5,,pass
+268,TRAN,y2,5,range 4.5 5.5,,pass
+268,TRAN,y3,3,range 2.5 3.5,,pass
+268,TRAN,y4,4,range 3.5 4.5,,pass
+268,TRAN,y5,4,range 3.5 4.5,,pass
+268,TRAN,Pavg,3.257e-3,,,
+268,TRAN,E_comp,56.99e-12,,,
+268,TRAN,arr_x,1.153e-9,,,
+268,TRAN,arr_y,554e-12,,,
+268,TRAN,arr_z,743.5e-12,,,
+Parameters: mc_iteration=269,,,,,,
+269,TRAN,/V1/MINUS,,,,
+269,TRAN,/V1/PLUS,,,,
+269,TRAN,x1,5,range 4.5 5.5,,pass
+269,TRAN,x2,5,range 4.5 5.5,,pass
+269,TRAN,x3,7,range 6.5 7.5,,pass
+269,TRAN,x4,7,range 6.5 7.5,,pass
+269,TRAN,x5,7,range 6.5 7.5,,pass
+269,TRAN,y1,22.98e-6,range -0.5 0.5,,pass
+269,TRAN,y2,5,range 4.5 5.5,,pass
+269,TRAN,y3,3,range 2.5 3.5,,pass
+269,TRAN,y4,4,range 3.5 4.5,,pass
+269,TRAN,y5,4,range 3.5 4.5,,pass
+269,TRAN,Pavg,2.964e-3,,,
+269,TRAN,E_comp,51.88e-12,,,
+269,TRAN,arr_x,1.194e-9,,,
+269,TRAN,arr_y,557.6e-12,,,
+269,TRAN,arr_z,745.6e-12,,,
+Parameters: mc_iteration=270,,,,,,
+270,TRAN,/V1/MINUS,,,,
+270,TRAN,/V1/PLUS,,,,
+270,TRAN,x1,5,range 4.5 5.5,,pass
+270,TRAN,x2,5,range 4.5 5.5,,pass
+270,TRAN,x3,7,range 6.5 7.5,,pass
+270,TRAN,x4,7,range 6.5 7.5,,pass
+270,TRAN,x5,7,range 6.5 7.5,,pass
+270,TRAN,y1,26.3e-6,range -0.5 0.5,,pass
+270,TRAN,y2,5,range 4.5 5.5,,pass
+270,TRAN,y3,3,range 2.5 3.5,,pass
+270,TRAN,y4,4,range 3.5 4.5,,pass
+270,TRAN,y5,4,range 3.5 4.5,,pass
+270,TRAN,Pavg,3.262e-3,,,
+270,TRAN,E_comp,57.09e-12,,,
+270,TRAN,arr_x,1.224e-9,,,
+270,TRAN,arr_y,585.4e-12,,,
+270,TRAN,arr_z,787e-12,,,
+Parameters: mc_iteration=271,,,,,,
+271,TRAN,/V1/MINUS,,,,
+271,TRAN,/V1/PLUS,,,,
+271,TRAN,x1,5,range 4.5 5.5,,pass
+271,TRAN,x2,5,range 4.5 5.5,,pass
+271,TRAN,x3,7,range 6.5 7.5,,pass
+271,TRAN,x4,7,range 6.5 7.5,,pass
+271,TRAN,x5,7,range 6.5 7.5,,pass
+271,TRAN,y1,21.55e-6,range -0.5 0.5,,pass
+271,TRAN,y2,5,range 4.5 5.5,,pass
+271,TRAN,y3,3,range 2.5 3.5,,pass
+271,TRAN,y4,4,range 3.5 4.5,,pass
+271,TRAN,y5,4,range 3.5 4.5,,pass
+271,TRAN,Pavg,3.015e-3,,,
+271,TRAN,E_comp,52.77e-12,,,
+271,TRAN,arr_x,1.174e-9,,,
+271,TRAN,arr_y,559.3e-12,,,
+271,TRAN,arr_z,746.1e-12,,,
+Parameters: mc_iteration=272,,,,,,
+272,TRAN,/V1/MINUS,,,,
+272,TRAN,/V1/PLUS,,,,
+272,TRAN,x1,5,range 4.5 5.5,,pass
+272,TRAN,x2,5,range 4.5 5.5,,pass
+272,TRAN,x3,7,range 6.5 7.5,,pass
+272,TRAN,x4,7,range 6.5 7.5,,pass
+272,TRAN,x5,7,range 6.5 7.5,,pass
+272,TRAN,y1,24.49e-6,range -0.5 0.5,,pass
+272,TRAN,y2,5,range 4.5 5.5,,pass
+272,TRAN,y3,3,range 2.5 3.5,,pass
+272,TRAN,y4,4,range 3.5 4.5,,pass
+272,TRAN,y5,4,range 3.5 4.5,,pass
+272,TRAN,Pavg,3.201e-3,,,
+272,TRAN,E_comp,56.02e-12,,,
+272,TRAN,arr_x,1.197e-9,,,
+272,TRAN,arr_y,565.5e-12,,,
+272,TRAN,arr_z,763.4e-12,,,
+Parameters: mc_iteration=273,,,,,,
+273,TRAN,/V1/MINUS,,,,
+273,TRAN,/V1/PLUS,,,,
+273,TRAN,x1,5,range 4.5 5.5,,pass
+273,TRAN,x2,5,range 4.5 5.5,,pass
+273,TRAN,x3,7,range 6.5 7.5,,pass
+273,TRAN,x4,7,range 6.5 7.5,,pass
+273,TRAN,x5,7,range 6.5 7.5,,pass
+273,TRAN,y1,22.88e-6,range -0.5 0.5,,pass
+273,TRAN,y2,5,range 4.5 5.5,,pass
+273,TRAN,y3,3,range 2.5 3.5,,pass
+273,TRAN,y4,4,range 3.5 4.5,,pass
+273,TRAN,y5,4,range 3.5 4.5,,pass
+273,TRAN,Pavg,3.065e-3,,,
+273,TRAN,E_comp,53.64e-12,,,
+273,TRAN,arr_x,1.143e-9,,,
+273,TRAN,arr_y,546.9e-12,,,
+273,TRAN,arr_z,743.5e-12,,,
+Parameters: mc_iteration=274,,,,,,
+274,TRAN,/V1/MINUS,,,,
+274,TRAN,/V1/PLUS,,,,
+274,TRAN,x1,5,range 4.5 5.5,,pass
+274,TRAN,x2,5,range 4.5 5.5,,pass
+274,TRAN,x3,7,range 6.5 7.5,,pass
+274,TRAN,x4,7,range 6.5 7.5,,pass
+274,TRAN,x5,7,range 6.5 7.5,,pass
+274,TRAN,y1,28.21e-6,range -0.5 0.5,,pass
+274,TRAN,y2,5,range 4.5 5.5,,pass
+274,TRAN,y3,3,range 2.5 3.5,,pass
+274,TRAN,y4,4,range 3.5 4.5,,pass
+274,TRAN,y5,4,range 3.5 4.5,,pass
+274,TRAN,Pavg,3.029e-3,,,
+274,TRAN,E_comp,53.01e-12,,,
+274,TRAN,arr_x,1.153e-9,,,
+274,TRAN,arr_y,551.5e-12,,,
+274,TRAN,arr_z,741.9e-12,,,
+Parameters: mc_iteration=275,,,,,,
+275,TRAN,/V1/MINUS,,,,
+275,TRAN,/V1/PLUS,,,,
+275,TRAN,x1,5,range 4.5 5.5,,pass
+275,TRAN,x2,5,range 4.5 5.5,,pass
+275,TRAN,x3,7,range 6.5 7.5,,pass
+275,TRAN,x4,7,range 6.5 7.5,,pass
+275,TRAN,x5,7,range 6.5 7.5,,pass
+275,TRAN,y1,25.51e-6,range -0.5 0.5,,pass
+275,TRAN,y2,5,range 4.5 5.5,,pass
+275,TRAN,y3,3,range 2.5 3.5,,pass
+275,TRAN,y4,4,range 3.5 4.5,,pass
+275,TRAN,y5,4,range 3.5 4.5,,pass
+275,TRAN,Pavg,3.212e-3,,,
+275,TRAN,E_comp,56.21e-12,,,
+275,TRAN,arr_x,1.279e-9,,,
+275,TRAN,arr_y,595.1e-12,,,
+275,TRAN,arr_z,789.8e-12,,,
+Parameters: mc_iteration=276,,,,,,
+276,TRAN,/V1/MINUS,,,,
+276,TRAN,/V1/PLUS,,,,
+276,TRAN,x1,5,range 4.5 5.5,,pass
+276,TRAN,x2,5,range 4.5 5.5,,pass
+276,TRAN,x3,7,range 6.5 7.5,,pass
+276,TRAN,x4,7,range 6.5 7.5,,pass
+276,TRAN,x5,7,range 6.5 7.5,,pass
+276,TRAN,y1,22.76e-6,range -0.5 0.5,,pass
+276,TRAN,y2,5,range 4.5 5.5,,pass
+276,TRAN,y3,3,range 2.5 3.5,,pass
+276,TRAN,y4,4,range 3.5 4.5,,pass
+276,TRAN,y5,4,range 3.5 4.5,,pass
+276,TRAN,Pavg,2.977e-3,,,
+276,TRAN,E_comp,52.1e-12,,,
+276,TRAN,arr_x,1.197e-9,,,
+276,TRAN,arr_y,551.6e-12,,,
+276,TRAN,arr_z,741.3e-12,,,
+Parameters: mc_iteration=277,,,,,,
+277,TRAN,/V1/MINUS,,,,
+277,TRAN,/V1/PLUS,,,,
+277,TRAN,x1,5,range 4.5 5.5,,pass
+277,TRAN,x2,5,range 4.5 5.5,,pass
+277,TRAN,x3,7,range 6.5 7.5,,pass
+277,TRAN,x4,7,range 6.5 7.5,,pass
+277,TRAN,x5,7,range 6.5 7.5,,pass
+277,TRAN,y1,26.41e-6,range -0.5 0.5,,pass
+277,TRAN,y2,5,range 4.5 5.5,,pass
+277,TRAN,y3,3,range 2.5 3.5,,pass
+277,TRAN,y4,4,range 3.5 4.5,,pass
+277,TRAN,y5,4,range 3.5 4.5,,pass
+277,TRAN,Pavg,3.249e-3,,,
+277,TRAN,E_comp,56.85e-12,,,
+277,TRAN,arr_x,1.079e-9,,,
+277,TRAN,arr_y,514.6e-12,,,
+277,TRAN,arr_z,699.3e-12,,,
+Parameters: mc_iteration=278,,,,,,
+278,TRAN,/V1/MINUS,,,,
+278,TRAN,/V1/PLUS,,,,
+278,TRAN,x1,5,range 4.5 5.5,,pass
+278,TRAN,x2,5,range 4.5 5.5,,pass
+278,TRAN,x3,7,range 6.5 7.5,,pass
+278,TRAN,x4,7,range 6.5 7.5,,pass
+278,TRAN,x5,7,range 6.5 7.5,,pass
+278,TRAN,y1,20.44e-6,range -0.5 0.5,,pass
+278,TRAN,y2,5,range 4.5 5.5,,pass
+278,TRAN,y3,3,range 2.5 3.5,,pass
+278,TRAN,y4,4,range 3.5 4.5,,pass
+278,TRAN,y5,4,range 3.5 4.5,,pass
+278,TRAN,Pavg,2.901e-3,,,
+278,TRAN,E_comp,50.77e-12,,,
+278,TRAN,arr_x,1.156e-9,,,
+278,TRAN,arr_y,538e-12,,,
+278,TRAN,arr_z,726.4e-12,,,
+Parameters: mc_iteration=279,,,,,,
+279,TRAN,/V1/MINUS,,,,
+279,TRAN,/V1/PLUS,,,,
+279,TRAN,x1,5,range 4.5 5.5,,pass
+279,TRAN,x2,5,range 4.5 5.5,,pass
+279,TRAN,x3,7,range 6.5 7.5,,pass
+279,TRAN,x4,7,range 6.5 7.5,,pass
+279,TRAN,x5,7,range 6.5 7.5,,pass
+279,TRAN,y1,20.54e-6,range -0.5 0.5,,pass
+279,TRAN,y2,5,range 4.5 5.5,,pass
+279,TRAN,y3,3,range 2.5 3.5,,pass
+279,TRAN,y4,4,range 3.5 4.5,,pass
+279,TRAN,y5,4,range 3.5 4.5,,pass
+279,TRAN,Pavg,2.969e-3,,,
+279,TRAN,E_comp,51.96e-12,,,
+279,TRAN,arr_x,1.05e-9,,,
+279,TRAN,arr_y,507.3e-12,,,
+279,TRAN,arr_z,680.3e-12,,,
+Parameters: mc_iteration=280,,,,,,
+280,TRAN,/V1/MINUS,,,,
+280,TRAN,/V1/PLUS,,,,
+280,TRAN,x1,5,range 4.5 5.5,,pass
+280,TRAN,x2,5,range 4.5 5.5,,pass
+280,TRAN,x3,7,range 6.5 7.5,,pass
+280,TRAN,x4,7,range 6.5 7.5,,pass
+280,TRAN,x5,7,range 6.5 7.5,,pass
+280,TRAN,y1,15.98e-6,range -0.5 0.5,,pass
+280,TRAN,y2,5,range 4.5 5.5,,pass
+280,TRAN,y3,3,range 2.5 3.5,,pass
+280,TRAN,y4,4,range 3.5 4.5,,pass
+280,TRAN,y5,4,range 3.5 4.5,,pass
+280,TRAN,Pavg,3.004e-3,,,
+280,TRAN,E_comp,52.58e-12,,,
+280,TRAN,arr_x,1.02e-9,,,
+280,TRAN,arr_y,487.3e-12,,,
+280,TRAN,arr_z,660.6e-12,,,
+Parameters: mc_iteration=281,,,,,,
+281,TRAN,/V1/MINUS,,,,
+281,TRAN,/V1/PLUS,,,,
+281,TRAN,x1,5,range 4.5 5.5,,pass
+281,TRAN,x2,5,range 4.5 5.5,,pass
+281,TRAN,x3,7,range 6.5 7.5,,pass
+281,TRAN,x4,7,range 6.5 7.5,,pass
+281,TRAN,x5,7,range 6.5 7.5,,pass
+281,TRAN,y1,22.44e-6,range -0.5 0.5,,pass
+281,TRAN,y2,5,range 4.5 5.5,,pass
+281,TRAN,y3,3,range 2.5 3.5,,pass
+281,TRAN,y4,4,range 3.5 4.5,,pass
+281,TRAN,y5,4,range 3.5 4.5,,pass
+281,TRAN,Pavg,3.055e-3,,,
+281,TRAN,E_comp,53.46e-12,,,
+281,TRAN,arr_x,1.214e-9,,,
+281,TRAN,arr_y,567.6e-12,,,
+281,TRAN,arr_z,768e-12,,,
+Parameters: mc_iteration=282,,,,,,
+282,TRAN,/V1/MINUS,,,,
+282,TRAN,/V1/PLUS,,,,
+282,TRAN,x1,5,range 4.5 5.5,,pass
+282,TRAN,x2,5,range 4.5 5.5,,pass
+282,TRAN,x3,7,range 6.5 7.5,,pass
+282,TRAN,x4,7,range 6.5 7.5,,pass
+282,TRAN,x5,7,range 6.5 7.5,,pass
+282,TRAN,y1,21.39e-6,range -0.5 0.5,,pass
+282,TRAN,y2,5,range 4.5 5.5,,pass
+282,TRAN,y3,3,range 2.5 3.5,,pass
+282,TRAN,y4,4,range 3.5 4.5,,pass
+282,TRAN,y5,4,range 3.5 4.5,,pass
+282,TRAN,Pavg,3.051e-3,,,
+282,TRAN,E_comp,53.39e-12,,,
+282,TRAN,arr_x,1.087e-9,,,
+282,TRAN,arr_y,523.1e-12,,,
+282,TRAN,arr_z,706.6e-12,,,
+Parameters: mc_iteration=283,,,,,,
+283,TRAN,/V1/MINUS,,,,
+283,TRAN,/V1/PLUS,,,,
+283,TRAN,x1,5,range 4.5 5.5,,pass
+283,TRAN,x2,5,range 4.5 5.5,,pass
+283,TRAN,x3,7,range 6.5 7.5,,pass
+283,TRAN,x4,7,range 6.5 7.5,,pass
+283,TRAN,x5,7,range 6.5 7.5,,pass
+283,TRAN,y1,13.35e-6,range -0.5 0.5,,pass
+283,TRAN,y2,5,range 4.5 5.5,,pass
+283,TRAN,y3,3,range 2.5 3.5,,pass
+283,TRAN,y4,4,range 3.5 4.5,,pass
+283,TRAN,y5,4,range 3.5 4.5,,pass
+283,TRAN,Pavg,2.942e-3,,,
+283,TRAN,E_comp,51.48e-12,,,
+283,TRAN,arr_x,1.166e-9,,,
+283,TRAN,arr_y,548.9e-12,,,
+283,TRAN,arr_z,748.6e-12,,,
+Parameters: mc_iteration=284,,,,,,
+284,TRAN,/V1/MINUS,,,,
+284,TRAN,/V1/PLUS,,,,
+284,TRAN,x1,5,range 4.5 5.5,,pass
+284,TRAN,x2,5,range 4.5 5.5,,pass
+284,TRAN,x3,7,range 6.5 7.5,,pass
+284,TRAN,x4,7,range 6.5 7.5,,pass
+284,TRAN,x5,7,range 6.5 7.5,,pass
+284,TRAN,y1,16.38e-6,range -0.5 0.5,,pass
+284,TRAN,y2,5,range 4.5 5.5,,pass
+284,TRAN,y3,3,range 2.5 3.5,,pass
+284,TRAN,y4,4,range 3.5 4.5,,pass
+284,TRAN,y5,4,range 3.5 4.5,,pass
+284,TRAN,Pavg,2.959e-3,,,
+284,TRAN,E_comp,51.79e-12,,,
+284,TRAN,arr_x,1.017e-9,,,
+284,TRAN,arr_y,493.1e-12,,,
+284,TRAN,arr_z,668.5e-12,,,
+Parameters: mc_iteration=285,,,,,,
+285,TRAN,/V1/MINUS,,,,
+285,TRAN,/V1/PLUS,,,,
+285,TRAN,x1,5,range 4.5 5.5,,pass
+285,TRAN,x2,5,range 4.5 5.5,,pass
+285,TRAN,x3,7,range 6.5 7.5,,pass
+285,TRAN,x4,7,range 6.5 7.5,,pass
+285,TRAN,x5,7,range 6.5 7.5,,pass
+285,TRAN,y1,26e-6,range -0.5 0.5,,pass
+285,TRAN,y2,5,range 4.5 5.5,,pass
+285,TRAN,y3,3,range 2.5 3.5,,pass
+285,TRAN,y4,4,range 3.5 4.5,,pass
+285,TRAN,y5,4,range 3.5 4.5,,pass
+285,TRAN,Pavg,3.214e-3,,,
+285,TRAN,E_comp,56.25e-12,,,
+285,TRAN,arr_x,1.263e-9,,,
+285,TRAN,arr_y,591.7e-12,,,
+285,TRAN,arr_z,793.7e-12,,,
+Parameters: mc_iteration=286,,,,,,
+286,TRAN,/V1/MINUS,,,,
+286,TRAN,/V1/PLUS,,,,
+286,TRAN,x1,5,range 4.5 5.5,,pass
+286,TRAN,x2,5,range 4.5 5.5,,pass
+286,TRAN,x3,7,range 6.5 7.5,,pass
+286,TRAN,x4,7,range 6.5 7.5,,pass
+286,TRAN,x5,7,range 6.5 7.5,,pass
+286,TRAN,y1,17.12e-6,range -0.5 0.5,,pass
+286,TRAN,y2,5,range 4.5 5.5,,pass
+286,TRAN,y3,3,range 2.5 3.5,,pass
+286,TRAN,y4,4,range 3.5 4.5,,pass
+286,TRAN,y5,4,range 3.5 4.5,,pass
+286,TRAN,Pavg,3.017e-3,,,
+286,TRAN,E_comp,52.8e-12,,,
+286,TRAN,arr_x,1.136e-9,,,
+286,TRAN,arr_y,533.7e-12,,,
+286,TRAN,arr_z,714.9e-12,,,
+Parameters: mc_iteration=287,,,,,,
+287,TRAN,/V1/MINUS,,,,
+287,TRAN,/V1/PLUS,,,,
+287,TRAN,x1,5,range 4.5 5.5,,pass
+287,TRAN,x2,5,range 4.5 5.5,,pass
+287,TRAN,x3,7,range 6.5 7.5,,pass
+287,TRAN,x4,7,range 6.5 7.5,,pass
+287,TRAN,x5,7,range 6.5 7.5,,pass
+287,TRAN,y1,21.51e-6,range -0.5 0.5,,pass
+287,TRAN,y2,5,range 4.5 5.5,,pass
+287,TRAN,y3,3,range 2.5 3.5,,pass
+287,TRAN,y4,4,range 3.5 4.5,,pass
+287,TRAN,y5,4,range 3.5 4.5,,pass
+287,TRAN,Pavg,3.189e-3,,,
+287,TRAN,E_comp,55.81e-12,,,
+287,TRAN,arr_x,1.16e-9,,,
+287,TRAN,arr_y,552.4e-12,,,
+287,TRAN,arr_z,749.4e-12,,,
+Parameters: mc_iteration=288,,,,,,
+288,TRAN,/V1/MINUS,,,,
+288,TRAN,/V1/PLUS,,,,
+288,TRAN,x1,5,range 4.5 5.5,,pass
+288,TRAN,x2,5,range 4.5 5.5,,pass
+288,TRAN,x3,7,range 6.5 7.5,,pass
+288,TRAN,x4,7,range 6.5 7.5,,pass
+288,TRAN,x5,7,range 6.5 7.5,,pass
+288,TRAN,y1,28.13e-6,range -0.5 0.5,,pass
+288,TRAN,y2,5,range 4.5 5.5,,pass
+288,TRAN,y3,3,range 2.5 3.5,,pass
+288,TRAN,y4,4,range 3.5 4.5,,pass
+288,TRAN,y5,4,range 3.5 4.5,,pass
+288,TRAN,Pavg,3.426e-3,,,
+288,TRAN,E_comp,59.96e-12,,,
+288,TRAN,arr_x,1.212e-9,,,
+288,TRAN,arr_y,574.5e-12,,,
+288,TRAN,arr_z,767.4e-12,,,
+Parameters: mc_iteration=289,,,,,,
+289,TRAN,/V1/MINUS,,,,
+289,TRAN,/V1/PLUS,,,,
+289,TRAN,x1,5,range 4.5 5.5,,pass
+289,TRAN,x2,5,range 4.5 5.5,,pass
+289,TRAN,x3,7,range 6.5 7.5,,pass
+289,TRAN,x4,7,range 6.5 7.5,,pass
+289,TRAN,x5,7,range 6.5 7.5,,pass
+289,TRAN,y1,31.05e-6,range -0.5 0.5,,pass
+289,TRAN,y2,5,range 4.5 5.5,,pass
+289,TRAN,y3,3,range 2.5 3.5,,pass
+289,TRAN,y4,4,range 3.5 4.5,,pass
+289,TRAN,y5,4,range 3.5 4.5,,pass
+289,TRAN,Pavg,3.219e-3,,,
+289,TRAN,E_comp,56.33e-12,,,
+289,TRAN,arr_x,1.179e-9,,,
+289,TRAN,arr_y,569.7e-12,,,
+289,TRAN,arr_z,772.5e-12,,,
+Parameters: mc_iteration=290,,,,,,
+290,TRAN,/V1/MINUS,,,,
+290,TRAN,/V1/PLUS,,,,
+290,TRAN,x1,5,range 4.5 5.5,,pass
+290,TRAN,x2,5,range 4.5 5.5,,pass
+290,TRAN,x3,7,range 6.5 7.5,,pass
+290,TRAN,x4,7,range 6.5 7.5,,pass
+290,TRAN,x5,7,range 6.5 7.5,,pass
+290,TRAN,y1,22.02e-6,range -0.5 0.5,,pass
+290,TRAN,y2,5,range 4.5 5.5,,pass
+290,TRAN,y3,3,range 2.5 3.5,,pass
+290,TRAN,y4,4,range 3.5 4.5,,pass
+290,TRAN,y5,4,range 3.5 4.5,,pass
+290,TRAN,Pavg,2.983e-3,,,
+290,TRAN,E_comp,52.2e-12,,,
+290,TRAN,arr_x,1.205e-9,,,
+290,TRAN,arr_y,570.1e-12,,,
+290,TRAN,arr_z,769.8e-12,,,
+Parameters: mc_iteration=291,,,,,,
+291,TRAN,/V1/MINUS,,,,
+291,TRAN,/V1/PLUS,,,,
+291,TRAN,x1,5,range 4.5 5.5,,pass
+291,TRAN,x2,5,range 4.5 5.5,,pass
+291,TRAN,x3,7,range 6.5 7.5,,pass
+291,TRAN,x4,7,range 6.5 7.5,,pass
+291,TRAN,x5,7,range 6.5 7.5,,pass
+291,TRAN,y1,18.75e-6,range -0.5 0.5,,pass
+291,TRAN,y2,5,range 4.5 5.5,,pass
+291,TRAN,y3,3,range 2.5 3.5,,pass
+291,TRAN,y4,4,range 3.5 4.5,,pass
+291,TRAN,y5,4,range 3.5 4.5,,pass
+291,TRAN,Pavg,3.24e-3,,,
+291,TRAN,E_comp,56.69e-12,,,
+291,TRAN,arr_x,1.073e-9,,,
+291,TRAN,arr_y,520.3e-12,,,
+291,TRAN,arr_z,699.4e-12,,,
+Parameters: mc_iteration=292,,,,,,
+292,TRAN,/V1/MINUS,,,,
+292,TRAN,/V1/PLUS,,,,
+292,TRAN,x1,5,range 4.5 5.5,,pass
+292,TRAN,x2,5,range 4.5 5.5,,pass
+292,TRAN,x3,7,range 6.5 7.5,,pass
+292,TRAN,x4,7,range 6.5 7.5,,pass
+292,TRAN,x5,7,range 6.5 7.5,,pass
+292,TRAN,y1,20e-6,range -0.5 0.5,,pass
+292,TRAN,y2,5,range 4.5 5.5,,pass
+292,TRAN,y3,3,range 2.5 3.5,,pass
+292,TRAN,y4,4,range 3.5 4.5,,pass
+292,TRAN,y5,4,range 3.5 4.5,,pass
+292,TRAN,Pavg,3.347e-3,,,
+292,TRAN,E_comp,58.57e-12,,,
+292,TRAN,arr_x,1.156e-9,,,
+292,TRAN,arr_y,552.7e-12,,,
+292,TRAN,arr_z,745.2e-12,,,
+Parameters: mc_iteration=293,,,,,,
+293,TRAN,/V1/MINUS,,,,
+293,TRAN,/V1/PLUS,,,,
+293,TRAN,x1,5,range 4.5 5.5,,pass
+293,TRAN,x2,5,range 4.5 5.5,,pass
+293,TRAN,x3,7,range 6.5 7.5,,pass
+293,TRAN,x4,7,range 6.5 7.5,,pass
+293,TRAN,x5,7,range 6.5 7.5,,pass
+293,TRAN,y1,34.4e-6,range -0.5 0.5,,pass
+293,TRAN,y2,5,range 4.5 5.5,,pass
+293,TRAN,y3,3,range 2.5 3.5,,pass
+293,TRAN,y4,4,range 3.5 4.5,,pass
+293,TRAN,y5,4,range 3.5 4.5,,pass
+293,TRAN,Pavg,3.29e-3,,,
+293,TRAN,E_comp,57.58e-12,,,
+293,TRAN,arr_x,1.319e-9,,,
+293,TRAN,arr_y,622.9e-12,,,
+293,TRAN,arr_z,843.2e-12,,,
+Parameters: mc_iteration=294,,,,,,
+294,TRAN,/V1/MINUS,,,,
+294,TRAN,/V1/PLUS,,,,
+294,TRAN,x1,5,range 4.5 5.5,,pass
+294,TRAN,x2,5,range 4.5 5.5,,pass
+294,TRAN,x3,7,range 6.5 7.5,,pass
+294,TRAN,x4,7,range 6.5 7.5,,pass
+294,TRAN,x5,7,range 6.5 7.5,,pass
+294,TRAN,y1,15.88e-6,range -0.5 0.5,,pass
+294,TRAN,y2,5,range 4.5 5.5,,pass
+294,TRAN,y3,3,range 2.5 3.5,,pass
+294,TRAN,y4,4,range 3.5 4.5,,pass
+294,TRAN,y5,4,range 3.5 4.5,,pass
+294,TRAN,Pavg,3.063e-3,,,
+294,TRAN,E_comp,53.61e-12,,,
+294,TRAN,arr_x,1.056e-9,,,
+294,TRAN,arr_y,499.7e-12,,,
+294,TRAN,arr_z,668.2e-12,,,
+Parameters: mc_iteration=295,,,,,,
+295,TRAN,/V1/MINUS,,,,
+295,TRAN,/V1/PLUS,,,,
+295,TRAN,x1,5,range 4.5 5.5,,pass
+295,TRAN,x2,5,range 4.5 5.5,,pass
+295,TRAN,x3,7,range 6.5 7.5,,pass
+295,TRAN,x4,7,range 6.5 7.5,,pass
+295,TRAN,x5,7,range 6.5 7.5,,pass
+295,TRAN,y1,13.91e-6,range -0.5 0.5,,pass
+295,TRAN,y2,5,range 4.5 5.5,,pass
+295,TRAN,y3,3,range 2.5 3.5,,pass
+295,TRAN,y4,4,range 3.5 4.5,,pass
+295,TRAN,y5,4,range 3.5 4.5,,pass
+295,TRAN,Pavg,2.949e-3,,,
+295,TRAN,E_comp,51.6e-12,,,
+295,TRAN,arr_x,1.025e-9,,,
+295,TRAN,arr_y,484.9e-12,,,
+295,TRAN,arr_z,649.9e-12,,,
+Parameters: mc_iteration=296,,,,,,
+296,TRAN,/V1/MINUS,,,,
+296,TRAN,/V1/PLUS,,,,
+296,TRAN,x1,5,range 4.5 5.5,,pass
+296,TRAN,x2,5,range 4.5 5.5,,pass
+296,TRAN,x3,7,range 6.5 7.5,,pass
+296,TRAN,x4,7,range 6.5 7.5,,pass
+296,TRAN,x5,7,range 6.5 7.5,,pass
+296,TRAN,y1,27.06e-6,range -0.5 0.5,,pass
+296,TRAN,y2,5,range 4.5 5.5,,pass
+296,TRAN,y3,3,range 2.5 3.5,,pass
+296,TRAN,y4,4,range 3.5 4.5,,pass
+296,TRAN,y5,4,range 3.5 4.5,,pass
+296,TRAN,Pavg,3.302e-3,,,
+296,TRAN,E_comp,57.79e-12,,,
+296,TRAN,arr_x,1.222e-9,,,
+296,TRAN,arr_y,573.2e-12,,,
+296,TRAN,arr_z,765.8e-12,,,
+Parameters: mc_iteration=297,,,,,,
+297,TRAN,/V1/MINUS,,,,
+297,TRAN,/V1/PLUS,,,,
+297,TRAN,x1,5,range 4.5 5.5,,pass
+297,TRAN,x2,5,range 4.5 5.5,,pass
+297,TRAN,x3,7,range 6.5 7.5,,pass
+297,TRAN,x4,7,range 6.5 7.5,,pass
+297,TRAN,x5,7,range 6.5 7.5,,pass
+297,TRAN,y1,22.73e-6,range -0.5 0.5,,pass
+297,TRAN,y2,5,range 4.5 5.5,,pass
+297,TRAN,y3,3,range 2.5 3.5,,pass
+297,TRAN,y4,4,range 3.5 4.5,,pass
+297,TRAN,y5,4,range 3.5 4.5,,pass
+297,TRAN,Pavg,2.864e-3,,,
+297,TRAN,E_comp,50.12e-12,,,
+297,TRAN,arr_x,1.112e-9,,,
+297,TRAN,arr_y,527.7e-12,,,
+297,TRAN,arr_z,711.2e-12,,,
+Parameters: mc_iteration=298,,,,,,
+298,TRAN,/V1/MINUS,,,,
+298,TRAN,/V1/PLUS,,,,
+298,TRAN,x1,5,range 4.5 5.5,,pass
+298,TRAN,x2,5,range 4.5 5.5,,pass
+298,TRAN,x3,7,range 6.5 7.5,,pass
+298,TRAN,x4,7,range 6.5 7.5,,pass
+298,TRAN,x5,7,range 6.5 7.5,,pass
+298,TRAN,y1,36.44e-6,range -0.5 0.5,,pass
+298,TRAN,y2,5,range 4.5 5.5,,pass
+298,TRAN,y3,3,range 2.5 3.5,,pass
+298,TRAN,y4,4,range 3.5 4.5,,pass
+298,TRAN,y5,4,range 3.5 4.5,,pass
+298,TRAN,Pavg,3.264e-3,,,
+298,TRAN,E_comp,57.12e-12,,,
+298,TRAN,arr_x,1.239e-9,,,
+298,TRAN,arr_y,597.4e-12,,,
+298,TRAN,arr_z,804.2e-12,,,
+Parameters: mc_iteration=299,,,,,,
+299,TRAN,/V1/MINUS,,,,
+299,TRAN,/V1/PLUS,,,,
+299,TRAN,x1,5,range 4.5 5.5,,pass
+299,TRAN,x2,5,range 4.5 5.5,,pass
+299,TRAN,x3,7,range 6.5 7.5,,pass
+299,TRAN,x4,7,range 6.5 7.5,,pass
+299,TRAN,x5,7,range 6.5 7.5,,pass
+299,TRAN,y1,19.72e-6,range -0.5 0.5,,pass
+299,TRAN,y2,5,range 4.5 5.5,,pass
+299,TRAN,y3,3,range 2.5 3.5,,pass
+299,TRAN,y4,4,range 3.5 4.5,,pass
+299,TRAN,y5,4,range 3.5 4.5,,pass
+299,TRAN,Pavg,3.006e-3,,,
+299,TRAN,E_comp,52.6e-12,,,
+299,TRAN,arr_x,1.085e-9,,,
+299,TRAN,arr_y,518.3e-12,,,
+299,TRAN,arr_z,700.4e-12,,,
+Parameters: mc_iteration=300,,,,,,
+300,TRAN,/V1/MINUS,,,,
+300,TRAN,/V1/PLUS,,,,
+300,TRAN,x1,5,range 4.5 5.5,,pass
+300,TRAN,x2,5,range 4.5 5.5,,pass
+300,TRAN,x3,7,range 6.5 7.5,,pass
+300,TRAN,x4,7,range 6.5 7.5,,pass
+300,TRAN,x5,7,range 6.5 7.5,,pass
+300,TRAN,y1,18.74e-6,range -0.5 0.5,,pass
+300,TRAN,y2,5,range 4.5 5.5,,pass
+300,TRAN,y3,3,range 2.5 3.5,,pass
+300,TRAN,y4,4,range 3.5 4.5,,pass
+300,TRAN,y5,4,range 3.5 4.5,,pass
+300,TRAN,Pavg,2.958e-3,,,
+300,TRAN,E_comp,51.76e-12,,,
+300,TRAN,arr_x,1.13e-9,,,
+300,TRAN,arr_y,529.5e-12,,,
+300,TRAN,arr_z,712.4e-12,,,
+

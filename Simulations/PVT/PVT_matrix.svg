@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="860" viewBox="0 0 1500 860">
+<rect width="1500" height="860" fill="#000"/>
+<text x="750.0" y="30" fill="#fff" font-size="22" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">Full PVT matrix for CORDIC_TOP: 5 process × 3 VDD × 3 temperature = 45 points</text>
+<rect x="260" y="60" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="320.0" y="75" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">1.62 V</text>
+<rect x="260" y="90" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="320.0" y="105" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">-40 °C</text>
+<rect x="380" y="60" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="440.0" y="75" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">1.62 V</text>
+<rect x="380" y="90" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="440.0" y="105" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">27 °C</text>
+<rect x="500" y="60" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="560.0" y="75" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">1.62 V</text>
+<rect x="500" y="90" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="560.0" y="105" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">125 °C</text>
+<rect x="620" y="60" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="680.0" y="75" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">1.80 V</text>
+<rect x="620" y="90" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="680.0" y="105" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">-40 °C</text>
+<rect x="740" y="60" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="800.0" y="75" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">1.80 V</text>
+<rect x="740" y="90" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="800.0" y="105" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">27 °C</text>
+<rect x="860" y="60" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="920.0" y="75" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">1.80 V</text>
+<rect x="860" y="90" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="920.0" y="105" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">125 °C</text>
+<rect x="980" y="60" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1040.0" y="75" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">1.98 V</text>
+<rect x="980" y="90" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1040.0" y="105" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">-40 °C</text>
+<rect x="1100" y="60" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1160.0" y="75" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">1.98 V</text>
+<rect x="1100" y="90" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1160.0" y="105" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">27 °C</text>
+<rect x="1220" y="60" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1280.0" y="75" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">1.98 V</text>
+<rect x="1220" y="90" width="120" height="30" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1280.0" y="105" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">125 °C</text>
+<rect x="140" y="120" width="120" height="56" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="200" y="148.0" fill="#ffd54f" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">NN</text>
+<rect x="260" y="120" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="320.0" y="148.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="380" y="120" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="440.0" y="148.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="500" y="120" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="560.0" y="148.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="620" y="120" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="680.0" y="148.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="740" y="120" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="800.0" y="148.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="860" y="120" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="920.0" y="148.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="980" y="120" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1040.0" y="148.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="1100" y="120" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1160.0" y="148.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="1220" y="120" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1280.0" y="148.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="140" y="176" width="120" height="56" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="200" y="204.0" fill="#ffd54f" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">FF</text>
+<rect x="260" y="176" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="320.0" y="204.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="380" y="176" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="440.0" y="204.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="500" y="176" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="560.0" y="204.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="620" y="176" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="680.0" y="204.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="740" y="176" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="800.0" y="204.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="860" y="176" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="920.0" y="204.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="980" y="176" width="120" height="56" fill="#102a3a" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1040.0" y="204.0" fill="#4fc3f7" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">fastest</text>
+<rect x="1100" y="176" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1160.0" y="204.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="1220" y="176" width="120" height="56" fill="#3a2f10" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1280.0" y="204.0" fill="#ffd54f" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">max P, leak</text>
+<rect x="140" y="232" width="120" height="56" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="200" y="260.0" fill="#ffd54f" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">SS</text>
+<rect x="260" y="232" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="320.0" y="260.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="380" y="232" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="440.0" y="260.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="500" y="232" width="120" height="56" fill="#3a1f1f" stroke="#555" stroke-width="1" rx="0"/>
+<text x="560.0" y="260.0" fill="#e57373" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">slowest</text>
+<rect x="620" y="232" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="680.0" y="260.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="740" y="232" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="800.0" y="260.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="860" y="232" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="920.0" y="260.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="980" y="232" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1040.0" y="260.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="1100" y="232" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1160.0" y="260.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="1220" y="232" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1280.0" y="260.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="140" y="288" width="120" height="56" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="200" y="316.0" fill="#ffd54f" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">FS</text>
+<rect x="260" y="288" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="320.0" y="316.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="380" y="288" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="440.0" y="316.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="500" y="288" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="560.0" y="316.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="620" y="288" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="680.0" y="316.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="740" y="288" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="800.0" y="316.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="860" y="288" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="920.0" y="316.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="980" y="288" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1040.0" y="316.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="1100" y="288" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1160.0" y="316.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="1220" y="288" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1280.0" y="316.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="140" y="344" width="120" height="56" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="200" y="372.0" fill="#ffd54f" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="bold" dominant-baseline="middle" xml:space="preserve">SF</text>
+<rect x="260" y="344" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="320.0" y="372.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="380" y="344" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="440.0" y="372.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="500" y="344" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="560.0" y="372.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="620" y="344" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="680.0" y="372.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="740" y="344" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="800.0" y="372.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="860" y="344" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="920.0" y="372.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="980" y="344" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1040.0" y="372.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="1100" y="344" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1160.0" y="372.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<rect x="1220" y="344" width="120" height="56" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="1280.0" y="372.0" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-weight="normal" dominant-baseline="middle" xml:space="preserve">f / P / ✓</text>
+<text x="140" y="75" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">VDD →</text>
+<text x="140" y="105" fill="#b0bec5" font-size="12" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Temp →</text>
+<text x="260" y="428" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Each cell: record f_max, average power, leakage, pass/fail. ADE XL fills this in automatically.</text>
+<rect x="40" y="480" width="1420" height="330" fill="#1b1f24" stroke="#888" stroke-width="1.5" rx="4"/>
+<rect x="40" y="480" width="1420" height="30" fill="#2d333b" stroke="#888" stroke-width="1.5" rx="4"/>
+<text x="52" y="495" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">Corners Setup — one corner with several values (ADE XL expands it to all combinations)</text>
+<rect x="60" y="530" width="320" height="34" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="68" y="547.0" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">Parameter</text>
+<rect x="380" y="530" width="600" height="34" fill="#2d333b" stroke="#555" stroke-width="1" rx="0"/>
+<text x="388" y="547.0" fill="#ffd54f" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">PVT_ALL</text>
+<rect x="60" y="564" width="320" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="68" y="581.0" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Enable</text>
+<rect x="380" y="564" width="600" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="388" y="581.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">☑</text>
+<rect x="60" y="598" width="320" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="68" y="615.0" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Temperature</text>
+<rect x="380" y="598" width="600" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="388" y="615.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">-40, 27, 125</text>
+<rect x="60" y="632" width="320" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="68" y="649.0" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Model: gpdk.scs  section</text>
+<rect x="380" y="632" width="600" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="388" y="649.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">NN, FF, SS, FS, SF</text>
+<rect x="60" y="666" width="320" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="68" y="683.0" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">VDD</text>
+<rect x="380" y="666" width="600" height="34" fill="#0d1117" stroke="#555" stroke-width="1" rx="0"/>
+<text x="388" y="683.0" fill="#e6e6e6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">1.62 1.8 1.98</text>
+<text x="1000" y="600" fill="#ffd54f" font-size="16" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="bold" dominant-baseline="middle" xml:space="preserve">5 × 3 × 3 = 45 simulations</text>
+<text x="1000" y="630" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">(the corner name shows 45 sub-corners</text>
+<text x="1000" y="652" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve"> PVT_ALL_0 … PVT_ALL_44 in Results)</text>
+<text x="60" y="760" fill="#b0bec5" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="start" font-weight="normal" dominant-baseline="middle" xml:space="preserve">Values are separated by spaces or commas. VDD is the design variable used by V_DD and all stimulus sources.</text>
+</svg>

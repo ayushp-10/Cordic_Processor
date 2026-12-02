@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="400" viewBox="0 0 980 400">
+<defs><marker id="ar_b39ddb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b39ddb"/></marker><marker id="ar_fff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff"/></marker></defs>
+<rect width="980" height="400" fill="#000"/>
+<text x="490.0" y="32" fill="#fff" font-size="20" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">ATAN_ROM: the turn angle for step i, from 3 gates</text>
+<text x="60" y="120" fill="#b39ddb" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">s1</text>
+<text x="60" y="220" fill="#b39ddb" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">s0</text>
+<polyline points="80,120 180,120" fill="none" stroke="#b39ddb" stroke-width="2" marker-end="url(#ar_b39ddb)"/>
+<polyline points="80,220 180,220" fill="none" stroke="#b39ddb" stroke-width="2" marker-end="url(#ar_b39ddb)"/>
+<polygon points="182,102 216,120 182,138" fill="#14171c" stroke="#b39ddb" stroke-width="2"/>
+<circle cx="222" cy="120" r="5" fill="#14171c" stroke="#b39ddb" stroke-width="2"/>
+<polyline points="227,120 330,120" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="340" y="120" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">b2 = NOT s1</text>
+<polygon points="182,202 216,220 182,238" fill="#14171c" stroke="#b39ddb" stroke-width="2"/>
+<circle cx="222" cy="220" r="5" fill="#14171c" stroke="#b39ddb" stroke-width="2"/>
+<polyline points="227,220 330,220" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="340" y="220" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">b1 = NOT s0</text>
+<circle cx="130" cy="120" r="4" fill="#b39ddb"/>
+<circle cx="150" cy="220" r="4" fill="#b39ddb"/>
+<polyline points="130,120 130,290 182,290" fill="none" stroke="#b39ddb" stroke-width="2"/>
+<polyline points="150,220 150,310 182,310" fill="none" stroke="#b39ddb" stroke-width="2"/>
+<path d="M182 275 h22 a25 25 0 0 1 0 50 h-22 z" fill="#14171c" stroke="#b39ddb" stroke-width="2"/>
+<polyline points="229,300 330,300" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#ar_fff)"/>
+<text x="340" y="300" fill="#fff" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">b0 = s1 AND s0</text>
+<text x="340" y="360" fill="#9aa0a6" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="start" dominant-baseline="middle" xml:space="preserve">b3 = 0 (GND)</text>
+<text x="195" y="300" fill="#b39ddb" font-size="14" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">&amp;</text>
+<text x="600" y="70" fill="#b39ddb" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">i</text>
+<text x="700" y="70" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">output</text>
+<text x="830" y="70" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">value</text>
+<text x="920" y="70" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">true</text>
+<text x="600" y="115" fill="#b39ddb" font-size="16" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<rect x="625" y="95" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="642.0" y="115.0" fill="#9aa0a6" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<rect x="663" y="95" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="680.0" y="115.0" fill="#fff" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="701" y="95" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="718.0" y="115.0" fill="#fff" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="739" y="95" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="756.0" y="115.0" fill="#9aa0a6" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<text x="830" y="115" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0.750</text>
+<text x="920" y="115" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0.785</text>
+<text x="600" y="173" fill="#b39ddb" font-size="16" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="625" y="153" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="642.0" y="173.0" fill="#9aa0a6" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<rect x="663" y="153" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="680.0" y="173.0" fill="#fff" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="701" y="153" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="718.0" y="173.0" fill="#9aa0a6" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<rect x="739" y="153" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="756.0" y="173.0" fill="#9aa0a6" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<text x="830" y="173" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0.500</text>
+<text x="920" y="173" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0.464</text>
+<text x="600" y="231" fill="#b39ddb" font-size="16" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">2</text>
+<rect x="625" y="211" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="642.0" y="231.0" fill="#9aa0a6" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<rect x="663" y="211" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="680.0" y="231.0" fill="#9aa0a6" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<rect x="701" y="211" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="718.0" y="231.0" fill="#fff" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<rect x="739" y="211" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="756.0" y="231.0" fill="#9aa0a6" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<text x="830" y="231" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0.250</text>
+<text x="920" y="231" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0.245</text>
+<text x="600" y="289" fill="#b39ddb" font-size="16" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">3</text>
+<rect x="625" y="269" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="642.0" y="289.0" fill="#9aa0a6" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<rect x="663" y="269" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="680.0" y="289.0" fill="#9aa0a6" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<rect x="701" y="269" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="718.0" y="289.0" fill="#9aa0a6" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">0</text>
+<rect x="739" y="269" width="34" height="38" rx="4" fill="#14171c" stroke="#9aa0a6" stroke-width="2"/>
+<text x="756.0" y="289.0" fill="#fff" font-size="18" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" font-weight="bold" xml:space="preserve">1</text>
+<text x="830" y="289" fill="#fff" font-size="15" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0.125</text>
+<text x="920" y="289" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">0.124</text>
+<text x="760" y="345" fill="#9aa0a6" font-size="13" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">atan(2⁻ⁱ) in radians, rounded to 4 bits</text>
+</svg>
